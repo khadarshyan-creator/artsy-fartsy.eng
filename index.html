@@ -286,11 +286,11 @@ function draw(){
 function route(){draw();window.scrollTo(0,0)}
 function doPrint(){
  var framed=false;try{framed=window.top!==window}catch(e){framed=true}
- if(framed){var u=location.href.split('#')[0].split('?')[0]+'?print=1'+location.hash;var w=window.open(u,'_blank');if(w)return}
- window.print()
+ if(framed){var n=document.getElementById('pn');if(!n){n=document.createElement('p');n.id='pn';n.style.cssText='font-size:15px;opacity:.7;margin:8px 0 0';n.textContent='Printing is blocked in this preview. On the published site this button saves the page as PDF.';var b=document.querySelector('.body .btn');b.parentNode.insertBefore(n,b.nextSibling)}}
+ try{window.print()}catch(e){}
 }
 addEventListener('hashchange',route);route();
-if(/[?&]print=1/.test(location.search)){setTimeout(function(){window.print()},700)}
+
 </script>
 </body>
 </html>
