@@ -69,9 +69,9 @@ h1,h2,.row .t,.cell h2,.num{font-family:'Bebas Neue','Oswald','Arial Narrow',Imp
 .row .t{font-size:clamp(30px,4vw,56px)}
 .row .n,.row .d{color:var(--mute);font-size:15px}
 a.row:hover .t{color:var(--rasp);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}
-.pband{margin:clamp(48px,7vw,96px) 0 0}.pband img{display:block;width:100%;height:clamp(240px,40vw,520px);object-fit:cover;filter:grayscale(1)}.soon{font-family:'Bebas Neue',sans-serif;font-size:clamp(26px,3vw,40px);color:#777;margin:0;padding-top:clamp(8px,2vw,24px)}
+.pband{margin:clamp(48px,7vw,96px) 0 0}.pband img{display:block;width:100%;height:clamp(240px,40vw,520px);object-fit:cover;filter:grayscale(1)}.soon{font-family:'Bebas Neue',sans-serif;font-size:clamp(26px,3vw,40px);color:#777;margin:0;font-size:clamp(16px,1.6vw,20px);letter-spacing:.02em}
 .desk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);padding:clamp(64px,9vw,120px) 0}
-.desk .row{grid-template-columns:3rem 1fr}
+.desk .row{grid-template-columns:3rem 1fr auto;align-items:center}
 .desk .row:first-child{border-top:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .grid.g3{grid-template-columns:repeat(3,1fr)}
@@ -345,7 +345,7 @@ function home(){
  <h2 class="big" style="color:var(--purple);margin:clamp(40px,6vw,72px) 0 24px">Language focus</h2>
  <div class="list">${row('01','All things English','Language education for professionals and culturally curious people.','#english')}${row('02','DELF Diaries','Tactics for ESL students, tried on myself in French.','#delf')}</div>
  <figure class="pband"><img src="images/philharmonie-bw.jpg" alt="Black and white photograph of a sculptural building against the sky"></figure>
- <section class="desk"><div><p class="label">Anthropological research all day long</p><h2 class="big" style="color:var(--purple)">On my desk</h2></div><div><p class="soon">Coming soon</p></div></section>`}
+ <section class="desk"><div><p class="label">Anthropological research all day long</p><h2 class="big" style="color:var(--purple)">On my desk</h2></div><div>${DESK.map((d,k)=>`<div class="row"><span class="n">${pad(k+1,2)}</span><span class="t" style="font-size:clamp(26px,3vw,40px)">${d.t}</span><span class="soon">Coming soon</span></div>`).join('')}</div></section>`}
 function english(){
  return `${back('#','Home')}<h1 class="big">All things English</h1><p class="lead">${INTRO}</p>
  <div class="grid">${SECTIONS.map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><span>Open ↗</span></a>`).join('')}</div>`}
