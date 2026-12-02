@@ -23,7 +23,7 @@ h1,h2,.row .t,.cell h2,.num{font-family:'Bebas Neue','Oswald','Arial Narrow',Imp
 .big{font-size:clamp(52px,9.5vw,136px)}
 .mid{font-size:clamp(40px,5.6vw,80px)}
 .sub{font:300 clamp(24px,4vw,56px)/1.05 'Outfit','Inter',sans-serif;letter-spacing:-.03em;margin:.2em 0 0}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:end;padding:clamp(40px,9vw,120px) 0 clamp(48px,8vw,96px)}
+h1.big{color:var(--vivid)}.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start;padding:clamp(8px,2vw,28px) 0 clamp(48px,8vw,96px)}
 .hero p{max-width:34ch;margin:28px 0 0;color:var(--mute)}
 .hero img{width:100%;height:auto;display:block;filter:grayscale(1)}
 .hero figure{margin:0}
@@ -137,7 +137,7 @@ footer{padding:64px 0 40px;font-size:15px;color:var(--mute)}
 .parts li{counter-increment:p;display:grid;grid-template-columns:3rem 1fr;padding:12px 0;border-bottom:1px solid var(--line)}
 .parts li:before{content:counter(p,decimal-leading-zero);color:var(--mute);font-size:14px;padding-top:3px}
 /* DELF page */
-.dhero{position:relative;padding:clamp(48px,10vw,140px) 0 clamp(40px,7vw,88px)}
+.dhero{position:relative;padding:clamp(16px,4vw,48px) 0 clamp(40px,7vw,88px)}
 .stamp{position:absolute;top:clamp(0px,2vw,24px);right:0;border:2px solid var(--ink);padding:8px 16px;transform:rotate(4deg);font-size:clamp(18px,2.4vw,28px);letter-spacing:.04em}
 .band{background:var(--rasp);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:clamp(28px,5vw,56px);margin:0 calc(-1*clamp(20px,4vw,56px))}
 .band .num{font-size:clamp(96px,16vw,220px)}
@@ -345,7 +345,7 @@ function home(){
  <figure class="pband"><img src="images/philharmonie-bw.jpg" alt="Black and white photograph of a sculptural building against the sky"></figure>
  <section class="desk"><div><p class="label">Anthropological research all day long</p><h2 class="big" style="color:var(--vivid)">On my desk</h2></div><div>${DESK.map((d,k)=>`<div class="row"><span class="n">${pad(k+1,2)}</span><span class="t" style="font-size:clamp(26px,3vw,40px)">${d.t}</span><span class="soon">Coming soon</span></div>`).join('')}</div></section>`}
 function english(){
- return `${MQ()}${back('#','Home')}<h1 class="big">All things English</h1><p class="lead">${INTRO}</p>
+ return `${back('#','Home')}<h1 class="big">All things English</h1><p class="lead">${INTRO}</p>
  <div class="grid">${SECTIONS.map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><span>Open ↗</span></a>`).join('')}</div>`}
 const fold=(label,title,n,inner,cls)=>`<details class="fold ${cls||''}" data-k="${title}"><summary>${label?`<p class="label">${label}</p>`:''}<span class="fh"><span class="ft">${title}</span><span class="fc">${n}</span><span class="fx" aria-hidden="true"></span></span></summary><div class="fb">${inner}</div></details>`;
 const lst=a=>a.length?`<div class="list">${a.map((i,k)=>xrow(pad(k+1,2),i)).join('')}</div>`:`<div class="empty">[Materials coming soon]</div>`;
@@ -364,7 +364,7 @@ function about(){
  const ED=['Art History: University of St Andrews & St Petersburg State University (2021)','Cambridge CELTA: International House, Budapest (2023)'];
  const EX=['Private ESL tutor, January 2019 to present','ESL and Art & Design teacher, Projector School, Tbilisi','Cultural mediator, GES-2 House of Culture, Moscow'];
  const col=(h,a)=>`<div><h2>${h}</h2><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
- return `${back('#english','All things English')}<div class="about"><p class="label">Short biography</p>
+ return `${MQ()}${back('#english','All things English')}<div class="about"><p class="label">Short biography</p>
  <div class="biorow"><p class="bio">Daria Khadyshyan is an art historian, ESL teacher and cultural mediator. She specialises in teaching English to creatives, and is currently accepting new students for individual and group lessons.</p>
  <figure class="abpic"><img src="${PHOTO2}" alt="Black-and-white photograph of a person in sunglasses at a Paris cafe table"></figure></div>
  <div class="tri">${col('Education',ED)}${col('Selected experience',EX)}</div>
@@ -377,7 +377,7 @@ function delf(){
  const left=Math.max(0,Math.ceil((t1-now)/DAY)),started=now>=t0,day=Math.min(100,left);
  const dt=t1.toLocaleDateString('en-GB',{day:'2-digit',month:'2-digit',year:'numeric'}).replace(/\//g,' / ');
  const log=items('log');
- return `${MQ()}${back('#','Home')}
+ return `${back('#','Home')}
  <section class="dhero"><div class="stamp">J–${pad(day,3)}</div><p class="label">A research diary / target: 17 March 2027</p><h1 class="big">DELF Diaries —</h1><p class="sub">the road to March 17</p><p class="lead" style="margin-bottom:0">${DELF_INTRO}</p></section>
  <figure class="dphoto"><img src="${PHOTO3}" alt="Night photograph of the facade of Hotel des Arts in Paris"></figure>
  <section class="band"><div>${started?`<span class="num">${left}</span><span class="u">days to go</span>`:`<span class="num">Coming soon</span><span class="u">100-day countdown starts 7 December</span>`}</div><div class="r"><small>Target date</small><div class="date">${dt}</div></div></section>
