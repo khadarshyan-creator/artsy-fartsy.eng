@@ -23,7 +23,7 @@ h1,h2,.row .t,.cell h2,.num{font-family:'Bebas Neue','Oswald','Arial Narrow',Imp
 .big{font-size:clamp(52px,9.5vw,136px)}
 .mid{font-size:clamp(40px,5.6vw,80px)}
 .sub{font:300 clamp(24px,4vw,56px)/1.05 'Outfit','Inter',sans-serif;letter-spacing:-.03em;margin:.2em 0 0}
-h1.big{color:var(--vivid)}.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start;padding:clamp(8px,2vw,28px) 0 clamp(48px,8vw,96px)}
+h1.big{color:var(--purple)}.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start;padding:clamp(8px,2vw,28px) 0 clamp(48px,8vw,96px)}
 .hero p{max-width:34ch;margin:28px 0 0;color:var(--mute)}
 .hero img{width:100%;height:auto;display:block;filter:grayscale(1)}
 .hero figure{margin:0}
@@ -346,8 +346,7 @@ function home(){
  <section class="desk"><div><p class="label">Anthropological research all day long</p><h2 class="big" style="color:var(--vivid)">On my desk</h2></div><div>${DESK.map((d,k)=>`<div class="row"><span class="n">${pad(k+1,2)}</span><span class="t" style="font-size:clamp(26px,3vw,40px)">${d.t}</span><span class="soon">Coming soon</span></div>`).join('')}</div></section>`}
 function english(){
  return `${back('#','Home')}<h1 class="big">All things English</h1><p class="lead">${INTRO}</p>
- <div class="grid">${SECTIONS.map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><span>Open ↗</span></a>`).join('')}</div>
- <figure class="pband"><img src="images/tree-bw.jpg" alt="Black and white photograph of a tree in front of a Paris apartment building"></figure>`}
+ <div class="grid">${SECTIONS.map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><span>Open ↗</span></a>`).join('')}</div>`}
 const fold=(label,title,n,inner,cls)=>`<details class="fold ${cls||''}" data-k="${title}"><summary>${label?`<p class="label">${label}</p>`:''}<span class="fh"><span class="ft">${title}</span><span class="fc">${n}</span><span class="fx" aria-hidden="true"></span></span></summary><div class="fb">${inner}</div></details>`;
 const lst=a=>a.length?`<div class="list">${a.map((i,k)=>xrow(pad(k+1,2),i)).join('')}</div>`:`<div class="empty">[Materials coming soon]</div>`;
 const gram=()=>fold('Grammar lesson materials','Grammar focus',items('grammar').length,lst(items('grammar')));
