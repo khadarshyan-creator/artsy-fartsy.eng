@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500&family=Oswald:wght@400&family=Inter:wght@300;400&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500&family=Oswald:wght@400&family=Inter:wght@300;400&display=swap" rel="stylesheet"></noscript>
 <style>
-:root{--purple:#4a2d72;--rasp:#4a2d72;--bg:#f7f7f6;--ink:#161616;--mute:#727272;--line:#cfcfcd;color-scheme:light}
+:root{--purple:#4a2d72;--vivid:#5b1fb0;--rasp:#4a2d72;--bg:#f7f7f6;--ink:#161616;--mute:#727272;--line:#cfcfcd;color-scheme:light}
 *{box-sizing:border-box}
 body.home{--rasp:#161616}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 'Outfit','Inter',system-ui,Arial,sans-serif;-webkit-font-smoothing:antialiased}
@@ -32,8 +32,8 @@ h1,h2,.row .t,.cell h2,.num{font-family:'Bebas Neue','Oswald','Arial Narrow',Imp
 .bio{background:repeating-linear-gradient(to bottom,transparent 0 calc(1.12em - 1px),var(--line) calc(1.12em - 1px) 1.12em);border-left:3px solid var(--rasp);padding-left:clamp(14px,2vw,28px)}
 .contact{position:relative;overflow:hidden}.contact>*:not(.pat){position:relative;z-index:1}
 .pat{position:absolute;inset:0;z-index:0;font:clamp(34px,5vw,64px)/1.1 'Bebas Neue',Impact,sans-serif;letter-spacing:.04em;color:var(--bg);opacity:.09;word-break:break-all;pointer-events:none;user-select:none}
-.mq{overflow:hidden;white-space:nowrap;border-top:2px solid var(--rasp);border-bottom:2px solid var(--rasp);margin:0 calc(-1*clamp(20px,4vw,56px))}
-.mq div{display:inline-block;padding:.12em 0;color:var(--rasp);font:clamp(30px,4.5vw,60px)/1.1 'Bebas Neue',Impact,sans-serif;letter-spacing:.04em;animation:mq 40s linear infinite}
+.mq{overflow:hidden;white-space:nowrap;border-top:2px solid var(--vivid);border-bottom:2px solid var(--vivid);margin:0 calc(-1*clamp(20px,4vw,56px))}
+.mq div{display:inline-block;padding:.12em 0;color:var(--vivid);font:clamp(30px,4.5vw,60px)/1.1 'Bebas Neue',Impact,sans-serif;letter-spacing:.04em;animation:mq 40s linear infinite}
 @keyframes mq{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.mq div{animation:none}}
 .cta{display:inline-block;margin-top:32px;padding:16px 26px;background:var(--rasp);color:#fff;font-size:17px}.cta:hover{background:#fff;color:var(--rasp)}.cta.alt{background:transparent;border:1px solid currentColor;margin-left:12px}.cta.alt:hover{background:#fff;color:#181818}.cta.alt.dk{color:var(--rasp);margin-left:0;margin-top:16px}.cta.alt.dk:hover{background:var(--rasp);color:#fff}@media (max-width:560px){.cta.alt{margin-left:0}}.price{margin:22px 0 0}.price p{margin:0;font:clamp(28px,3vw,40px)/1.1 'Bebas Neue',Impact,sans-serif;letter-spacing:.03em}.price .pm,.price .pn{font:300 16px/1.6 'Outfit',system-ui,sans-serif;letter-spacing:0;opacity:.8}.price .pm{margin-bottom:6px}.price .pn{margin-top:10px}
@@ -58,7 +58,7 @@ h1,h2,.row .t,.cell h2,.num{font-family:'Bebas Neue','Oswald','Arial Narrow',Imp
 .fold>summary:hover .ft{color:var(--rasp)}
 .fold .fb{padding:0 0 32px}
 .fold.sub{border-top:1px solid var(--line);margin-left:clamp(0px,3vw,48px)}.fold.sub:last-of-type{border-bottom:0}
-.fold.sub>summary{padding:20px 0 16px}.fold.sub .ft{font-size:clamp(28px,3.4vw,44px);color:var(--purple)}
+.fold.sub>summary{padding:20px 0 16px}.fold.sub .ft{font-size:clamp(28px,3.4vw,44px);color:var(--vivid)}
 .fold.sub .fx{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){.fx:before,.fx:after{transition:none}}.vg{font:400 clamp(30px,3.4vw,46px)/1 'Bebas Neue','Oswald','Arial Narrow',Impact,sans-serif;letter-spacing:.012em;margin:56px 0 16px;color:var(--purple)}.vg span{font:300 15px/1 'Outfit',sans-serif;color:var(--mute);margin-right:14px;vertical-align:middle}.gram .big{margin:.1em 0 .5em}
 .pic{margin:32px 0 0;max-width:62ch}.pic img{width:100%;height:auto;display:block;filter:grayscale(1)}.pic figcaption{font-size:.8rem;color:var(--mute);margin-top:8px}
@@ -342,11 +342,11 @@ function list(s){const a=items(s);return a.length?`<div class="list">${a.map((i,
 const MQ=()=>{const s='English for the artsy-fartsy \u2731\uFE0E '.repeat(6);return `<div class="mq" aria-hidden="true"><div>${s}${s}</div></div>`};
 const PAT=()=>`<div class="pat" aria-hidden="true">${'ENGLISH \u2731\uFE0E ARTSY \u2731\uFE0E FARTSY \u2731\uFE0E '.repeat(60)}</div>`;
 function home(){
- return `<section class="hero"><div><h1 class="big" style="color:var(--purple)">English for the artsy-fartsy</h1><p>${HERO_LINE}</p><a class="cta" href="https://tally.so/r/1W7VW4" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div><figure><img src="${PHOTO}" alt="Portrait of the teacher in a garden"></figure></section>
- <h2 class="big" style="color:var(--purple);margin:clamp(40px,6vw,72px) 0 24px">Language focus</h2>
+ return `<section class="hero"><div><h1 class="big" style="color:var(--vivid)">English for the artsy-fartsy</h1><p>${HERO_LINE}</p><a class="cta" href="https://tally.so/r/1W7VW4" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div><figure><img src="${PHOTO}" alt="Portrait of the teacher in a garden"></figure></section>
+ <h2 class="big" style="color:var(--vivid);margin:clamp(40px,6vw,72px) 0 24px">Language focus</h2>
  <div class="list">${row('01','All things English','Language education for professionals and culturally curious people.','#english')}${row('02','DELF Diaries','Tactics for ESL students, tried on myself in French.','#delf')}</div>
  <figure class="pband"><img src="images/philharmonie-bw.jpg" alt="Black and white photograph of a sculptural building against the sky"></figure>
- <section class="desk"><div><p class="label">Anthropological research all day long</p><h2 class="big" style="color:var(--purple)">On my desk</h2></div><div>${DESK.map((d,k)=>`<div class="row"><span class="n">${pad(k+1,2)}</span><span class="t" style="font-size:clamp(26px,3vw,40px)">${d.t}</span><span class="soon">Coming soon</span></div>`).join('')}</div></section>`}
+ <section class="desk"><div><p class="label">Anthropological research all day long</p><h2 class="big" style="color:var(--vivid)">On my desk</h2></div><div>${DESK.map((d,k)=>`<div class="row"><span class="n">${pad(k+1,2)}</span><span class="t" style="font-size:clamp(26px,3vw,40px)">${d.t}</span><span class="soon">Coming soon</span></div>`).join('')}</div></section>`}
 function english(){
  return `${back('#','Home')}<h1 class="big">All things English</h1><p class="lead">${INTRO}</p>
  <div class="grid">${SECTIONS.map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><span>Open ↗</span></a>`).join('')}</div>`}
