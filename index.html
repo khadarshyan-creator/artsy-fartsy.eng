@@ -355,7 +355,7 @@ function home(){
  <figure class="pband"><img src="images/philharmonie-bw.jpg" alt="Black and white photograph of a sculptural building against the sky"></figure>`}
 function english(){
  return `${back('#','Home')}<h1 class="big">All things English</h1><p class="lead">${INTRO}</p>
- <div class="grid g3">${SECTIONS.map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><span>Open ↗</span></a>`).join('')}</div>`}
+ <div class="grid g3">${SECTIONS.map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><span>Open ↗</span></a>`).join('')}</div><figure class="gp"><img src="images/g-kilim.jpg" alt="Black and white film photograph of window shadows falling on a kilim rug" style="object-position:50% 50%"></figure>`}
 const fold=(label,title,n,inner,cls)=>`<details class="fold ${cls||''}" data-k="${title}"><summary>${label?`<p class="label">${label}</p>`:''}<span class="fh"><span class="ft">${title}</span><span class="fc">${n}</span><span class="fx" aria-hidden="true"></span></span></summary><div class="fb">${inner}</div></details>`;
 const lst=a=>a.length?`<div class="list">${a.map((i,k)=>xrow(pad(k+1,2),i)).join('')}</div>`:`<div class="empty">[Materials coming soon]</div>`;
 const gram=()=>fold('Grammar lesson materials','Grammar focus',items('grammar').length,lst(items('grammar')));
@@ -406,7 +406,7 @@ function delf(){
  const log=items('log');
  return `${back('#','Home')}
  <section class="dhero"><div class="stamp">J–${pad(day,3)}</div><p class="label">A research diary / target: 17 March 2027</p><h1 class="big">DELF Docs —</h1><p class="sub">the road to March 17</p><p class="lead" style="margin-bottom:0">${DELF_INTRO}</p></section>
- <figure class="dphoto"><img src="images/fr-ecole-paris-2.jpg" alt="Black and white close-up of the relief on the Art Deco Paris school"></figure>
+ <figure class="dphoto"><img src="images/fr-ecole-paris.jpg" alt="Black and white close-up of the relief on the Art Deco Paris school"></figure>
  <section class="band"><div>${started?`<span class="num">${left}</span><span class="u">days to go</span>`:`<span class="num cs">Coming soon</span><span class="u">100-day countdown starts 7 December</span>`}</div><div class="r"><small>Target date</small><div class="date">${dt}</div></div></section>
  <section class="log"><p class="label">Daily log</p>${log.length?`<div class="list">${log.map((i,k)=>row('J'+pad(k+1,2),i.title,[i.meta,i.tactic,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}</div>`:`<div class="empty">Coming soon</div>`}</section>
  <div class="grid">${DELF_SECS.map((s,k)=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div></a>`).join('')}</div>`}
