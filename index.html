@@ -344,7 +344,7 @@ function home(){
  return `<section class="hero"><div><h1 class="big" style="color:var(--vivid)">English for the artsy-fartsy</h1><p>${HERO_LINE}</p><a class="cta" href="https://tally.so/r/1W7VW4" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div><figure class="v"><img src="images/hero-book.jpg" alt="Daria Khadyshyan peeking over the top of an open book"></figure></section>
  <h2 class="big" style="color:var(--vivid);margin:clamp(40px,6vw,72px) 0 24px">Language focus</h2>
  <div class="list">${row('01','All things English','Language education for professionals and culturally curious people.','#english')}${row('02','DELF Diaries','Tactics for ESL students, tried on myself in French.','#delf')}</div>
- <figure class="pband"><img src="images/philharmonie-bw.jpg" alt="Black and white photograph of a sculptural building against the sky"></figure>
+ <figure class="pband"><img src="images/fr-ecole-paris-2.jpg" alt="Black and white photograph of an Art Deco Paris school with a relief inscription: Ville de Paris, école de jeunes filles et école maternelle" style="object-position:50% 38%"></figure>
  <section class="desk"><div><p class="label">Anthropological research all day long</p><h2 class="big" style="color:var(--vivid)">On my desk</h2></div><div>${DESK.map((d,k)=>`<div class="row"><span class="n">${pad(k+1,2)}</span><span class="t" style="font-size:clamp(26px,3vw,40px)">${d.t}</span><span class="soon">Coming soon</span></div>`).join('')}</div></section>`}
 function english(){
  return `${back('#','Home')}<h1 class="big">All things English</h1><p class="lead">${INTRO}</p>
