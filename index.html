@@ -336,7 +336,7 @@ const row=(n,t,d,h)=>`<a class="row" href="${h}"><span class="n">${n}</span><spa
 const back=(h,l)=>`<a class="back" href="${h}">← ${l}</a>`;
 const items=s=>ITEMS.filter(i=>i.sec===s);
 const pad=(n,l)=>String(n).padStart(l,'0');
-function list(s){const a=items(s);return a.length?`<div class="list">${a.map((i,k)=>row(pad(k+1,2),i.title,[i.meta,i.tactic,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}</div>`:`<div class="empty">[No entries yet. Add one to the content list.]</div>`}
+function list(s){const a=items(s);return a.length?`<div class="list">${a.map((i,k)=>row(pad(k+1,2),i.title+(i.lock?' <span class="lk">Boosty</span>':''),[i.meta,i.tactic,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}</div>`:`<div class="empty">[No entries yet. Add one to the content list.]</div>`}
 const MQ=()=>{const s='English for the artsy-fartsy \u2731\uFE0E '.repeat(6);return `<div class="mq" aria-hidden="true"><div>${s}${s}</div></div>`};
 const PAT=()=>`<div class="pat" aria-hidden="true">${'ENGLISH \u2731\uFE0E ARTSY \u2731\uFE0E FARTSY \u2731\uFE0E '.repeat(60)}</div>`;
 function home(){
