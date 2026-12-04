@@ -405,7 +405,7 @@ function delf(){
  const log=items('log');
  return `${back('#','Home')}
  <section class="dhero"><div class="stamp">J–${pad(day,3)}</div><p class="label">A research diary / target: 17 March 2027</p><h1 class="big">DELF Docs —</h1><p class="sub">the road to March 17</p><p class="lead" style="margin-bottom:0">${DELF_INTRO}</p></section>
- <figure class="dphoto dtwo"><img src="images/fr-ecole-paris-3.jpg" alt="Black and white photograph of an Art Deco Paris school corner at night, with a street lamp"><img src="images/fr-ecole-paris.jpg" alt="Black and white night view of the same Paris school building and the street"></figure>
+ <figure class="dphoto dtwo"><img src="images/fr-ecole-paris-3.jpg" alt="Black and white photograph of an Art Deco Paris school corner at night, with a street lamp"><img src="images/fr-ecole-paris-2.jpg" alt="Black and white close-up of the relief on the Art Deco Paris school"></figure>
  <section class="band"><div>${started?`<span class="num">${left}</span><span class="u">days to go</span>`:`<span class="num cs">Coming soon</span><span class="u">100-day countdown starts 7 December</span>`}</div><div class="r"><small>Target date</small><div class="date">${dt}</div></div></section>
  <section class="log"><p class="label">Daily log</p>${log.length?`<div class="list">${log.map((i,k)=>row('J'+pad(k+1,2),i.title,[i.meta,i.tactic,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}</div>`:`<div class="empty">Coming soon</div>`}</section>
  <div class="grid">${DELF_SECS.map((s,k)=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><div class="ph">[Editable sample content]</div></a>`).join('')}</div>`}
