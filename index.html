@@ -39,7 +39,7 @@ h1.big,h2.big,.ab h2,.body h2,.tri h2,.biorow h2{color:var(--purple)}.contact h2
 @keyframes mq{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.mq div{animation:none}}
 .cta{display:inline-block;margin-top:32px;padding:16px 26px;background:var(--rasp);color:#fff;font-size:17px}.cta:hover{background:#fff;color:var(--rasp)}.cta.alt{background:transparent;border:1px solid currentColor;margin-left:12px}.cta.alt:hover{background:#fff;color:#181818}.cta.alt.dk{color:var(--rasp);margin-left:0;margin-top:16px}.cta.alt.dk:hover{background:var(--rasp);color:#fff}@media (max-width:560px){.cta.alt{margin-left:0}}.price{margin:22px 0 0}.price p{margin:0;font:clamp(28px,3vw,40px)/1.1 'Bebas Neue',Impact,sans-serif;letter-spacing:.03em}.price .pm,.price .pn{font:300 16px/1.6 'Outfit',system-ui,sans-serif;letter-spacing:0;opacity:.8}.price .pm{margin-bottom:6px}.price .pn{margin-top:10px}
-.dtwo{display:grid;grid-template-columns:1fr 1fr;gap:14px}.dtwo img{height:clamp(200px,34vw,440px)!important}@media (max-width:560px){.dtwo{grid-template-columns:1fr}}.hm{margin:36px 0 0;max-width:340px}.hm img{display:block;width:100%;height:auto;filter:grayscale(1)}.dphoto{margin:clamp(40px,6vw,72px) 0 clamp(40px,6vw,72px)}.dphoto img{width:100%;height:clamp(240px,42vw,520px);object-fit:cover;display:block;filter:grayscale(1)}
+.dtwo{display:grid;grid-template-columns:1fr 1fr;gap:14px}.dtwo img{height:clamp(200px,34vw,440px)!important}@media (max-width:560px){.dtwo{grid-template-columns:1fr}}.hm{margin:36px 0 0;max-width:280px}.hm img{display:block;width:100%;height:auto;filter:grayscale(1)}.dphoto{margin:clamp(40px,6vw,72px) 0 clamp(40px,6vw,72px)}.dphoto img{width:100%;height:clamp(240px,42vw,520px);object-fit:cover;display:block;filter:grayscale(1)}
 .gram{margin-top:clamp(56px,8vw,110px)}
 .lk{display:inline-block;vertical-align:middle;font:400 13px/1 'Outfit',sans-serif;letter-spacing:.02em;color:var(--rasp);border:1px solid var(--rasp);padding:4px 7px;margin-left:8px}
 .body{position:relative}
@@ -341,12 +341,13 @@ function list(s){const a=items(s);return a.length?`<div class="list">${a.map((i,
 const MQ=()=>{const s='English for the artsy-fartsy \u2731\uFE0E '.repeat(6);return `<div class="mq" aria-hidden="true"><div>${s}${s}</div></div>`};
 const PAT=()=>`<div class="pat" aria-hidden="true">${'ENGLISH \u2731\uFE0E ARTSY \u2731\uFE0E FARTSY \u2731\uFE0E '.repeat(60)}</div>`;
 function home(){
- return `<section class="hero"><div><h1 class="big" style="color:#c8175d">English for the artsy-fartsy</h1><p>${HERO_LINE}</p><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a><figure class="hm" style="margin:40px 0 0"><img src="images/hero-modal.jpg" alt="Daria Khadyshyan in sunglasses sitting on the grass with worksheets" loading="lazy"></figure></div><figure class="v"><img src="images/hero-book.jpg" alt="Daria Khadyshyan peeking over the top of an open book"></figure></section>
+ return `<section class="hero"><div><h1 class="big" style="color:#c8175d">English for the artsy-fartsy</h1><p>${HERO_LINE}</p><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div><figure class="v"><img src="images/hero-book.jpg" alt="Daria Khadyshyan peeking over the top of an open book"></figure></section>
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px">Language focus</h2>
  <div class="list">${row('01','All things English','Language education for professionals and culturally curious people.','#english')}${row('02','DELF Docs','Tactics for ESL students, tried on myself in French.','#delf')}</div>
  <figure class="pband"><img src="images/philharmonie-bw.jpg" alt="Black and white photograph of a sculptural building against the sky"></figure>`}
 function english(){
  return `${back('#','Home')}<h1 class="big">All things English</h1><p class="lead">${INTRO}</p>
+ <figure class="hm" style="margin:32px 0 40px"><img src="images/hero-modal.jpg" alt="Daria Khadyshyan in sunglasses sitting on the grass with worksheets" loading="lazy"></figure>
  <div class="grid">${SECTIONS.map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><span>Open ↗</span></a>`).join('')}</div>`}
 const fold=(label,title,n,inner,cls)=>`<details class="fold ${cls||''}" data-k="${title}"><summary>${label?`<p class="label">${label}</p>`:''}<span class="fh"><span class="ft">${title}</span><span class="fc">${n}</span><span class="fx" aria-hidden="true"></span></span></summary><div class="fb">${inner}</div></details>`;
 const lst=a=>a.length?`<div class="list">${a.map((i,k)=>xrow(pad(k+1,2),i)).join('')}</div>`:`<div class="empty">[Materials coming soon]</div>`;
