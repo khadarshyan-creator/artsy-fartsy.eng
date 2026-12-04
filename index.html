@@ -378,7 +378,7 @@ const GALS={
 const GAL=id=>{const g=GALS[id];if(!g)return '';return g.map(([h,a])=>`${h?`<h2 class="gh">${h}</h2>`:''}<div class="gal${id==='materials'?' one':''}${id==='work'?' strip':''}">${a.map(([f,c])=>GIMG(f,c)).join('')}</div>`).join('')};
 const LGRP=[['fashion','Fashion and graphic design'],['politics','Art and politics'],['vocab','Vocabulary']];
 const LORD=['lesson-03','lesson-02','lesson-01','lesson-05','lesson-04'];let LN=0;
-const GP={fashion:['images/g-mannequins1.jpg','Black and white photograph of clothes on mannequins at a fashion exhibition'],politics:['images/fr-ecole-paris-nolamp.jpg','Black and white photograph of an Art Deco Paris school corner at night',68],vocab:['images/fr-ecole-paris-2.jpg','Black and white photograph of the relief on an Art Deco Paris school']};
+const GP={fashion:['images/g-mannequins1.jpg','Black and white photograph of clothes on mannequins at a fashion exhibition'],politics:['images/g-culture.jpg','Graffiti reading Culture on a wall, Rue des Couronnes, Paris',72],vocab:['images/fr-ecole-paris-2.jpg','Black and white photograph of the relief on an Art Deco Paris school']};
 const LESSONS=()=>{LN=0;return '<div class="lessons">'+LGRP.map(([g,t])=>{const a=items('lessons').filter(i=>i.grp===g).sort((x,y)=>LORD.indexOf(x.id)-LORD.indexOf(y.id));return a.length?`<h2 class="gh">${t}</h2><div class="list">${a.map((i,k)=>row(pad(++LN,2),i.title+(i.lock?' <span class="lk">Boosty</span>':''),[i.meta,i.tactic,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}</div>${GP[g]?`<figure class="gp"><img style="object-position:50% ${GP[g][2]||30}%" src="${GP[g][0]}" alt="${GP[g][1]}" loading="lazy"></figure>`:''}`:''}).join('')+'</div>'};
 function section(id){
  if(id==='about')return about();
