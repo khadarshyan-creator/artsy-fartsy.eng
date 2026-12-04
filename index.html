@@ -362,7 +362,7 @@ const gram=()=>fold('Grammar lesson materials','Grammar focus',items('grammar').
 const VGRP=[['confused','Commonly confused'],['synonyms','Synonyms'],['phrasal','Phrasal verbs'],['immigration','Immigration vocabulary'],['cv','CV collocations'],['culture','All things culture'],['idioms','Idioms'],['topics','Topic vocabulary']];
 const voc=()=>fold('Vocabulary lesson materials','Vocabulary focus',items('vocab').length,VGRP.map(g=>{const a=items('vocab').filter(i=>i.grp===g[0]);return fold('',g[1],a.length,lst(a),'sub')}).join(''));
 const isPr=i=>/Pronunciation/.test(i.meta||'');
-const PRO=()=>fold('Lesson Library','Professional English',items('materials').length,fold('','Interview English for IT',items('materials').length,lst(items('materials')),'sub'));
+const PRO=()=>fold('','Professional English',items('materials').length,fold('','Interview English for IT',items('materials').length,lst(items('materials')),'sub'));
 const WU=()=>{const a=items('warmups').filter(i=>!isPr(i));return fold('Used at the start of a lesson','Warm-ups',a.length,lst(a))};
 const PR=()=>{const a=items('warmups').filter(isPr);return fold('Sounds and speaking','Pronunciation',a.length,lst(a))};
 const xrow=(n,i)=>i.lock?`<a class="row" href="#i-${i.id}"><span class="n">${n}</span><span class="t">${i.title} <span class="lk">Boosty</span></span><span class="d">${[i.meta,i.sum].filter(Boolean).join(' / ')}</span><span>↗</span></a>`:i.ext?`<a class="row" href="${i.ext}" target="_blank" rel="noopener"><span class="n">${n}</span><span class="t">${i.title}</span><span class="d">${[i.meta,i.sum].filter(Boolean).join(' / ')}</span><span>\u2197</span></a>`:row(n,i.title,[i.meta,i.sum].filter(Boolean).join(' / '),'#i-'+i.id);
