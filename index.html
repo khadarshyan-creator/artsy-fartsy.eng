@@ -15,7 +15,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 'Outfit','
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 .w{max-width:1180px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
-header{display:flex;justify-content:space-between;align-items:center;padding:28px 0;font-size:15px}
+header{display:flex;justify-content:flex-end;align-items:center;padding:28px 0;font-size:15px}
 header a:last-child,.mute{color:var(--mute)}
 header a:hover{color:var(--rasp)}
 ::selection{background:var(--rasp);color:#fff}
@@ -345,7 +345,7 @@ const tr=h=>LANG!=='ru'?h:h.replace(/>([^<>]+)</g,(m,t)=>{
  if(k.startsWith('\u2190 ')){pre='\u2190 ';k=k.slice(2)}
  if(k.endsWith(' \u2197')){suf=' \u2197';k=k.slice(0,-2)}
  const v=RU[k];return v?'>'+t.replace(pre+k+suf,()=>pre+v+suf)+'<':m});
-const HD=()=>`<a class="wm" href="#">English for the <b>artsy-fartsy</b></a><span class="rt"><span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span><a href="#s-about">Info</a></span>`;
+const HD=()=>`<span class="rt"><span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span><a href="#s-about">Info</a></span>`;
 document.addEventListener('click',e=>{const b=e.target.closest('.lg button');if(!b)return;LANG=b.dataset.l;try{localStorage.setItem('lang',LANG)}catch(x){}draw()});
 
 const DAY=86400000;
