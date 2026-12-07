@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to talk about a poster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Poster design vocabulary — native site-style lesson. Wall-label hero, numbered rooms, inline self-marking drills. */
+:root{color-scheme:light;--bg:#ececea;--card:#f7f7f5;--ink:#2a1a4a;--soft:#5d4f78;--line:#c9c4d4;--acc:#d6246e;--ok:#2f7a4f;--wrong:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,48px)}h3{font-size:26px}
+p{max-width:68ch;margin:0}a{color:var(--ink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+.rule{border:0;border-top:1px solid var(--ink);margin:0}
+button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.room{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.tag{font-size:14px;color:var(--soft)}
+.eyebrow{font-size:14px;color:var(--soft)}.eyebrow.acc{color:var(--acc);font-weight:600}
+.lede{font-size:18px}
+.hero{padding-top:clamp(36px,6vw,80px)}
+.back{margin:0 0 18px;font-size:15px}
+.label{background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(42,26,74,.35);padding:clamp(22px,4vw,48px);max-width:900px}
+.label .who{font-family:"Bebas Neue";font-size:clamp(44px,7.4vw,86px);line-height:.95}
+.label .who span{color:var(--acc)}
+.label .what{font-size:clamp(19px,2.4vw,25px);font-weight:500;margin:10px 0 2px;max-width:60ch}
+.label .meta{color:var(--soft);font-size:14.5px}
+.label hr{border:0;border-top:1px solid var(--ink);margin:20px 0}
+.bodytxt{font-size:19px;border-left:3px solid var(--acc);padding-left:16px}
+.axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin-top:22px}
+.axes div{border-top:1px solid var(--ink);padding-top:8px}
+.axes h5{margin:0 0 4px;font:600 14.5px Outfit}.axes p{font-size:14.5px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14px}
+.chip.a{background:var(--ink);color:var(--bg)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:30px;font-size:15px}
+.toc a{text-decoration:none;border-bottom:1px solid var(--line)}.toc a:hover{border-color:var(--acc)}
+.coda{color:var(--soft);font-size:15.5px}.coda b{color:var(--ink)}
+.teach{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:68ch}
+.diagstrip,.axes2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
+.diagstrip div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.diagstrip h5{margin:0 0 4px;font:600 15px Outfit}.diagstrip p{font-size:15px;color:var(--soft)}
+.dfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.status{font-size:14px;color:var(--soft)}
+.btn{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}
+.btn:hover,.btn.solid{background:var(--ink);color:var(--bg)}
+/* drills */
+.drill{border-top:1px solid var(--ink)}
+.item{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.item .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1;width:34px;flex:0 0 auto}
+.item .body{flex:1 1 320px}
+.lead{font-size:14px;color:var(--soft)}.sent{font-size:17px;font-weight:500}
+.note{display:none;margin-top:8px;font-size:15px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.note.show{display:block}
+.slot,.rw{display:flex!important;flex-wrap:wrap;gap:8px;flex:1 1 280px!important;justify-content:flex-start;max-width:100%}
+.slot button,.rw button{max-width:100%;border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left}
+.slot button:hover:not(:disabled),.rw button:hover{background:var(--ink);color:var(--bg)}
+.slot button.ok,.rw button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.slot button.no,.rw button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.slot button:disabled{cursor:default}
+.tbody{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.tbody .sent{flex:1 1 280px}
+.tin{width:180px;max-width:100%;border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px}
+.tin.ok{border-color:var(--ok);background:#e3f1e8}.tin.bad{border-color:var(--wrong);background:#f8e4e2}
+/* 12 questions */
+.q12{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px;cursor:pointer}
+.q12>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.q12 .q{display:flex;gap:12px}.q12 .k{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.tgt{display:none;margin-top:8px;font-size:14px;color:var(--acc);font-weight:600}
+.q12>div.on{background:var(--ink);color:var(--bg)}.q12>div.on .tgt{display:block;color:#f4a9c8}.q12>div.on .k{color:#f4a9c8}
+/* flashcards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.flip{border:1px solid var(--line);background:var(--card);padding:0;min-height:150px;text-align:left}
+.flip-in{display:block;padding:14px 16px}
+.flip-f,.flip-b{display:flex;flex-direction:column;gap:8px}.flip-b{display:none}
+.flip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.flip.on .flip-f{display:none}.flip.on .flip-b{display:flex}
+.fnum{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}.flip.on .fnum{color:#f4a9c8}
+.fterm{font-family:"Bebas Neue";font-size:32px;line-height:1}
+.fdef{font-weight:500}.fex{font-size:14.5px;opacity:.85}
+/* registers */
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.reg>div{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.reg h3{color:var(--acc)}.gloss{font-weight:500}
+.sig{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.not{font-size:15px;color:var(--soft)}
+.say{border-top:1px solid var(--line);padding-top:8px;font-style:italic}.say b{display:block;font-style:normal;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:600}
+/* matcher */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.mcol{display:flex;flex-direction:column;gap:8px}
+.mcol .eyebrow{border-bottom:1px solid var(--ink);padding-bottom:7px}
+.tile{border:1px solid var(--line);background:var(--card);text-align:left;padding:9px 12px;min-height:50px;display:flex;align-items:center;font-size:15px}
+.tile:hover{border-color:var(--ink)}
+.tile.sel{border-color:var(--acc);color:var(--acc)}.tile.bad{border-color:var(--wrong)}
+.tile.done{background:#e3f1e8;border-color:transparent;color:var(--ok);cursor:default}
+@media(max-width:560px){.match{grid-template-columns:1fr}}
+/* speaking */
+.critic{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.critic{grid-template-columns:1fr}}
+.moves{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.moves li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.mq{font-style:italic;color:var(--soft);margin-top:2px}
+.timerbox{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-self:start}
+.clock{font-family:"Bebas Neue";font-size:84px;line-height:1}.clock.run{color:var(--acc)}.clock.done{color:var(--ok)}
+.tbtns{display:flex;gap:8px;flex-wrap:wrap}
+.script{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:75ch}
+/* writing */
+.prod{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.task{margin-bottom:12px}
+.writebox textarea{width:100%;min-height:280px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
+.wc{font-size:14px;color:var(--soft);margin-top:6px}.wc.ok{color:var(--ok);font-weight:600}
+.checks{display:flex;flex-direction:column;gap:8px}.checks h4{font-size:26px}
+.check{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);padding:10px 12px;min-height:44px}
+.box{flex:0 0 20px;height:20px;border:1.5px solid var(--ink);margin-top:2px;position:relative}
+.check.ticked .box{background:var(--acc);border-color:var(--acc)}.check.ticked .box::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:14px;line-height:17px;text-align:center}
+.model{margin-top:10px}#modelText{display:none;margin-top:10px;background:var(--card);border-left:3px solid var(--acc);padding:14px 16px}#modelText.show{display:block}
+.marking{margin-top:10px;border-top:1px solid var(--ink);padding-top:10px;font-size:15px}.marking h5{margin:0 0 6px;font:600 15px Outfit}.marking p{margin-bottom:6px}
+/* recap table */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);border-bottom:1px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td.k{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}
+@media(max-width:700px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--ink);padding:10px 0}td{border:0;padding:3px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+</style>
+</head>
+<body>
+
+
+
+<!-- 1 · COVER -->
+<header class="band hero"><div class="wrap">
+  <p class="back"><a href="../#english">&larr; All things English</a></p>
+  <div class="label">
+    <div class="who">How to talk about a <span>poster</span></div>
+    <div class="what">The vocabulary of composition, style and execution, and the twelve questions that turn a reaction into a critique</div>
+    <p class="meta">Design · [Level: to be added] · built from the words you met on 17 and 24 October · 15 parts, all self-marking</p>
+    <hr>
+    <p class="bodytxt">“Nobody is asking whether you like it. They are asking what it is doing — and that is a vocabulary, not a taste.”</p>
+    <div class="axes">
+      <div><h5>01 · Name it</h5><p>Hierarchy, grid, negative space, focal point. The words for what your eye already does.</p></div>
+      <div><h5>02 · Place it</h5><p>Playful, kitschy, sophisticated, edgy. Four registers, and the terms beside them.</p></div>
+      <div><h5>03 · Judge it</h5><p>Hedge, evidence, and the difference between deliberately amateurish and poorly executed.</p></div>
+      <div><h5>04 · Say it</h5><p>Sixty seconds of structure, then a written critique with a model answer.</p></div>
+    </div>
+    <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Vocabulary</span><span class="chip">Speaking</span><span class="chip">Writing</span></div>
+  </div>
+  <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#questions">12 questions</a><a href="#terms">Composition</a><a href="#registers">Register</a><a href="#collocations">Collocations</a><a href="#praise">Praise</a><a href="#hedge">Hedging</a><a href="#precision">Precision</a><a href="#verbs">Verbs</a><a href="#speaking">Speaking</a><a href="#writing">Writing</a><a href="#recap">Recap</a></nav>
+</div></header>
+
+<!-- 2 · WARM-UP -->
+<hr class="rule"><section class="band" id="warmup"><div class="wrap room">
+  <p class="tag">00 — Warm-up · Four posters, described in words · choose the diagnosis</p>
+  <h2 class="ftitle">You cannot see them. You can still judge them.</h2>
+  <p class="lede">Each line describes a real kind of poster. Pick the criticism that a designer would actually make — not the one that sounds harshest.</p>
+
+  <div class="drill tight" id="d01"></div>
+
+  <div class="diagstrip">
+    <div><h5>Overworked</h5><p>Too many decisions visible at once. Nothing was deleted.</p></div>
+    <div><h5>Clichéd</h5><p>The solution arrived before the problem did.</p></div>
+    <div><h5>Restrained</h5><p>Decisions were made and then removed. The page holds.</p></div>
+    <div><h5>Deliberately amateurish</h5><p>The roughness is composed. Badly executed is not.</p></div>
+  </div>
+
+  <p class="coda">Nobody in this room is asking whether you <b>like</b> it. They are asking what it is <b>doing</b> — and the words on this page are how you say that.</p>
+
+  <div class="dfoot">
+    <p class="status" id="s01">0 / 4</p>
+    <p class="status">Vocabulary first, opinions after</p>
+  </div>
+</div></section>
+
+<!-- 3 · TWELVE QUESTIONS -->
+<hr class="rule"><section class="band" id="questions"><div class="wrap room">
+  <p class="tag">01 — The spine · Twelve questions · click each one</p>
+  <h2 class="ftitle">The twelve questions of a critique</h2>
+
+  <div class="q12" id="q12"></div>
+
+  <p class="coda">Questions 1 to 7 describe. Questions 8 to 11 judge. Question 12 is the only one that needs all eleven answers first — which is why it is last.</p>
+
+  <div class="dfoot">
+    <p class="status">Each question is testing one specific thing — reveal them all</p>
+    <p class="status" id="q12count">0 / 12 opened</p>
+  </div>
+</div></section>
+
+<!-- 4 · FLASHCARDS -->
+<hr class="rule"><section class="band" id="terms"><div class="wrap room">
+  <p class="tag">02 — Composition · Ten cards · click to flip</p>
+  <h2 class="ftitle">The words for what your eye does first</h2>
+
+  <div class="cards" id="cards"></div>
+
+  <p class="coda">Front is the word, back is the definition and a sentence you could actually say in a crit. If you can read the definition but not produce the sentence, the card is not learned yet — it is only recognised.</p>
+
+  <div class="dfoot">
+    <p class="status">Ten terms · flip each one, then use it about a poster you know</p>
+    <p class="status">Question 1 and 5 live here</p>
+  </div>
+</div></section>
+
+<!-- 5 · THE FOUR REGISTERS -->
+<hr class="rule"><section class="band" id="registers"><div class="wrap room">
+  <p class="tag">03 — Register · Question 10 of the critique, expanded</p>
+  <h2 class="ftitle">Playful · kitschy · sophisticated · edgy</h2>
+
+  <div class="reg">
+    <div>
+      <h3>Playful</h3>
+      <p class="gloss">Light, witty, in on the joke. It invites you rather than instructs you. Colour and scale are used as punchlines.</p>
+      <span class="sig">How you would know</span>
+      <p>A visual pun, an unexpected scale, hand-drawn elements, a deliberately silly pairing.</p>
+      <p class="not">Not the same as naive — a playful poster is controlled. Naive is when the awkwardness is not chosen.</p>
+      <p class="say"><b>Say it like this</b>“It reads as playful, and the scale shift is doing the joke.”</p>
+    </div>
+    <div>
+      <h3>Kitschy</h3>
+      <p class="gloss">Sentimental, over-familiar, a little tasteless — and either knowingly so or not. The risk is that it reads as a mistake.</p>
+      <span class="sig">How you would know</span>
+      <p>Nostalgic stock imagery, decorative script, saturated gradients, a slogan that means nothing.</p>
+      <p class="not">Kitsch can be a strategy. The critique question is whether the irony is visible, or whether it is just bad taste.</p>
+      <p class="say"><b>Say it like this</b>“It is knowingly kitschy — but the irony is carrying almost all of the meaning.”</p>
+    </div>
+    <div>
+      <h3>Sophisticated</h3>
+      <p class="gloss">Restrained, assured, quietly expensive. It withholds. Nothing in it is shouting, and the hierarchy is effortless.</p>
+      <span class="sig">How you would know</span>
+      <p>Generous negative space, one typeface, a muted palette, small type set well.</p>
+      <p class="not">Not the same as minimal — minimal is a quantity, sophisticated is a judgement. Plenty of minimal posters are simply empty.</p>
+      <p class="say"><b>Say it like this</b>“Sophisticated, in that it withholds: nothing here is asking for your attention.”</p>
+    </div>
+    <div>
+      <h3>Edgy</h3>
+      <p class="gloss">It takes a risk and knows it. Uncomfortable, confrontational, or formally aggressive.</p>
+      <span class="sig">How you would know</span>
+      <p>Cropping that cuts a face, harsh contrast, type pushed past legibility, an image that provokes.</p>
+      <p class="not">Edgy dates badly and can tip into shock for its own sake. Ask what the edge is arguing for.</p>
+      <p class="say"><b>Say it like this</b>“Edgy rather than merely loud — the crop makes you complicit in looking.”</p>
+    </div>
+  </div>
+
+  <div class="dfoot">
+    <p class="status">Four registers · and the terms that sit beside each</p>
+    <p class="status">Question 10</p>
+  </div>
+</div></section>
+
+<!-- 6 · REGISTER CHOICE -->
+<hr class="rule"><section class="band" id="which"><div class="wrap room">
+  <p class="tag">03 — Register · Six posters, described · name the register</p>
+  <h2 class="ftitle">Which of the four is it?</h2>
+
+  <div class="drill" id="d06"></div>
+
+  <div class="dfoot">
+    <p class="status" id="s06">0 / 6</p>
+    <p class="status">One word, then the reason</p>
+  </div>
+</div></section>
+
+<!-- 7 · COLLOCATIONS -->
+<hr class="rule"><section class="band" id="collocations"><div class="wrap room">
+  <p class="tag">04 — Collocation · Eight pairs · click a verb, then its partner</p>
+  <h2 class="ftitle">What a designer does to a page</h2>
+
+  <div class="match">
+    <div class="mcol" id="leftCol">
+      <p class="eyebrow">Verb</p>
+    </div>
+    <div class="mcol" id="rightCol">
+      <p class="eyebrow">Partner</p>
+    </div>
+  </div>
+
+  <p class="coda">Note the shape of every one of them: <b>verb + the thing it acts on</b>. You strike <i>a balance</i>, you do not strike <i>between</i>. You establish <i>a hierarchy</i>, you do not establish <i>clarity into a page</i>. The preposition is part of the word.</p>
+
+  <div class="dfoot">
+    <p class="status" id="matchStatus">0 / 8 matched</p>
+    <p class="status">Say the whole phrase aloud</p>
+  </div>
+</div></section>
+
+<!-- 8 · PRAISE SLANG -->
+<hr class="rule"><section class="band" id="praise"><div class="wrap room">
+  <p class="tag">05 — Register of praise · Six words · where can you actually use them?</p>
+  <h2 class="ftitle">Sick, slick, striking — same compliment, different room</h2>
+
+  <div class="drill" id="d08"></div>
+
+  <div class="dfoot">
+    <p class="status" id="s08">0 / 6</p>
+    <p class="status">Register is not politeness — it is who you are talking to</p>
+  </div>
+</div></section>
+
+<!-- 9 · CRITIQUE FRAMES -->
+<hr class="rule"><section class="band" id="hedge"><div class="wrap room">
+  <p class="tag">06 — The hedge · Six blunt statements · choose the professional version</p>
+  <h2 class="ftitle">Say the hard thing without starting a fight</h2>
+
+  <div class="teach">
+    <p>A critique is not a verdict. <b>Hedging is not weakness</b> — it leaves room for the designer to disagree, which is the whole point of showing them the poster. Soften the claim, never the observation.</p>
+  </div>
+
+  <div class="drill" id="d09"></div>
+
+  <div class="dfoot">
+    <p class="status" id="s09">0 / 6</p>
+    <p class="status">Soften the claim, keep the evidence</p>
+  </div>
+</div></section>
+
+<!-- 10 · UPGRADE THE CRITIQUE -->
+<hr class="rule"><section class="band" id="precision"><div class="wrap room">
+  <p class="tag">07 — Precision · Four vague remarks · choose the one that means something</p>
+  <h2 class="ftitle">From taste to evidence</h2>
+
+  <div class="drill tight" id="d10"></div>
+
+  <p class="coda">Every vague remark can be upgraded the same way: <b>name one decision, then name its consequence</b>. “The palette is restrained” is a decision. “So restrained that the date reads as an afterthought” is a consequence.</p>
+
+  <div class="dfoot">
+    <p class="status" id="s10">0 / 4</p>
+    <p class="status">If you cannot name it, you cannot fix it</p>
+  </div>
+</div></section>
+
+<!-- 11 · FIX THE OVERCLAIM -->
+<hr class="rule"><section class="band" id="overclaim"><div class="wrap room">
+  <p class="tag">08 — Overclaim · Eight remarks · right or wrong as critique?</p>
+  <h2 class="ftitle">Is this a critique, or just an opinion?</h2>
+
+  <div class="drill" id="d11"></div>
+
+  <div class="dfoot">
+    <p class="status" id="s11">0 / 8</p>
+    <p class="status">“Wrong” here means unusable in a crit, not untrue</p>
+  </div>
+</div></section>
+
+<!-- 12 · VERBS -->
+<hr class="rule"><section class="band" id="verbs"><div class="wrap room">
+  <p class="tag">09 — Discourse verbs · Six sentences · type the verb</p>
+  <h2 class="ftitle">Verbs that do the work</h2>
+
+  <div class="teach">
+    <p><b>to evoke</b> a feeling · <b>to convey</b> an idea · <b>to echo</b> a period or a style · <b>to subvert</b> a convention · <b>to juxtapose</b> two things · <b>to anchor</b> the eye · <b>to undercut</b> the message · <b>to reference</b> another work</p>
+  </div>
+
+  <div class="drill" id="d12"></div>
+
+  <div class="dfoot">
+    <p class="status" id="s12">0 / 6</p>
+    <button class="btn" data-check="d12">Check</button>
+  </div>
+</div></section>
+
+<!-- 13 · 60-SECOND CRITIC -->
+<hr class="rule"><section class="band" id="speaking"><div class="wrap room">
+  <p class="tag">10 — Speaking · Sixty seconds · five moves</p>
+  <h2 class="ftitle">The sixty-second critic</h2>
+
+  <div class="critic">
+    <ul class="moves">
+      <li><span class="mn">01</span><div><p class="mv"><b>First impression.</b> What you notice before you decide anything.</p><p class="mq">“What catches me first is…”</p></div></li>
+      <li><span class="mn">02</span><div><p class="mv"><b>Place it.</b> One register word — playful, kitschy, sophisticated, edgy — and the reason.</p><p class="mq">“It reads as…, largely because…”</p></div></li>
+      <li><span class="mn">03</span><div><p class="mv"><b>One thing that works.</b> A decision, not a compliment.</p><p class="mq">“I’m drawn to the way they’ve…”</p></div></li>
+      <li><span class="mn">04</span><div><p class="mv"><b>One thing that doesn’t.</b> Hedged, with evidence attached.</p><p class="mq">“There’s something slightly off about… — I keep reading the logo before the date.”</p></div></li>
+      <li><span class="mn">05</span><div><p class="mv"><b>One change.</b> The smallest edit that would fix it.</p><p class="mq">“It could benefit from more negative space around the headline.”</p></div></li>
+    </ul>
+
+    <div class="timerbox">
+      <p class="eyebrow">Timer</p>
+      <p class="clock" id="clock">60</p>
+      <div class="tbtns">
+        <button class="btn solid" id="tStart">Start</button>
+        <button class="btn" id="tReset">Reset</button>
+      </div>
+      <p>Choose any poster you know well — one on your wall, one in your portfolio, one you hate. Speak for the full minute without stopping.</p>
+      <p>Then do it again in forty seconds. The second version is always better.</p>
+    </div>
+  </div>
+
+  <div class="script">
+    <p class="eyebrow acc">What sixty seconds sounds like</p>
+    <p>“The first thing I notice is the date, at the top of the <i>reading path</i> — which makes me read the poster backwards. It reads as <i>sophisticated</i>: one grotesque, two inks, a great deal of paper left alone. I’m drawn to the <i>crop</i>, which cuts the figure at the shoulder so the image becomes a shape rather than a portrait. What doesn’t hold for me is the lower third: the <i>negative space</i> that keeps the top together turns into a gap, and the sponsor line floats without an <i>anchor</i>. If I could change one thing, I’d pull the type block down and let the image run to the <i>bleed</i>.”</p>
+  </div>
+
+  <div class="dfoot">
+    <p class="status">Five moves · one minute · no notes on the second attempt</p>
+    <p class="status">Record it on your phone</p>
+  </div>
+</div></section>
+
+<!-- 14 · PRODUCTION -->
+<hr class="rule"><section class="band" id="writing"><div class="wrap room">
+  <p class="tag">11 — Production · Write a critique · 150 words</p>
+  <h2 class="ftitle">Write the crit you would want to receive</h2>
+
+  <div class="prod">
+    <div class="prodleft">
+      <p class="task">Choose a poster you know — your own, or one you admire. Write <b>140–180 words</b> of critique using the five moves. Name at least <b>four composition terms</b> and <b>one register word</b>, and hedge every criticism.</p>
+
+      <div class="writebox">
+        <textarea id="prodBox" placeholder="First impression — place it — what works — what doesn’t — one change." aria-label="Your critique"></textarea>
+        <p class="wc" id="wc">0 words · target 140–180</p>
+      </div>
+    </div>
+
+    <div class="checks">
+      <h4>Before you hand it over</h4>
+      <button class="check"><span class="box"></span><span class="t">I named a focal point or a hierarchy</span></button>
+      <button class="check"><span class="box"></span><span class="t">I used <i>negative space</i> or <i>grid</i></span></button>
+      <button class="check"><span class="box"></span><span class="t">I used one register word: playful, kitschy, sophisticated, edgy</span></button>
+      <button class="check"><span class="box"></span><span class="t">I used a verb: <i>evokes, echoes, subverts, anchors</i></span></button>
+      <button class="check"><span class="box"></span><span class="t">Every criticism is hedged</span></button>
+      <button class="check"><span class="box"></span><span class="t">I named one change, not five</span></button>
+
+      <div class="model">
+        <button class="btn" id="modelBtn">Model answer</button>
+        <p id="modelText">What catches me first is the date, which is not what the poster is selling. It reads as <b>sophisticated</b> — one typeface, three colours, and a great deal of paper left empty — but the <b>hierarchy</b> is working against itself: the date sits at the top of the <b>reading path</b>, so I arrive at the event before I know what the event is. I am drawn to the way the image is <b>cropped</b> into the <b>bleed</b>; the crop does the work that a caption would otherwise have to do. There is something slightly off about the lower half, though. The <b>negative space</b> that makes the top feel assured turns into a gap at the bottom, and the sponsor line <b>floats</b> without anything to <b>anchor</b> it. If I could change one thing, I would pull the type block down and let the image carry the full height — the poster would <b>read as</b> one decision rather than two.</p>
+      </div>
+
+      <div class="marking">
+        <h5>How I would mark it</h5>
+        <p><i>Range first.</i> Four composition terms used naturally beat eight used mechanically.</p>
+        <p><i>Then precision.</i> One hedged criticism with evidence is worth more than five adjectives.</p>
+        <p><i>Then the change.</i> If the last sentence is not something you could actually do on Monday, the critique is not finished.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 15 · RECAP -->
+<hr class="rule"><section class="band" id="recap"><div class="wrap room">
+  <p class="tag">Recap · One page · the reference sheet</p>
+  <h2 class="ftitle">Everything you need to talk about a poster</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:20%">Group</th>
+        <th style="width:44%">Words</th>
+        <th style="width:36%">Use it when</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="k">Composition</td><td class="v">visual hierarchy · focal point · anchor point · negative space · grid · visual weight · reading path · cropping · juxtaposition · scale</td><td class="e">You are describing where the eye goes, and why.</td></tr>
+      <tr><td class="k">Register</td><td class="v">playful · kitschy · sophisticated · edgy · naive · retro · brutalist · decorative</td><td class="e">You are placing the work before judging it.</td></tr>
+      <tr><td class="k">Typography</td><td class="v">typeface vs font · display type · body copy · kerning · leading · weight · legible</td><td class="e">You are talking about the type as a decision.</td></tr>
+      <tr><td class="k">Colour</td><td class="v">palette · monochrome · duotone · muted · saturated · accent · complementary · clashing</td><td class="e">You are talking about relations, not favourites.</td></tr>
+      <tr><td class="k">Execution</td><td class="v">grain · halftone · screenprint · risograph · stock · bleed · registration · finish</td><td class="e">You are talking about how it was made.</td></tr>
+      <tr><td class="k">Critical</td><td class="v">clichéd · derivative · unresolved · overworked · muddled · heavy-handed · on the nose · self-indulgent</td><td class="e">You are naming the problem precisely.</td></tr>
+      <tr><td class="k">Praise</td><td class="v">restrained · assured · confident · witty · striking · understated</td><td class="e">You are praising in a room with a client.</td></tr>
+      <tr><td class="k">Slang</td><td class="v">sick · slick · dope · badass · next-level · neat · a gem · lit · fire</td><td class="e">You are with friends. Use sparingly, and never in writing.</td></tr>
+      <tr><td class="k">Verbs</td><td class="v">to evoke · to convey · to echo · to subvert · to juxtapose · to anchor · to undercut · to reference</td><td class="e">You are saying what the poster is <i>doing</i>.</td></tr>
+      <tr><td class="k">Hedges</td><td class="v">I’m drawn to… · there’s something slightly off about… · it feels a bit… · I’m not sure… works · I’m struggling to…</td><td class="e">You are criticising without closing the conversation.</td></tr>
+    </tbody>
+  </table>
+
+  <p class="coda">Ten groups and about ninety words. If you can use five from each row in a crit, you have more vocabulary for looking at a poster than most native speakers ever need — and and it takes two sessions, not two years.</p>
+
+  <div class="dfoot">
+    <p class="status">Poster design vocabulary · Revision 03</p>
+    <p class="status" id="recapScore">Running score 0 / 0</p>
+  </div>
+</div></section>
+
+
+<script>
+
+(function(){
+  var stats = {ok:0, done:0};
+  function paint(){
+    var el = document.getElementById('recapScore');
+    if (el) el.textContent = 'Running score ' + stats.ok + ' / ' + stats.done;
+  }
+  function norm(s){
+    return s.toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/[.,!?;:]/g,'').replace(/\s+/g,' ').trim();
+  }
+  function setStatus(id, ok, total){
+    var el = document.getElementById('s' + id);
+    if (el) el.textContent = ok + ' / ' + total;
+  }
+
+  /* ---------- generic choice drill ---------- */
+  function choice(id, items){
+    var host = document.getElementById('d' + id);
+    if (!host) return;
+    var total = 0;
+    items.forEach(function(it, idx){
+      var d = document.createElement('div');
+      d.className = 'item';
+      var html = '<span class="n">' + (idx+1 < 10 ? '0' : '') + (idx+1) + '</span><div class="body">';
+      if (it.lead) html += '<p class="lead">' + it.lead + '</p>';
+      html += '<p class="sent">' + it.s + '</p><p class="note">' + it.note + '</p></div>';
+      d.innerHTML = html;
+      var slot = document.createElement('span');
+      slot.className = 'slot';
+      slot.style.flex = '0 0 auto';
+      it.o.forEach(function(o){
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = o.t;
+        b.dataset.ok = o.ok ? '1' : '0';
+        slot.appendChild(b);
+        total++;
+      });
+      d.appendChild(slot);
+      host.appendChild(d);
+    });
+
+    var correct = 0;
+    host.addEventListener('click', function(e){
+      var b = e.target.closest('.slot button');
+      if (!b || b.disabled) return;
+      var slot = b.parentNode;
+      if (slot.dataset.done) return;
+      slot.dataset.done = '1';
+      var ok = b.dataset.ok === '1';
+      b.classList.add(ok ? 'ok' : 'no');
+      if (!ok){
+        Array.prototype.forEach.call(slot.querySelectorAll('button'), function(x){
+          if (x.dataset.ok === '1') x.classList.add('ok');
+        });
+      }
+      Array.prototype.forEach.call(slot.querySelectorAll('button'), function(x){ x.disabled = true; });
+      var body = slot.closest('.item');
+      if (body) body.querySelector('.note').classList.add('show');
+      if (ok) correct++;
+      stats.done++; if (ok) stats.ok++;
+      paint();
+      setStatus(id, correct, items.length);
+    });
+  }
+
+  /* ---------- type-in ---------- */
+  function typeIn(id, items){
+    var host = document.getElementById('d' + id);
+    if (!host) return;
+    items.forEach(function(it, idx){
+      var d = document.createElement('div');
+      d.className = 'item';
+      d.innerHTML = '<span class="n">' + (idx+1 < 10 ? '0' : '') + (idx+1) + '</span>' +
+        '<div class="body tbody">' +
+        '<p class="sent">' + it.s + '</p>' +
+        '<input class="tin" type="text" aria-label="verb ' + (idx+1) + '" placeholder="' + 'verb' + '">' +
+        '</div>';
+      host.appendChild(d);
+    });
+    var btn = document.querySelector('[data-check="d' + id + '"]');
+    if (!btn) return;
+    btn.addEventListener('click', function(){
+      var ok = 0;
+      Array.prototype.forEach.call(host.querySelectorAll('.item'), function(it, idx){
+        var inp = it.querySelector('.tin');
+        var v = norm(inp.value).replace(/^to\s+/, '');
+        var hit = items[idx].ans.some(function(a){ return norm(a) === v; });
+        inp.classList.remove('ok','bad');
+        inp.classList.add(hit ? 'ok' : 'bad');
+        if (hit) ok++;
+      });
+      stats.done += items.length; stats.ok += ok; paint();
+      setStatus(id, ok, items.length);
+    });
+  }
+
+  /* ---------- right / wrong ---------- */
+  function rightWrong(id, items){
+    var host = document.getElementById('d' + id);
+    if (!host) return;
+    var ok = 0;
+    items.forEach(function(it, idx){
+      var d = document.createElement('div');
+      d.className = 'item';
+      d.innerHTML = '<span class="n">' + (idx+1 < 10 ? '0' : '') + (idx+1) + '</span>' +
+        '<div class="body"><p class="sent">' + it.s + '</p><p class="note">' + it.note + '</p></div>' +
+        '<div class="rw"><button type="button" data-v="1">Critique</button><button type="button" data-v="0">Opinion</button></div>';
+      d.dataset.ans = it.ans ? '1' : '0';
+      host.appendChild(d);
+    });
+    host.addEventListener('click', function(e){
+      var b = e.target.closest('.rw button');
+      if (!b) return;
+      var row = b.closest('.item');
+      if (row.dataset.done) return;
+      row.dataset.done = '1';
+      var hit = b.dataset.v === row.dataset.ans;
+      b.classList.add(hit ? 'ok' : 'no');
+      if (!hit){
+        var other = row.querySelector('.rw button[data-v="' + row.dataset.ans + '"]');
+        if (other) other.classList.add('ok');
+      }
+      row.querySelector('.note').classList.add('show');
+      if (hit) ok++;
+      stats.done++; if (hit) stats.ok++; paint();
+      setStatus(id, ok, items.length);
+    });
+  }
+
+  /* ================= FRAME 2 ================= */
+  choice('01', [
+    {s:'Eleven typefaces, four photographs, a starburst and the date three times.', note:'No <b>hierarchy</b>: everything is asking to be read first, so nothing is.', o:[{t:'Overworked',ok:1},{t:'Restrained'},{t:'Understated'}]},
+    {s:'One line of type, bottom left, ninety per cent of the paper left empty.', note:'Restraint only works if the <b>focal point</b> holds. Here it does.', o:[{t:'Assured and restrained',ok:1},{t:'Cluttered'},{t:'Unresolved'}]},
+    {s:'Blush pink, soft focus, a model’s shoulder, sans-serif lower case.', note:'Competent, and so familiar it barely registers. That is <b>clichéd</b>, not bad.', o:[{t:'Clichéd',ok:1},{t:'Brutalist'},{t:'Derivative of a specific studio'}]},
+    {s:'Hand-drawn lettering, photocopied texture, everything slightly crooked — deliberately.', note:'The distinction from your own notes: <b>deliberately amateurish</b> rather than poorly executed.', o:[{t:'Deliberately amateurish',ok:1},{t:'Poorly executed'},{t:'Heavy-handed'}]}
+  ]);
+
+  /* ================= FRAME 3 · 12 questions ================= */
+  (function(){
+    var qs = [
+      ['What catches your eye first, and why?','Focal point'],
+      ['How would you describe the poster’s overall aesthetic?','Register'],
+      ['What mood or atmosphere does it convey?','Mood words'],
+      ['Do the colours complement one another or clash?','Colour relations'],
+      ['Is the visual hierarchy clear? What do you notice first, second, third?','Hierarchy'],
+      ['Does the typography suit the subject matter?','Type–subject fit'],
+      ['Is there enough negative space, or does it feel cluttered?','Density'],
+      ['What do you think the designer is trying to communicate?','Concept'],
+      ['Does it rely on familiar visual conventions or challenge them?','Convention vs subversion'],
+      ['Would you describe it as playful, kitschy, sophisticated or edgy?','The four registers'],
+      ['Is it effective at communicating information, creating a mood, or both?','Function'],
+      ['What would you change to make it more effective?','The whole thing']
+    ];
+    var host = document.getElementById('q12');
+    var opened = 0;
+    qs.forEach(function(q, i){
+      var d = document.createElement('div');
+      d.innerHTML = '<div class="q"><span class="k">' + (i+1 < 10 ? '0' : '') + (i+1) + '</span><p>' + q[0] + '</p></div>' +
+        '<p class="tgt">Testing: ' + q[1] + '</p>';
+      d.addEventListener('click', function(){
+        if (d.classList.contains('on')) return;
+        d.classList.add('on'); opened++;
+        document.getElementById('q12count').textContent = opened + ' / 12 opened';
+      });
+      host.appendChild(d);
+    });
+  })();
+
+  /* ================= FRAME 4 · flashcards ================= */
+  (function(){
+    var cards = [
+      ['visual hierarchy','The order in which the eye reads things.','“The hierarchy puts the date above the name.”'],
+      ['focal point','The one place the eye lands first.','“The red circle is the focal point — everything else supports it.”'],
+      ['anchor point','Something that holds the composition still.','“The rule at the foot anchors the whole layout.”'],
+      ['negative space','The area left empty, on purpose.','“It could benefit from more negative space around the headline.”'],
+      ['grid','The underlying structure the elements sit on.','“The grid is rigorous; the image breaks it twice.”'],
+      ['visual weight','How heavy an element feels, regardless of size.','“The small black block carries more weight than the photograph.”'],
+      ['reading path','The route the eye takes through the page.','“My reading path starts at the logo, which is the wrong end.”'],
+      ['cropping','Cutting an image to change what it says.','“The crop does the work a caption would have done.”'],
+      ['juxtaposition','Two things placed together to make a third meaning.','“The juxtaposition of luxury type and cheap stock is the joke.”'],
+      ['scale','The size relationship between elements.','“The scale shift is what makes it read as playful.”']
+    ];
+    var host = document.getElementById('cards');
+    cards.forEach(function(c, i){
+      var b = document.createElement('button');
+      b.className = 'flip';
+      b.innerHTML = '<span class="flip-in">' +
+        '<span class="flip-f"><span class="fnum">' + (i+1 < 10 ? '0' : '') + (i+1) + '</span><span class="fterm">' + c[0] + '</span></span>' +
+        '<span class="flip-b"><span class="fnum">' + (i+1 < 10 ? '0' : '') + (i+1) + '</span>' +
+        '<span class="fdef">' + c[1] + '</span><span class="fex">' + c[2] + '</span></span>' +
+        '</span>';
+      b.addEventListener('click', function(){ b.classList.toggle('on'); });
+      host.appendChild(b);
+    });
+  })();
+
+  /* ================= FRAME 6 · register ================= */
+  choice('06', [
+    {s:'A visual pun: a coffee cup scaled up to the size of the building behind it.', note:'A <b>visual pun</b> built on scale: a joke the poster makes on purpose.', o:[{t:'playful',ok:1},{t:'kitschy'},{t:'sophisticated'}]},
+    {s:'Gold script, a sunset gradient, and the word “Dream” in quotation marks.', note:'Sentimental, over-familiar decoration, and the quotation marks hint at irony: <b>kitschy</b>.', o:[{t:'kitschy',ok:1},{t:'edgy'},{t:'sophisticated'}]},
+    {s:'One typeface at 9pt, a wide margin, an image that occupies a quarter of the page.', note:'One typeface, wide margins, a small image: it <b>withholds</b>. That is <b>sophisticated</b>.', o:[{t:'sophisticated',ok:1},{t:'playful'},{t:'edgy'}]},
+    {s:'A face cropped at the eyes, inverting to acid green, with type set over the mouth.', note:'Cropped at the eyes, harsh colour, type over the mouth: <b>edgy</b>, formally aggressive.', o:[{t:'edgy',ok:1},{t:'kitschy'},{t:'sophisticated'}]},
+    {s:'Hand-lettered numbers, wonky arrows, three colours used like a children’s book.', note:'Hand-lettered and wonky, like a children’s book: <b>playful</b>, and controlled.', o:[{t:'playful',ok:1},{t:'edgy'},{t:'kitschy'}]},
+    {s:'Uncoated stock, blind embossing, a single line of small serif type at the foot.', note:'Uncoated stock, blind embossing, small serif: quietly expensive, so <b>sophisticated</b>.', o:[{t:'sophisticated',ok:1},{t:'playful'},{t:'edgy'}]}
+  ]);
+
+  /* ================= FRAME 7 · matcher ================= */
+  (function(){
+    var pairs = [
+      ['to establish','a clear hierarchy'],
+      ['to draw the eye','to the focal point'],
+      ['to leave','enough negative space'],
+      ['to push','the type past legibility'],
+      ['to crop','the image hard'],
+      ['to strike','a balance between text and image'],
+      ['to undercut','the message'],
+      ['to read','as a comment on']
+    ];
+    var left = document.getElementById('leftCol'), right = document.getElementById('rightCol');
+    pairs.forEach(function(p){
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.textContent = p[0];
+      b.dataset.pair = p[0];
+      left.appendChild(b);
+    });
+    var shuffled = pairs.slice().sort(function(a,b){ return (a[1].length % 3) - (b[1].length % 3); });
+    shuffled.forEach(function(p){
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.textContent = p[1];
+      b.dataset.pair = p[0];
+      right.appendChild(b);
+    });
+
+    var sel = null, matched = 0;
+    Array.prototype.forEach.call(document.querySelectorAll('#leftCol .tile, #rightCol .tile'), function(t){
+      t.addEventListener('click', function(){
+        if (t.dataset.done === '1') return;
+        if (!sel){ sel = t; t.classList.add('sel'); return; }
+        if (sel === t){
+          t.classList.remove('sel'); sel = null; return;
+        }
+        if (sel.parentNode === t.parentNode){
+          sel.classList.remove('sel'); sel = t;
+          t.style.borderColor = 'var(--accent)'; t.style.color = 'var(--accent)'; return;
+        }
+        if (sel.dataset.pair === t.dataset.pair){
+          [sel, t].forEach(function(x){
+            x.dataset.done = '1';
+            x.classList.add('done'); x.classList.remove('sel'); x.textContent = x.textContent + ' ✓';
+          });
+          matched++;
+          document.getElementById('matchStatus').textContent = matched + ' / 8 matched';
+          if (matched === 8){
+            document.getElementById('matchStatus').textContent = '8 / 8 — complete';
+            stats.done += 8; stats.ok += 8; paint();
+          }
+          sel = null;
+        } else {
+          var a = sel;
+          [a, t].forEach(function(x){ x.classList.add('bad'); });
+          setTimeout(function(){
+            [a, t].forEach(function(x){ x.classList.remove('bad','sel'); });
+          }, 320);
+          sel = null;
+        }
+      });
+    });
+  })();
+
+  /* ================= FRAME 8 · slang ================= */
+  choice('08', [
+    {lead:'To a designer friend, looking at their poster.', s:'“This is slick.”', note:'Approval with a hint of suspicion — <b>slick</b> means polished, possibly too smooth.', o:[{t:'Right',ok:1},{t:'Wrong'}]},
+    {lead:'In a written pitch to a client.', s:'“This direction is sick.”', note:'<b>Sick</b> is spoken slang. In writing to a client it reads as a mistake, not as enthusiasm.', o:[{t:'Right'},{t:'Wrong',ok:1}]},
+    {lead:'In a portfolio review with an art director.', s:'“The composition is striking, but the concept is harder to read.”', note:'<b>Striking</b> is the one praise word that works in every room. Pair it with a real observation.', o:[{t:'Right',ok:1},{t:'Wrong'}]},
+    {lead:'In an email to a client who is thirty years older than you.', s:'“The new palette is fire.”', note:'<b>Fire</b> dates in about eighteen months and marks the sender as young. Say <b>strong</b> or <b>confident</b>.', o:[{t:'Right'},{t:'Wrong',ok:1}]},
+    {lead:'In a tutorial, describing someone else’s work.', s:'“It’s a neat solution — nothing wasted.”', note:'<b>Neat</b> is quiet British approval, and it usually means economical rather than impressive. Use it precisely.', o:[{t:'Right',ok:1},{t:'Wrong'}]},
+    {lead:'In a written critique for a class.', s:'“Honestly, this is dope.”', note:'<b>Dope</b> is US slang and already slightly dated. Fine aloud, wrong on paper.', o:[{t:'Right'},{t:'Wrong',ok:1}]}
+  ]);
+
+  /* ================= FRAME 9 · hedges ================= */
+  choice('09', [
+    {s:'The composition is bad.', note:'Name the problem, hedge the claim. <b>“Slightly off”</b> is a designer’s judgement; “bad” is a verdict.', o:[{t:'There’s something slightly off about the composition.',ok:1},{t:'The composition is objectively wrong.'},{t:'I don’t like the composition.'}]},
+    {s:'You have used too many elements.', note:'Hedged, specific, and it points at a fix: <b>overworked</b> names the problem without insulting the person.', o:[{t:'The design feels a bit overworked.',ok:1},{t:'You have overcomplicated everything.'},{t:'There is too much stuff on it.'}]},
+    {s:'The typography doesn’t fit.', note:'<b>“Feels a little out of place”</b> keeps the door open; the observation is still precise.', o:[{t:'The typography feels a little out of place.',ok:1},{t:'The typography is wrong.'},{t:'I would never have chosen that typeface.'}]},
+    {s:'These colours don’t work.', note:'<b>“I’m not sure … works”</b> is the standard professional hedge. It invites a reply instead of ending the conversation.', o:[{t:'I’m not sure the colour palette works.',ok:1},{t:'The colours are terrible.'},{t:'Nobody will like these colours.'}]},
+    {s:'This is confusing.', note:'<b>“Visually engaging, but…”</b> gives credit first, which is what makes the second half land.', o:[{t:'It’s visually engaging, but I’m struggling to understand the concept.',ok:1},{t:'This makes no sense.'},{t:'I don’t get what you were trying to do.'}]},
+    {s:'It looks cheap, but on purpose.', note:'The distinction from your notes: <b>deliberately amateurish rather than poorly executed</b>.', o:[{t:'It feels deliberately amateurish rather than poorly executed.',ok:1},{t:'It looks cheap.'},{t:'It looks like a student made it.'}]}
+  ]);
+
+  /* ================= FRAME 10 · precision ================= */
+  choice('10', [
+    {lead:'A colleague says:', s:'“The colours are nice.”', note:'Nice is not a critique. <b>Restrained</b> describes a decision, and the count proves it.', o:[{t:'The palette is restrained: two inks and one accent, used once.',ok:1},{t:'I really like the colours, they’re nice.',ok:0},{t:'The colours are very beautiful and work well.',ok:0}]},
+    {lead:'They say:', s:'“It’s messy.”', note:'“Messy” describes your reaction. <b>Unresolved</b> describes the page, and names the cause.', o:[{t:'The grid is unresolved — three elements compete for the same focal point.',ok:1},{t:'It’s messy and hard to look at.',ok:0},{t:'There are too many things going on here.',ok:0}]},
+    {lead:'They say:', s:'“I don’t get it.”', note:'Admitting the difficulty while crediting the surface is what makes this a critique rather than a complaint.', o:[{t:'It’s visually striking, but I’m struggling to understand the concept.',ok:1},{t:'I don’t understand this at all.',ok:0},{t:'The concept is unclear.',ok:0}]},
+    {lead:'They say:', s:'“It looks cheap.”', note:'This is the whole lesson: <b>deliberately amateurish</b> is a choice; <b>poorly executed</b> is an accident. Saying which one changes everything.', o:[{t:'The halftone and the stock read as a deliberate lo-fi choice, not a budget one.',ok:1},{t:'It looks cheap and unprofessional.',ok:0},{t:'The printing looks bad.',ok:0}]}
+  ]);
+
+  /* ================= FRAME 11 · overclaim ================= */
+  rightWrong('11', [
+    {s:'“This poster is bad because I don’t like the colours.”', ans:false, note:'An opinion stated as a conclusion. <b>“I don’t like it”</b> is allowed — as a starting point, not as the argument.'},
+    {s:'“The hierarchy collapses after the headline — I read the sponsor logo before the date.”', ans:true, note:'A claim with evidence you could go and check. This is the model.'},
+    {s:'“The designer clearly didn’t think about the audience.”', ans:false, note:'Mind-reading. You can describe the effect on you; you cannot know what was thought.'},
+    {s:'“The palette is doing most of the work here; the type is almost neutral.”', ans:true, note:'Comparative and specific. Both halves could be argued with — which is fine.'},
+    {s:'“Everyone will hate this.”', ans:false, note:'An unsupported prediction, and it cannot be tested. Say <b>“it may alienate…”</b> and name who.'},
+    {s:'“The negative space at the top makes the date feel like an afterthought.”', ans:true, note:'A compositional observation with a consequence attached. Exactly right.'},
+    {s:'“It’s derivative of Swiss poster design, but it earns the reference.”', ans:true, note:'Two judgements, one concession. This is how you say “derivative” without ending a friendship.'},
+    {s:'“This is objectively the worst poster in the show.”', ans:false, note:'<b>Objectively</b> plus a superlative. There is no objective ranking of posters; there is only argued judgement.'}
+  ]);
+
+  /* ================= FRAME 12 · verbs ================= */
+  typeIn('12', [
+    {s:'The poster ___ a 1970s Swiss aesthetic without copying it.', ans:['echoes','echo'], ph:'echoes'},
+    {s:'The image ___ a sense of unease that the copy never explains.', ans:['evokes','evoke'], ph:'evokes'},
+    {s:'The designer ___ the convention by setting the title upside down.', ans:['subverts','subvert'], ph:'subverts'},
+    {s:'The photograph ___ the promise of the headline.', ans:['undercuts','undercut'], ph:'undercuts'},
+    {s:'The huge numeral ___ the eye at the top of the page.', ans:['anchors','anchor'], ph:'anchors'},
+    {s:'The layout ___ a luxury brand with a cheap printing method.', ans:['juxtaposes','juxtapose'], ph:'juxtaposes'}
+  ]);
+
+  /* ================= TIMER ================= */
+  (function(){
+    var clock = document.getElementById('clock');
+    var start = document.getElementById('tStart');
+    var reset = document.getElementById('tReset');
+    var left = 60, timer = null;
+    function render(){
+      clock.textContent = left < 10 ? '0' + left : left;
+      clock.className = 'clock' + (timer ? ' run' : '') + (left === 0 ? ' done' : '');
+    }
+    function stop(){
+      clearInterval(timer); timer = null;
+      start.textContent = 'Start';
+      render();
+    }
+    start.addEventListener('click', function(){
+      if (timer){ stop(); return; }
+      if (left === 0) left = 60;
+      start.textContent = 'Pause';
+      timer = setInterval(function(){
+        left--;
+        if (left <= 0){ left = 0; stop(); }
+        render();
+      }, 1000);
+      render();
+    });
+    reset.addEventListener('click', function(){ stop(); left = 60; render(); });
+    render();
+  })();
+
+  /* ================= PRODUCTION ================= */
+  var pb = document.getElementById('prodBox');
+  if (pb){
+    var wcEl = document.getElementById('wc');
+    pb.addEventListener('input', function(){
+      var w = pb.value.trim().split(/\s+/).filter(function(x){ return x.length; }).length;
+      wcEl.textContent = w + ' words · target 140–180';
+      wcEl.classList.toggle('ok', w >= 140 && w <= 180);
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.check'), function(c){
+    c.addEventListener('click', function(){ c.classList.toggle('ticked'); });
+  });
+  var mb = document.getElementById('modelBtn');
+  if (mb){
+    mb.addEventListener('click', function(){
+      var p = document.getElementById('modelText');
+      p.classList.toggle('show');
+      mb.textContent = p.classList.contains('show') ? 'Hide model answer' : 'Model answer';
+    });
+  }
+
+    paint();
+})();
+
+</script>
+</body>
+</html>

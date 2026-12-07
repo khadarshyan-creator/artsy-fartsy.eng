@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everything feels faintly Paloma Wool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Poster design vocabulary — native site-style lesson. Wall-label hero, numbered rooms, inline self-marking drills. */
+:root{color-scheme:light;--bg:#ececea;--card:#f7f7f5;--ink:#2a1a4a;--soft:#5d4f78;--line:#c9c4d4;--acc:#d6246e;--ok:#2f7a4f;--wrong:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,48px)}h3{font-size:26px}
+p{max-width:68ch;margin:0}a{color:var(--ink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+.rule{border:0;border-top:1px solid var(--ink);margin:0}
+button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.room{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.tag{font-size:14px;color:var(--soft)}
+.eyebrow{font-size:14px;color:var(--soft)}.eyebrow.acc{color:var(--acc);font-weight:600}
+.lede{font-size:18px}
+.hero{padding-top:clamp(36px,6vw,80px)}
+.back{margin:0 0 18px;font-size:15px}
+.label{background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(42,26,74,.35);padding:clamp(22px,4vw,48px);max-width:900px}
+.label .who{font-family:"Bebas Neue";font-size:clamp(44px,7.4vw,86px);line-height:.95}
+.label .who span{color:var(--acc)}
+.label .what{font-size:clamp(19px,2.4vw,25px);font-weight:500;margin:10px 0 2px;max-width:60ch}
+.label .meta{color:var(--soft);font-size:14.5px}
+.label hr{border:0;border-top:1px solid var(--ink);margin:20px 0}
+.bodytxt{font-size:19px;border-left:3px solid var(--acc);padding-left:16px}
+.axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin-top:22px}
+.axes div{border-top:1px solid var(--ink);padding-top:8px}
+.axes h5{margin:0 0 4px;font:600 14.5px Outfit}.axes p{font-size:14.5px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14px}
+.chip.a{background:var(--ink);color:var(--bg)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:30px;font-size:15px}
+.toc a{text-decoration:none;border-bottom:1px solid var(--line)}.toc a:hover{border-color:var(--acc)}
+.coda{color:var(--soft);font-size:15.5px}.coda b{color:var(--ink)}
+.teach{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:68ch}
+.diagstrip,.axes2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
+.diagstrip div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.diagstrip h5{margin:0 0 4px;font:600 15px Outfit}.diagstrip p{font-size:15px;color:var(--soft)}
+.dfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.status{font-size:14px;color:var(--soft)}
+.btn{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}
+.btn:hover,.btn.solid{background:var(--ink);color:var(--bg)}
+/* drills */
+.drill{border-top:1px solid var(--ink)}
+.item{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.item .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1;width:34px;flex:0 0 auto}
+.item .body{flex:1 1 320px}
+.lead{font-size:14px;color:var(--soft)}.sent{font-size:17px;font-weight:500}
+.note{display:none;margin-top:8px;font-size:15px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.note.show{display:block}
+.slot,.rw{display:flex!important;flex-wrap:wrap;gap:8px;flex:1 1 280px!important;justify-content:flex-start;max-width:100%}
+.slot button,.rw button{max-width:100%;border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left}
+.slot button:hover:not(:disabled),.rw button:hover{background:var(--ink);color:var(--bg)}
+.slot button.ok,.rw button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.slot button.no,.rw button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.slot button:disabled{cursor:default}
+.tbody{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.tbody .sent{flex:1 1 280px}
+.tin{width:180px;max-width:100%;border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px}
+.tin.ok{border-color:var(--ok);background:#e3f1e8}.tin.bad{border-color:var(--wrong);background:#f8e4e2}
+/* 12 questions */
+.q12{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px;cursor:pointer}
+.q12>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.q12 .q{display:flex;gap:12px}.q12 .k{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.tgt{display:none;margin-top:8px;font-size:14px;color:var(--acc);font-weight:600}
+.q12>div.on{background:var(--ink);color:var(--bg)}.q12>div.on .tgt{display:block;color:#f4a9c8}.q12>div.on .k{color:#f4a9c8}
+/* flashcards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.flip{border:1px solid var(--line);background:var(--card);padding:0;min-height:150px;text-align:left}
+.flip-in{display:block;padding:14px 16px}
+.flip-f,.flip-b{display:flex;flex-direction:column;gap:8px}.flip-b{display:none}
+.flip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.flip.on .flip-f{display:none}.flip.on .flip-b{display:flex}
+.fnum{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}.flip.on .fnum{color:#f4a9c8}
+.fterm{font-family:"Bebas Neue";font-size:32px;line-height:1}
+.fdef{font-weight:500}.fex{font-size:14.5px;opacity:.85}
+/* registers */
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.reg>div{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.reg h3{color:var(--acc)}.gloss{font-weight:500}
+.sig{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.not{font-size:15px;color:var(--soft)}
+.say{border-top:1px solid var(--line);padding-top:8px;font-style:italic}.say b{display:block;font-style:normal;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:600}
+/* matcher */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.mcol{display:flex;flex-direction:column;gap:8px}
+.mcol .eyebrow{border-bottom:1px solid var(--ink);padding-bottom:7px}
+.tile{border:1px solid var(--line);background:var(--card);text-align:left;padding:9px 12px;min-height:50px;display:flex;align-items:center;font-size:15px}
+.tile:hover{border-color:var(--ink)}
+.tile.sel{border-color:var(--acc);color:var(--acc)}.tile.bad{border-color:var(--wrong)}
+.tile.done{background:#e3f1e8;border-color:transparent;color:var(--ok);cursor:default}
+@media(max-width:560px){.match{grid-template-columns:1fr}}
+/* speaking */
+.critic{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.critic{grid-template-columns:1fr}}
+.moves{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.moves li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.mq{font-style:italic;color:var(--soft);margin-top:2px}
+.timerbox{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-self:start}
+.clock{font-family:"Bebas Neue";font-size:84px;line-height:1}.clock.run{color:var(--acc)}.clock.done{color:var(--ok)}
+.tbtns{display:flex;gap:8px;flex-wrap:wrap}
+.script{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:75ch}
+/* writing */
+.prod{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.task{margin-bottom:12px}
+.writebox textarea{width:100%;min-height:280px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
+.wc{font-size:14px;color:var(--soft);margin-top:6px}.wc.ok{color:var(--ok);font-weight:600}
+.checks{display:flex;flex-direction:column;gap:8px}.checks h4{font-size:26px}
+.check{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);padding:10px 12px;min-height:44px}
+.box{flex:0 0 20px;height:20px;border:1.5px solid var(--ink);margin-top:2px;position:relative}
+.check.ticked .box{background:var(--acc);border-color:var(--acc)}.check.ticked .box::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:14px;line-height:17px;text-align:center}
+.model{margin-top:10px}#modelText{display:none;margin-top:10px;background:var(--card);border-left:3px solid var(--acc);padding:14px 16px}#modelText.show{display:block}
+.marking{margin-top:10px;border-top:1px solid var(--ink);padding-top:10px;font-size:15px}.marking h5{margin:0 0 6px;font:600 15px Outfit}.marking p{margin-bottom:6px}
+/* recap table */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);border-bottom:1px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td.k{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}
+@media(max-width:700px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--ink);padding:10px 0}td{border:0;padding:3px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:14px}
+.grid2.stack{grid-template-columns:1fr}
+.gcell{background:var(--card);border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.gs{font-weight:500;font-size:17px;max-width:none}
+.gcell .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.gcell .chips button{border:1px solid var(--ink);background:var(--bg);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left;max-width:100%}
+.gcell .chips button:hover:not(:disabled){background:var(--ink);color:var(--bg)}
+.gcell .chips button.ok{background:var(--ok);border-color:var(--ok);color:#fff}.gcell .chips button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.gcell .chips button:disabled{cursor:default}
+.read-pull{font-family:"Bebas Neue";font-size:clamp(28px,4vw,40px);line-height:1.05;color:var(--acc);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0;max-width:none}
+.read-note{background:var(--card);border-left:3px solid var(--acc);padding:14px 18px;font-size:16px;max-width:none}
+.read-loose{gap:16px}
+.speak{border-left:3px solid var(--acc);padding-left:16px}.speak .b{font-size:17px}
+.prompt b{display:block;color:var(--acc);font-weight:600}
+.phrase.show{display:block}
+.k{}
+.reveal{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:8px 16px;min-height:44px;margin-top:6px}.reveal:hover{background:var(--ink);color:var(--bg)}
+.phrase{display:none;font-style:italic;margin-top:6px}
+
+</style>
+</head>
+<body>
+
+<header class="band hero"><div class="wrap">
+  <p class="back"><a href="../#english">&larr; All things English</a></p>
+  <div class="label">
+    <div class="who">Everything feels faintly <span>Paloma Wool</span></div>
+    <div class="what">A reading lesson on taste, devotion and the vocabulary of a brand</div>
+    <p class="meta">Design · [Level: to be added] · built on an article about Paloma Lanna · 16 parts, all self-marking</p>
+    <hr>
+    <p class="bodytxt">“It transcends sartorial allegiance — people seem intent on inhabiting the Paloma Wool universe itself.”</p>
+    <div class="axes">
+      <div><h5>01 · Read</h5><p>Five paragraphs, twenty-five clickable glosses, then three tests of what you took in.</p></div>
+      <div><h5>02 · Name</h5><p>Ten cards, a partnership matcher, and exercises that separate close synonyms.</p></div>
+      <div><h5>03 · Argue</h5><p>Time prepositions, six discussion questions, and a brand portrait of your own.</p></div>
+    </div>
+    <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Reading</span><span class="chip">Vocabulary</span><span class="chip">Writing</span></div>
+  </div>
+  <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#reading1">Reading</a><a href="#gist">Gist</a><a href="#close">True or false</a><a href="#lexisA">Lexis</a><a href="#collocation">Collocations</a><a href="#precision">Precision</a><a href="#transform">Transformation</a><a href="#grammar">Grammar</a><a href="#discussion">Discussion</a><a href="#writing">Writing</a><a href="#recap">Recap</a></nav>
+</div></header>
+<!-- 2 · WARM-UP -->
+<hr class="rule"><section class="band" id="warmup"><div class="wrap room">
+  <p class="tag">00 — Warm-up · 4 min · speaking</p>
+  <h2 class="ftitle">Before you read: brand loyalty, honestly</h2>
+  <div class="drill" id="warm">
+    <div class="item"><span class="n">01</span><div class="body"><p class="sent">Name a brand you have bought from more than three times. Why that one?</p>
+      <button class="reveal" data-target="p1">Useful phrase</button>
+      <p class="note" id="p1">“I keep coming back because they have never once made me feel like a customer.”</p></div></div>
+    <div class="item"><span class="n">02</span><div class="body"><p class="sent">Have you ever queued for something? What, and how long?</p>
+      <button class="reveal" data-target="p2">Useful phrase</button>
+      <p class="note" id="p2">“I lined up for two hours, which I would never do for a shop — but this was not a shop.”</p></div></div>
+    <div class="item"><span class="n">03</span><div class="body"><p class="sent">Could you recognise a brand with the logo covered? What gives it away?</p>
+      <button class="reveal" data-target="p3">Useful phrase</button>
+      <p class="note" id="p3">“I’d know it from the palette alone — that particular wash of blue and the deliberate awkwardness of the crop.”</p></div></div>
+    <div class="item"><span class="n">04</span><div class="body"><p class="sent">Is that a good thing for a designer, or a trap?</p>
+      <button class="reveal" data-target="p4">Useful phrase</button>
+      <p class="note" id="p4">“It is a compliment until it becomes the only thing you can be asked to do.”</p></div></div>
+  </div>
+  <p class="coda">This text is about a label whose customers do not just wear it. <b>They move into it</b> — and the writer is trying to work out why that happened to her too.</p>
+  <div class="dfoot">
+    <p class="status">Four questions · no vocabulary yet, just opinions</p>
+    <p class="status">Then read</p>
+  </div>
+</div></section>
+<!-- 3 · READING I -->
+<hr class="rule"><section class="band" id="reading1"><div class="wrap room">
+  <p class="tag">01 — Reading I · Paragraphs 1–2 · click the underlined words</p>
+  <h2 class="ftitle">The family line</h2>
+  <div class="readwrap">
+    <div class="read-body">
+      <p>There is something <button class="gl" data-term="ancestral">ancestral</button> about Paloma Wool not immediately visible—the genes of the business have <button class="gl" data-term="traversed">traversed</button> Lanna’s family line like an eye color. In her teens, Lanna got her start in the fashion business at her parents’ label, Nice Things, where her mother served as the creative force and her father as the head business honcho, a corporate model replicated between Lanna and her husband today.</p>
+      <p>A generation further back, Lanna’s grandparents were <button class="gl" data-term="proponents">proponents</button> of <button class="gl" data-term="vibrant">vibrant</button>, <button class="gl" data-term="idiosyncratic">idiosyncratic</button> fashion in the designer’s hometown of San Sebastián, despite the <button class="gl" data-term="austerity">austerity</button> of Franco’s Spain. Her mother, also named Paloma, pieced together the future fashion <button class="gl" data-term="empire">empire</button> from the family’s small boutique.</p>
+      <p class="read-note">Nothing in this paragraph was chosen by the founder. The shop, the town and the taste all arrived before she did — <b>which is what “ancestral” means here</b>.</p>
+    </div>
+    <aside class="glpanel">
+      <p class="eyebrow">Glossary</p>
+      <h3 id="glT1">Click a word</h3>
+      <p class="glhint" id="glD1">Seven words here. Three of them are the ones you will need again on the next page — find them.</p>
+      <p class="glmeta" id="glC1">0 / 7 checked</p>
+    </aside>
+  </div>
+  <div class="dfoot">
+    <p class="status">Paloma Lanna · San Sebastián · Nice Things</p>
+    <p class="status">Turn the page →</p>
+  </div>
+</div></section>
+<!-- 4 · READING II -->
+<hr class="rule"><section class="band" id="reading2"><div class="wrap room">
+  <p class="tag">01 — Reading II · Paragraphs 3–4 · the brand becomes a world</p>
+  <h2 class="ftitle">The empire’s heirloom</h2>
+  <div class="readwrap">
+    <div class="read-body read-loose">
+      <p>And what of the empire’s <button class="gl" data-term="heirloom">heirloom</button> today? Serpentine queues gather outside the <button class="gl" data-term="brick and mortar">brick and mortar</button> stores of Paloma Wool in LA, New York, Paris, London, and Barcelona alike. The fitting rooms have been transformed from non-places into <button class="gl" data-term="IYKYK">IYKYK</button> <button class="gl" data-term="sanctuaries">sanctuaries</button>. No fashion-driven Instagram feed seems able to escape the washes of cerulean and turquoise fabric, or the mystical, campaign-y beach shots taken in <button class="gl" data-term="erratic">erratic</button> movement. It came as a surprise when Paloma Wool marketing <button class="gl" data-term="seeped into">seeped into</button> my own visual vocabulary years back—against my attempts to resist the <button class="gl" data-term="insidious">insidious</button> <button class="gl" data-term="conflation">conflation</button> between e-commerce and art—but in that experience I am hardly alone. Everything, online and offline, feels <button class="gl" data-term="faintly">faintly</button> Paloma Wool.</p>
+      <p class="read-pull">“Everything, online and offline, feels faintly Paloma Wool.”</p>
+      <p class="read-note" >Note the honesty of the last sentence: the writer tried to resist and lost. <b>That admission carries the whole argument</b> — if it caught a sceptic, it catches anyone.</p>
+    </div>
+    <aside class="glpanel">
+      <p class="eyebrow">Glossary</p>
+      <h3 id="glT2">Click a word</h3>
+      <p class="glhint" id="glD2">Nine here. <i>Insidious</i> and <i>seeped</i> are the two that carry the writer’s argument — read those first.</p>
+      <p class="glmeta" id="glC2">0 / 9 checked</p>
+    </aside>
+  </div>
+  <div class="dfoot">
+    <p class="status">The writer is not neutral. Watch how she admits it.</p>
+    <p class="status">One paragraph, nine glosses</p>
+  </div>
+</div></section>
+<!-- 5 · READING III -->
+<hr class="rule"><section class="band" id="reading3"><div class="wrap room">
+  <p class="tag">01 — Reading III · Paragraphs 5–6 · the argument arrives</p>
+  <h2 class="ftitle">Beyond the wardrobe</h2>
+  <div class="readwrap">
+    <div class="read-body">
+      <p>What leaves me fascinated is the <button class="gl" data-term="devotion">devotion</button> of Paloma Wool <button class="gl" data-term="acolytes">acolytes</button> who, beyond their wardrobes, have adapted the full range of their aesthetic sensibilities to the principles of the label’s <button class="gl" data-term="off-kilter">off-kilter</button> elegance. It <button class="gl" data-term="transcends">transcends</button> <button class="gl" data-term="sartorial allegiance">sartorial allegiance</button>—people seem <button class="gl" data-term="intent on inhabiting">intent on inhabiting</button> the Paloma Wool universe itself. I thought we were now <button class="gl" data-term="numb to">numb to</button> the appeal of <button class="gl" data-term="novelty">novelty</button>, with our fashion images degenerating into a mush of sameness, but Paloma Wool has taken the status quo <button class="gl" data-term="in stride">in stride</button>.</p>
+      <p>In the hope of unveiling the alchemy behind this success, admittedly while wearing a white PW dress I myself had lined up for, I called Paloma Lanna over Zoom on a simmering 32°C morning.</p>
+      <p class="read-pull">“People seem intent on inhabiting the Paloma Wool universe itself.”</p>
+      <p class="read-note" >Every word here comes back in the discussion — and the final sentence quietly tells you something the writer does not spell out. <b>She had queued for the dress herself.</b></p>
+    </div>
+    <aside class="glpanel">
+      <p class="eyebrow">Glossary</p>
+      <h3 id="glT3">Click a word</h3>
+      <p class="glhint" id="glD3">Nine, and every one of them is available for the discussion at the end. Start with <i>acolytes</i>.</p>
+      <p class="glmeta" id="glC3">0 / 9 checked</p>
+    </aside>
+  </div>
+  <p class="srcline">Paloma Wool / Paloma Lanna · brand profile · extract used for teaching</p>
+</div></section>
+<!-- 6 · GIST -->
+<hr class="rule"><section class="band" id="gist"><div class="wrap room">
+  <p class="tag">02 — Gist · Three questions · no looking back</p>
+  <h2 class="ftitle">What is the writer actually saying?</h2>
+  <div class="grid2 stack" id="d6"></div>
+  <p class="coda">All three answers come from the same move: the writer stops describing the brand and starts describing its <b>effect on people</b> — including on herself.</p>
+  <div class="dfoot">
+    <p class="status" id="s6">0 / 3</p>
+    <p class="status">Questions 2 and 3 are about the writer, not the brand</p>
+  </div>
+</div></section>
+<!-- 7 · TRUE / FALSE -->
+<hr class="rule"><section class="band" id="close"><div class="wrap room">
+  <p class="tag">03 — Close reading · Five statements · correct the false ones</p>
+  <h2 class="ftitle">True or false — and where is the line?</h2>
+  <div id="tfWrap">
+    <div class="tfrow" data-ans="T">
+      <div>
+        <p class="stmt">1. Lanna started in the fashion business at her parents’ label.</p>
+        <p class="ev"><b>“In her teens, Lanna got her start in the fashion business at her parents’ label, Nice Things…”</b></p>
+      </div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+    </div>
+    <div class="tfrow" data-ans="T">
+      <div>
+        <p class="stmt">2. Her grandparents promoted an idiosyncratic style in a period of austerity.</p>
+        <p class="ev"><b>“Lanna’s grandparents were proponents of vibrant, idiosyncratic fashion … despite the austerity of Franco’s Spain.”</b></p>
+      </div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+    </div>
+    <div class="tfrow" data-ans="F">
+      <div>
+        <p class="stmt">3. The brand has stayed out of Instagram almost entirely.</p>
+        <p class="ev"><b>“No fashion-driven Instagram feed seems able to escape the washes of cerulean and turquoise fabric…”</b></p>
+      </div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+    </div>
+    <div class="tfrow" data-ans="F">
+      <div>
+        <p class="stmt">4. The writer found the brand’s influence easy to resist.</p>
+        <p class="ev"><b>“against my attempts to resist … it came as a surprise when Paloma Wool marketing seeped into my own visual vocabulary”</b> — she tried, and lost.</p>
+      </div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+    </div>
+    <div class="tfrow" data-ans="T">
+      <div>
+        <p class="stmt">5. The writer says the appeal goes beyond clothing.</p>
+        <p class="ev"><b>“It transcends sartorial allegiance—people seem intent on inhabiting the Paloma Wool universe itself.”</b></p>
+      </div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+    </div>
+  </div>
+  <p class="coda" >Statement 4 is the one to argue about. She does not say the influence was irresistible — she says she <b>tried to resist it and failed</b>, and then admits she wore the dress to the interview.</p>
+  <div class="dfoot">
+    <p class="status" id="s7">0 / 5</p>
+    <p class="status">Justify every answer with the actual sentence</p>
+  </div>
+</div></section>
+<!-- 8 · FLASHCARDS -->
+<hr class="rule"><section class="band" id="lexisA"><div class="wrap room">
+  <p class="tag">04 — Lexis A · 10 cards · click to flip</p>
+  <h2 class="ftitle">Ten words that do the work of this text</h2>
+  <div class="cards" id="cards"></div>
+  <p class="coda" >Front is the word, back is the Russian gloss and a sentence you could use. <b>Ancestral, idiosyncratic and insidious are the three worth keeping</b> — the rest you can look up again.</p>
+  <div class="dfoot">
+    <p class="status">Flip each one, then say your own sentence aloud</p>
+    <p class="status">10 items</p>
+  </div>
+</div></section>
+<!-- 9 · MEANING FROM CONTEXT -->
+<hr class="rule"><section class="band" id="lexisB"><div class="wrap room">
+  <p class="tag">04 — Lexis B · 8 items · what does it mean here?</p>
+  <h2 class="ftitle">Meaning from context</h2>
+  <div class="grid2" id="d9"></div>
+  <div class="dfoot">
+    <p class="status" id="s9">0 / 8</p>
+    <p class="status">Four options each — one is right, two are tempting</p>
+  </div>
+</div></section>
+<!-- 10 · PARTNERSHIPS -->
+<hr class="rule"><section class="band" id="collocation"><div class="wrap room">
+  <p class="tag">05 — Collocation · 10 pairs · click an adjective, then its partner</p>
+  <h2 class="ftitle">Build the partnership</h2>
+  <div >
+    <div class="mcol" id="leftCol"><p class="eyebrow">Adjective</p></div>
+    <div class="mcol" id="rightCol"><p class="eyebrow">Noun</p></div>
+  </div>
+  <p class="coda" >Every one of these is a phrase from the text or one step from it. <b>Aesthetic sensibilities</b> is the one to steal — it is how you say “taste” in a gallery, without saying “taste”.</p>
+  <div class="dfoot">
+    <p class="status" id="matchStatus">0 / 10 matched</p>
+    <p class="status">Say the phrase aloud each time</p>
+  </div>
+</div></section>
+<!-- 11 · WHICH WORD -->
+<hr class="rule"><section class="band" id="precision"><div class="wrap room">
+  <p class="tag">06 — Precision · 8 pairs of near-synonyms · choose the better fit</p>
+  <h2 class="ftitle">Which word fits better?</h2>
+  <div class="grid2" id="d11"></div>
+  <div class="dfoot">
+    <p class="status" id="s11">0 / 8</p>
+    <p class="status">Both words exist — only one is precise</p>
+  </div>
+</div></section>
+<!-- 12 · TRANSFORM -->
+<hr class="rule"><section class="band" id="transform"><div class="wrap room">
+  <p class="tag">07 — Transformation · 6 items · same meaning, different grammar</p>
+  <h2 class="ftitle">Say it again with that word</h2>
+  <div class="grid2" id="d12"></div>
+  <div class="dfoot">
+    <p class="status" id="s12">0 / 6</p>
+    <p class="status">The word in capitals must appear, in some form</p>
+  </div>
+</div></section>
+<!-- 13 · GRAMMAR -->
+<hr class="rule"><section class="band" id="grammar"><div class="wrap room">
+  <p class="tag">08 — Grammar · 10 items · revision of time prepositions</p>
+  <h2 class="ftitle">during · while · throughout · over · in · by · until</h2>
+  <div class="teach">
+    <p><b>during</b> + noun · <b>while</b> + clause · <b>throughout</b> = the whole of · <b>over</b> = across a period, with change · <b>in</b> = inside a period · <b>by</b> = deadline · <b>until</b> = up to a point.</p>
+  </div>
+  <div class="grid2" id="d13"></div>
+  <div class="dfoot">
+    <p class="status" id="s13">0 / 10</p>
+    <p class="status">The only frame here that is not about the brand</p>
+  </div>
+</div></section>
+<!-- 14 · DISCUSSION -->
+<hr class="rule"><section class="band" id="discussion"><div class="wrap room">
+  <p class="tag">09 — Discussion · 8 min · six questions</p>
+  <h2 class="ftitle">How far does devotion go?</h2>
+  <div class="stance">
+    <p class="st">“I don’t just buy the clothes — I live in the universe.”</p>
+    <div class="seg" id="seg">
+      <button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="5">5</button>
+    </div>
+    <p class="slabel" id="slabel">Where are you, honestly?</p>
+  </div>
+  <div class="prompts">
+    <div class="prompt"><span class="pn">01</span><div><b>Ancestral</b>Is there anything ancestral in your family that still shapes your taste?</div></div>
+    <div class="prompt"><span class="pn">02</span><div><b>Idiosyncratic</b>Who is the most idiosyncratic person you know? What makes their style unusual?</div></div>
+    <div class="prompt"><span class="pn">03</span><div><b>Austerity</b>Can periods of austerity encourage creativity, or do they mainly restrict it?</div></div>
+    <div class="prompt"><span class="pn">04</span><div><b>Cerulean · turquoise</b>What colours would you choose to represent your personality?</div></div>
+    <div class="prompt"><span class="pn">05</span><div><b>Seep into</b>What trends have gradually seeped into your life without you choosing them?</div></div>
+    <div class="prompt"><span class="pn">06</span><div><b>Conflation</b>What is a common conflation you think is misleading — popularity with quality, for instance?</div></div>
+  </div>
+  <div class="speak">
+    <p class="eyebrow">One-minute answer</p>
+    <p class="b">Pick the question you have most to say about. Answer for a minute: your position → one example from your own taste → one concession → a closing line from the bank below.</p>
+  </div>
+  <div class="langbank">
+    <div>
+      <h4>Conceding</h4>
+      <p>“There’s something in what you say, but…”<br>“I take your point — though…”</p>
+    </div>
+    <div>
+      <h4>Hedging</h4>
+      <p>“It seems to me that…”<br>“I’d push back on the idea that…”</p>
+    </div>
+    <div>
+      <h4>Concluding</h4>
+      <p>“On balance, I’d say…”<br>“Which is why I’d argue that…”</p>
+    </div>
+  </div>
+</div></section>
+<!-- 15 · PRODUCTION -->
+<hr class="rule"><section class="band" id="writing"><div class="wrap room">
+  <p class="tag">10 — Production · Write · 140–180 words</p>
+  <h2 class="ftitle">A brand you are devoted to — or lost to</h2>
+  <div class="prod">
+    <div class="prodleft">
+      <p class="task">Write <b>140–180 words</b> about a brand you keep returning to. Take the writer’s position: you are slightly suspicious of your own loyalty. Use <b>at least eight</b> items from this lesson, including one word from each of the first four groups on the last page.</p>
+      <div class="writebox">
+        <textarea id="prodBox" placeholder="Start with what you own. Then admit why. Then name the mechanism." aria-label="Your brand portrait"></textarea>
+        <p class="wc" id="wc">0 words · target 140–180</p>
+      </div>
+    </div>
+    <div class="checks">
+      <h4>Before you hand it over</h4>
+      <button class="check"><span class="box"></span><span class="t">I used <i>ancestral</i> or <i>heirloom</i></span></button>
+      <button class="check"><span class="box"></span><span class="t">I used <i>idiosyncratic</i> or <i>off-kilter</i></span></button>
+      <button class="check"><span class="box"></span><span class="t">I used <i>seeped into</i> or <i>insidious</i></span></button>
+      <button class="check"><span class="box"></span><span class="t">I used <i>devotion</i>, <i>acolyte</i> or <i>sartorial</i></span></button>
+      <button class="check"><span class="box"></span><span class="t">I used one <i>during / throughout / over</i></span></button>
+      <button class="check"><span class="box"></span><span class="t">I admitted something against my own interest</span></button>
+      <div class="model">
+        <button class="btn" id="modelBtn">Model answer</button>
+        <p id="modelText">I own four things from the same Japanese label and I could not tell you why. There is something almost <b>ancestral</b> about it: my father wore the same brand for twenty years, badly, and the <b>heirloom</b> logic got into me before I had any taste of my own. The clothes are not <b>idiosyncratic</b> — that is the point. They are so plain that everything else looks <b>off-kilter</b> beside them. What I distrust is the mechanism. The brand never advertises; it releases, quietly, twice a year, and the restraint itself has become the <b>devotion</b>. I have queued. I have set an alarm. <b>Throughout</b> the last decade their look has <b>seeped into</b> my own drawings, and I noticed only when a client asked for “that Japanese feeling” and I knew exactly what she meant. That is the <b>insidious</b> part: I cannot tell any more whether I chose this or absorbed it.</p>
+      </div>
+      <div class="marking">
+        <h5>How I would mark it</h5>
+        <p><i>Range first.</i> Eight items used naturally beat fourteen pasted in.</p>
+        <p><i>Then the admission.</i> The best sentence is the one against the writer’s own interest.</p>
+        <p><i>Then read it aloud.</i> Anything you stumble over is the sentence to rewrite.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+<!-- 16 · RECAP -->
+<hr class="rule"><section class="band" id="recap"><div class="wrap room">
+  <p class="tag">Recap · One page · the reference sheet</p>
+  <h2 class="ftitle">Everything from this lesson, on one sheet</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Group</th>
+        <th>Words</th>
+        <th>The one to keep</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="k">Inheritance</td><td class="v">ancestral · to traverse · an heirloom · a dynasty · lineage · to hand down · inherited taste</td><td class="e">Ancestral — for anything that arrived before you chose it.</td></tr>
+      <tr><td class="k">Difference</td><td class="v">idiosyncratic · off-kilter · vibrant · eccentric · singular · quirky · peculiar</td><td class="e">Idiosyncratic — unusual in a way specific to one person.</td></tr>
+      <tr><td class="k">Influence</td><td class="v">to seep into · insidious · pervasive · to absorb · to percolate · faintly · to creep in</td><td class="e">Seeped into — gradual, unnoticed, already done.</td></tr>
+      <tr><td class="k">Devotion</td><td class="v">devotion · an acolyte · allegiance · to inhabit · a following · a cult brand · to transcend</td><td class="e">Acolyte — a follower who has adopted the whole world.</td></tr>
+      <tr><td class="k">Conflation</td><td class="v">a conflation · to conflate · to equate · to mistake A for B · a false equivalence</td><td class="e">Conflation — two things treated as one, usually to sell something.</td></tr>
+      <tr><td class="k">Style &amp; dress</td><td class="v">sartorial · sartorial allegiance · aesthetic sensibilities · a wardrobe · a uniform · a silhouette</td><td class="e">Aesthetic sensibilities — “taste”, for grown-ups.</td></tr>
+      <tr><td class="k">Tiredness</td><td class="v">numb to · desensitised · jaded · novelty · in stride · to take something in stride</td><td class="e">Numb to — you have seen it so often it no longer lands.</td></tr>
+      <tr><td class="k">Register</td><td class="v">unveiling · admittedly · to line up for · serpentine queues · brick and mortar · a sanctuary</td><td class="e">Admittedly — the writer admitting what undermines her.</td></tr>
+      <tr><td class="k">Time prepositions</td><td class="v">during + noun · while + clause · throughout · over · in · by · until</td><td class="e">Throughout = the whole of it, not part of it.</td></tr>
+    </tbody>
+  </table>
+  <p class="coda" >Nine groups, about seventy words. Three of them — <b>ancestral, idiosyncratic, insidious</b> — are the ones that will still be in her mouth in a year.</p>
+  <div class="dfoot">
+    <p class="status">Paloma Wool · Revision 02</p>
+    <p class="status" id="recapScore">Running score 0 / 0</p>
+  </div>
+</div></section>
+
+<script>
+
+(function(){
+  var stats = {ok:0, done:0};
+  function paint(){
+    var el = document.getElementById('recapScore');
+    if (el) el.textContent = 'Running score ' + stats.ok + ' / ' + stats.done;
+  }
+  function setStatus(id, ok, total){
+    var el = document.getElementById('s' + id);
+    if (el) el.textContent = ok + ' / ' + total;
+  }
+
+  /* ---------- single-row choice drill ---------- */
+  function choice(id, items){
+    var host = document.getElementById('d' + id);
+    if (!host) return;
+    items.forEach(function(it, idx){
+      var d = document.createElement('div');
+      d.className = 'item';
+      var html = '<span class="n">' + (idx+1 < 10 ? '0' : '') + (idx+1) + '</span><div class="body">';
+      html += '<p class="sent">' + it.s + '</p><p class="note">' + (it.note || '') + '</p></div>';
+      d.innerHTML = html;
+      var slot = document.createElement('span');
+      slot.className = 'slot';
+      it.o.forEach(function(o){
+        var b = document.createElement('button');
+        b.type = 'button'; b.textContent = o.t; b.dataset.ok = o.ok ? '1' : '0';
+        slot.appendChild(b);
+      });
+      d.appendChild(slot);
+      host.appendChild(d);
+    });
+
+    var correct = 0;
+    host.addEventListener('click', function(e){
+      var b = e.target.closest('.slot button');
+      if (!b || b.disabled) return;
+      var slot = b.parentNode;
+      if (slot.dataset.done) return;
+      slot.dataset.done = '1';
+      var ok = b.dataset.ok === '1';
+      b.classList.add(ok ? 'ok' : 'no');
+      if (!ok){
+        Array.prototype.forEach.call(slot.querySelectorAll('button'), function(x){
+          if (x.dataset.ok === '1') x.classList.add('ok');
+        });
+      }
+      Array.prototype.forEach.call(slot.querySelectorAll('button'), function(x){ x.disabled = true; });
+      var body = slot.closest('.item');
+      if (body) body.querySelector('.note').classList.add('show');
+      if (ok) correct++;
+      stats.done++; if (ok) stats.ok++; paint();
+      setStatus(id, correct, items.length);
+    });
+  }
+
+  /* ---------- two-column grid choice ---------- */
+  function gridChoice(id, items){
+    var host = document.getElementById('d' + id);
+    if (!host) return;
+    items.forEach(function(it, idx){
+      var d = document.createElement('div');
+      d.className = 'gcell';
+      var html = '';
+      if (it.lead) html += '<p class="lead">' + it.lead + '</p>';
+      html += '<p class="gs">' + it.s + '</p><div class="chips"></div><p class="note">' + (it.note || '') + '</p>';
+      d.innerHTML = html;
+      var chips = d.querySelector('.chips');
+      it.o.forEach(function(o){
+        var b = document.createElement('button');
+        b.type = 'button'; b.textContent = o.t; b.dataset.ok = o.ok ? '1' : '0';
+        chips.appendChild(b);
+      });
+      host.appendChild(d);
+    });
+
+    var correct = 0;
+    host.addEventListener('click', function(e){
+      var b = e.target.closest('.chips button');
+      if (!b || b.disabled) return;
+      var box = b.parentNode;
+      if (box.dataset.done) return;
+      box.dataset.done = '1';
+      var ok = b.dataset.ok === '1';
+      b.classList.add(ok ? 'ok' : 'no');
+      if (!ok){
+        Array.prototype.forEach.call(box.querySelectorAll('button'), function(x){
+          if (x.dataset.ok === '1') x.classList.add('ok');
+        });
+      }
+      Array.prototype.forEach.call(box.querySelectorAll('button'), function(x){ x.disabled = true; });
+      var cell = box.closest('.gcell');
+      if (cell) cell.querySelector('.note').classList.add('show');
+      if (ok) correct++;
+      stats.done++; if (ok) stats.ok++; paint();
+      setStatus(id, correct, items.length);
+    });
+  }
+
+  /* ================= WARM-UP ================= */
+  Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function(b){
+    b.addEventListener('click', function(){
+      var p = document.getElementById(b.dataset.target);
+      p.classList.toggle('show');
+      b.textContent = p.classList.contains('show') ? 'Hide' : 'Useful phrase';
+    });
+  });
+
+  /* ================= GLOSSARY ================= */
+  var gloss = {
+    'ancestral': 'Belonging to, or inherited from, earlier generations. Something that arrived before you chose it.',
+    'traversed': 'Moved through or across. Here: the family line, like an eye colour.',
+    'proponents': 'Supporters and advocates of an idea or a style — people who argue for it.',
+    'vibrant': 'Bright, energetic, full of colour and life.',
+    'idiosyncratic': 'Unusual in a way that is specific to one person or group: distinctively their own.',
+    'austerity': 'Severe restriction — in economics, deliberate scarcity; in design, a refusal of ornament.',
+    'empire': 'A business built on a large scale. Here, half-ironic: a small boutique became one.',
+    'heirloom': 'Something of value handed down through generations — a family piece.',
+    'brick and mortar': 'Physical shops, as opposed to online ones.',
+    'IYKYK': '“If you know, you know” — a marker of insider knowledge.',
+    'sanctuaries': 'Refuges; places that feel set apart and safe.',
+    'erratic': 'Irregular and unpredictable — moving without a pattern. Not the same as energetic.',
+    'seeped into': 'Entered slowly and unnoticed, like liquid through cloth. The influence was complete before it was noticed.',
+    'insidious': 'Causing harm while being hard to notice. The writer’s sharpest word.',
+    'conflation': 'Treating two different things as if they were one — here, shopping and art.',
+    'faintly': 'Slightly, barely — detectable but not dominant.',
+    'devotion': 'Deep loyalty, usually with an element of the religious about it.',
+    'acolytes': 'Devoted followers — the word for the assistants who carry a priest’s objects. Deliberately grand for customers.',
+    'off-kilter': 'Slightly out of balance; unconventional on purpose.',
+    'transcends': 'Goes beyond, rises above. It leaves the category behind.',
+    'sartorial allegiance': 'Loyalty expressed through dress — the clothes you pledge yourself to.',
+    'intent on inhabiting': 'Determined to live inside something — to occupy it, not merely visit.',
+    'numb to': 'No longer able to feel something, because you have had too much of it.',
+    'novelty': 'The quality of being new. Also, a cheap object whose only appeal is that it is new.',
+    'in stride': 'Without being thrown off balance — taking something calmly in your stride.'
+  };
+
+  function wireGlossary(termId, defId, countId){
+    var panel = document.getElementById(termId).parentElement;
+    var scope = panel.parentElement;
+    var btns = Array.prototype.slice.call(scope.querySelectorAll('.gl'));
+    var seen = 0;
+    document.getElementById(countId).textContent = '0 / ' + btns.length + ' checked';
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){
+        document.getElementById(termId).textContent = b.textContent;
+        var d = document.getElementById(defId);
+        d.className = 'def';
+        d.textContent = gloss[b.dataset.term] || '';
+        if (!b.classList.contains('seen')){
+          b.classList.add('seen'); seen++;
+          document.getElementById(countId).textContent = seen + ' / ' + btns.length + ' checked';
+        }
+      });
+    });
+  }
+  wireGlossary('glT1', 'glD1', 'glC1');
+  wireGlossary('glT2', 'glD2', 'glC2');
+  wireGlossary('glT3', 'glD3', 'glC3');
+
+  /* ================= GIST ================= */
+  gridChoice(6, [
+    {s:'What is the writer’s main claim about Paloma Wool?',
+     o:[{t:'It has outgrown fashion and become a world people want to live in.',ok:1},
+        {t:'Its success is mainly a marketing achievement.'},
+        {t:'Its clothes are better made than its competitors’.'}],
+     note:'The last paragraph is explicit: “It transcends sartorial allegiance — people seem intent on <b>inhabiting</b> the universe itself.”'},
+    {s:'Why does the writer mention her own failed resistance?',
+     o:[{t:'To admit the brand worked on a sceptic — including her.',ok:1},
+        {t:'To criticise people who follow brands uncritically.'},
+        {t:'To prove she is not a customer.'}],
+     note:'She wore the dress to the interview. The admission is the argument: if it caught <b>her</b>, it catches anyone.'},
+    {s:'What role does the writer give herself in this story?',
+     o:[{t:'A customer as well as a critic.',ok:1},
+        {t:'A completely neutral observer.'},
+        {t:'A competitor of the brand.'}],
+     note:'She queued for the dress, she wore it to the interview, and she calls her own fascination something she is trying to <b>unveil</b>. That is not neutrality — and the piece is better for it.'}
+  ]);
+
+  /* ================= T / F ================= */
+  (function(){
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.tfrow'));
+    var ok = 0;
+    rows.forEach(function(row){
+      var done = false;
+      Array.prototype.forEach.call(row.querySelectorAll('.tf'), function(b){
+        b.addEventListener('click', function(){
+          if (done) return;
+          done = true;
+          var hit = b.dataset.v === row.dataset.ans;
+          b.classList.add(hit ? 'ok' : 'no');
+          if (!hit){
+            Array.prototype.forEach.call(row.querySelectorAll('.tf'), function(x){
+              if (x.dataset.v === row.dataset.ans) x.classList.add('ok');
+            });
+          }
+          if (hit) ok++;
+          stats.done++; if (hit) stats.ok++; paint();
+          document.getElementById('s7').textContent = ok + ' / 5';
+        });
+      });
+      row.querySelector('.evbtn').addEventListener('click', function(){
+        var ev = row.querySelector('.ev');
+        ev.classList.toggle('show');
+        this.textContent = ev.classList.contains('show') ? 'Hide' : 'Show the line';
+      });
+    });
+  })();
+
+  /* ================= FLASHCARDS ================= */
+  (function(){
+    var cards = [
+      ['ancestral','родовой, наследственный','“There is something ancestral about the way she draws.”'],
+      ['idiosyncratic','своеобразный, отличительный','“His lettering is idiosyncratic — you would know it anywhere.”'],
+      ['vibrant','яркий, полный жизни','“The collection is vibrant without being loud.”'],
+      ['austerity','строгость, аскетизм','“The austerity of the layout is the point.”'],
+      ['an heirloom','фамильная ценность','“The typeface is an heirloom, handed down from the 1970s.”'],
+      ['erratic','хаотичный, беспорядочный','“The camera moves are erratic, and that is deliberate.”'],
+      ['insidious','коварный, незаметно вредный','“The influence was insidious — nobody noticed it arriving.”'],
+      ['a conflation','смешение, отождествление','“There is a conflation of craft and nostalgia here.”'],
+      ['sartorial','относящийся к одежде','“Her sartorial choices are more conservative than her work.”'],
+      ['off-kilter','неуравновешенный, нестандартный','“The grid is deliberately off-kilter by three degrees.”']
+    ];
+    var host = document.getElementById('cards');
+    cards.forEach(function(c, i){
+      var b = document.createElement('button');
+      b.className = 'flip';
+      b.innerHTML = '<span class="flip-in">' +
+        '<span class="flip-f"><span class="fnum">' + (i+1 < 10 ? '0' : '') + (i+1) + '</span><span class="fterm">' + c[0] + '</span></span>' +
+        '<span class="flip-b"><span class="fnum">' + (i+1 < 10 ? '0' : '') + (i+1) + '</span>' +
+        '<span class="fru">' + c[1] + '</span><span class="fex">' + c[2] + '</span></span>' +
+        '</span>';
+      b.addEventListener('click', function(){ b.classList.toggle('on'); });
+      host.appendChild(b);
+    });
+  })();
+
+  /* ================= MEANING FROM CONTEXT ================= */
+  gridChoice(9, [
+    {s:'The genes of the business have <b>traversed</b> Lanna’s family line.',
+     o:[{t:'a) disappeared from'},{t:'b) moved or continued through',ok:1},{t:'c) disrupted'},{t:'d) been inherited by accident'}]},
+    {s:'Her grandparents were <b>proponents</b> of vibrant, idiosyncratic fashion.',
+     o:[{t:'a) critics of'},{t:'b) designers of'},{t:'c) supporters or advocates of',ok:1},{t:'d) competitors of'}]},
+    {s:'…despite the <b>austerity</b> of Franco’s Spain.',
+     o:[{t:'a) economic and social restrictions',ok:1},{t:'b) cultural diversity'},{t:'c) political freedom'},{t:'d) artistic experimentation'}]},
+    {s:'The fitting rooms have become IYKYK <b>sanctuaries</b>.',
+     o:[{t:'a) anonymous public spaces'},{t:'b) places appreciated by people in the know',ok:1},{t:'c) uncomfortable commercial spaces'},{t:'d) private homes'}]},
+    {s:'Paloma Wool marketing <b>seeped into</b> my visual vocabulary.',
+     o:[{t:'a) was completely rejected by'},{t:'b) gradually entered and influenced',ok:1},{t:'c) suddenly replaced'},{t:'d) was physically added to'}]},
+    {s:'The writer calls the <b>conflation</b> of e-commerce and art insidious.',
+     o:[{t:'a) a complete separation'},{t:'b) a criticism'},{t:'c) treating two different things as the same',ok:1},{t:'d) commercialisation'}]},
+    {s:'The label has an <b>off-kilter</b> elegance.',
+     o:[{t:'a) traditional and predictable'},{t:'b) slightly strange or unconventional',ok:1},{t:'c) extremely luxurious'},{t:'d) deliberately minimalist'}]},
+    {s:'People seem <b>intent on inhabiting</b> the Paloma Wool universe.',
+     o:[{t:'a) determined to immerse themselves in',ok:1},{t:'b) reluctant to enter'},{t:'c) interested in analysing'},{t:'d) financially dependent on'}]}
+  ]);
+
+  /* ================= PARTNERSHIPS ================= */
+  (function(){
+    var pairs = [
+      ['ancestral','line'],
+      ['vibrant','style'],
+      ['idiosyncratic','fashion'],
+      ['insidious','influence'],
+      ['sartorial','allegiance'],
+      ['visual','vocabulary'],
+      ['erratic','movement'],
+      ['family','heirloom'],
+      ['fashion','empire'],
+      ['aesthetic','sensibilities']
+    ];
+    var left = document.getElementById('leftCol');
+    var right = document.getElementById('rightCol');
+    pairs.forEach(function(p){
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.textContent = p[0]; b.dataset.pair = p[0];
+      left.appendChild(b);
+    });
+    var order = [4,0,7,2,9,1,6,3,8,5];
+    order.forEach(function(i){
+      var p = pairs[i];
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.textContent = p[1]; b.dataset.pair = p[0];
+      right.appendChild(b);
+    });
+
+    var sel = null, matched = 0;
+    Array.prototype.forEach.call(document.querySelectorAll('#leftCol .tile, #rightCol .tile'), function(t){
+      t.addEventListener('click', function(){
+        if (t.classList.contains('done')) return;
+        if (!sel){ sel = t; t.classList.add('sel'); return; }
+        if (sel === t){ t.classList.remove('sel'); sel = null; return; }
+        if (sel.parentNode === t.parentNode){
+          sel.classList.remove('sel'); sel = t; t.classList.add('sel');
+          return;
+        }
+        if (sel.dataset.pair === t.dataset.pair){
+          [sel, t].forEach(function(x){
+            x.classList.add('done'); x.classList.remove('sel');
+            x.textContent = x.textContent + ' ✓';
+          });
+          matched++;
+          document.getElementById('matchStatus').textContent = matched + ' / 10 matched';
+          if (matched === 10){
+            document.getElementById('matchStatus').textContent = '10 / 10 — complete';
+            stats.done += 10; stats.ok += 10; paint();
+          }
+          sel = null;
+        } else {
+          var a = sel;
+          [a, t].forEach(function(x){ x.classList.add('bad'); });
+          setTimeout(function(){
+            [a, t].forEach(function(x){ x.classList.remove('bad','sel'); });
+          }, 320);
+          sel = null;
+        }
+      });
+    });
+  })();
+
+  /* ================= WHICH WORD ================= */
+  gridChoice(11, [
+    {s:'The artist’s style is <b>( idiosyncratic / erratic )</b> because she consistently uses unusual combinations of materials.',
+     o:[{t:'idiosyncratic',ok:1},{t:'erratic'}],
+     note:'Consistent + unusual → <b>idiosyncratic</b>. Erratic would mean it changes unpredictably.'},
+    {s:'The dancer’s <b>( idiosyncratic / erratic )</b> movements made the performance difficult to follow.',
+     o:[{t:'idiosyncratic'},{t:'erratic',ok:1}],
+     note:'“Difficult to follow” is the clue: unpredictable, not distinctive.'},
+    {s:'The company has a <b>( vibrant / insidious )</b> online presence that attracts a young audience.',
+     o:[{t:'vibrant',ok:1},{t:'insidious'}],
+     note:'Attracting an audience is positive. <b>Insidious</b> always carries unnoticed harm.'},
+    {s:'The influence of advertising can be <b>( vibrant / insidious )</b> because we do not always notice how it changes our preferences.',
+     o:[{t:'vibrant'},{t:'insidious',ok:1}],
+     note:'“We do not always notice” is the definition of <b>insidious</b>.'},
+    {s:'Her commitment to the brand goes beyond ordinary <b>( devotion / novelty )</b>.',
+     o:[{t:'devotion',ok:1},{t:'novelty'}],
+     note:'A commitment over time is <b>devotion</b>; novelty is the opposite — it wears off.'},
+    {s:'The designer is interested in <b>( sartorial / ancestral )</b> culture — the way clothing communicates identity.',
+     o:[{t:'sartorial',ok:1},{t:'ancestral'}],
+     note:'Clothing → <b>sartorial</b>. Ancestral is about inheritance, not dress.'},
+    {s:'The necklace is a family <b>( heirloom / sanctuary )</b>, passed down from her grandmother.',
+     o:[{t:'heirloom',ok:1},{t:'sanctuary'}],
+     note:'Passed down through a family → <b>heirloom</b>.'},
+    {s:'The brand’s use of bright colours gives its collections a <b>( vibrant / austerity )</b> quality.',
+     o:[{t:'vibrant',ok:1},{t:'austerity'}],
+     note:'Bright colours are the opposite of <b>austerity</b>.'}
+  ]);
+
+  /* ================= TRANSFORM ================= */
+  gridChoice(12, [
+    {lead:'The brand gradually influenced the way I see images. <b>(SEEPED)</b>',
+     s:'Which keeps the meaning?',
+     o:[{t:'The brand seeped into the way I see images.',ok:1},
+        {t:'The brand was seeped by the way I see images.'},
+        {t:'The brand has seeped the way I see images.'}],
+     note:'<b>Seep into</b> — the preposition is part of the verb.'},
+    {lead:'Her followers are extremely loyal to the label. <b>(DEVOTION)</b>',
+     s:'Which keeps the meaning?',
+     o:[{t:'Her followers show remarkable devotion to the label.',ok:1},
+        {t:'Her followers are devoted for the label.'},
+        {t:'The label is devoted by her followers.'}],
+     note:'<b>Devotion to</b> — and the subject stays the followers.'},
+    {lead:'The designer has a deliberately unusual approach to fashion. <b>(IDIOSYNCRATIC)</b>',
+     s:'Which keeps the meaning?',
+     o:[{t:'The designer has an idiosyncratic approach to fashion.',ok:1},
+        {t:'The designer’s approach is idiosyncrasy to fashion.'},
+        {t:'The designer approaches fashion idiosyncratically unusual.'}],
+     note:'Adjective + noun: <b>an idiosyncratic approach</b>.'},
+    {lead:'The two concepts are increasingly treated as if they were the same. <b>(CONFLATION)</b>',
+     s:'Which keeps the meaning?',
+     o:[{t:'There is a growing conflation of the two concepts.',ok:1},
+        {t:'The two concepts are conflation each other.'},
+        {t:'There is a growing conflating between the concepts are.'}],
+     note:'<b>A conflation of A and B</b>, or <b>of the two</b>.'},
+    {lead:'The family has been involved in fashion for generations. <b>(ANCESTRAL)</b>',
+     s:'Which keeps the meaning?',
+     o:[{t:'There is something ancestral about the family’s involvement in fashion.',ok:1},
+        {t:'The family is ancestral in fashion for generations.'},
+        {t:'The family ancestrally involves fashion generations.'}],
+     note:'This is the text’s own move: <b>“There is something ancestral about…”</b> — hedge, then say it.'},
+    {lead:'Consumers constantly want something new. <b>(NOVELTY)</b>',
+     s:'Which keeps the meaning?',
+     o:[{t:'Consumers are constantly hungry for novelty.',ok:1},
+        {t:'Consumers are constantly novelty.'},
+        {t:'Consumers constantly make novelty to want.'}],
+     note:'<b>Hungry for novelty</b> — a fixed and useful partnership.'}
+  ]);
+
+  /* ================= GRAMMAR ================= */
+  gridChoice(13, [
+    {s:'I’d like to discuss this with you ___ our next lesson.', o:[{t:'during',ok:1},{t:'while'},{t:'over'}],
+     note:'<b>During</b> + noun phrase. “While” needs a subject and verb.'},
+    {s:'She suddenly started crying ___ she was talking about her childhood.', o:[{t:'while',ok:1},{t:'during'},{t:'throughout'}],
+     note:'A whole clause follows → <b>while</b>.'},
+    {s:'We didn’t realise how serious the situation was ___ we got home.', o:[{t:'until',ok:1},{t:'by'},{t:'during'}],
+     note:'Not before that point → <b>until</b>.'},
+    {s:'He checked his phone several times ___ the meeting.', o:[{t:'throughout',ok:1},{t:'until'},{t:'in'}],
+     note:'Repeatedly, across the whole meeting → <b>throughout</b>.'},
+    {s:'I lived in London ___ the summer of 2022.', o:[{t:'in',ok:1},{t:'during'},{t:'over'}],
+     note:'A named period → <b>in</b>.'},
+    {s:'She became much more confident ___ the course of the year.', o:[{t:'over',ok:1},{t:'in'},{t:'by'}],
+     note:'Change developing across a period → <b>over</b>. A fixed pairing: <i>over the course of</i>.'},
+    {s:'Please send me the final version ___ Friday.', o:[{t:'by',ok:1},{t:'until'},{t:'in'}],
+     note:'A deadline → <b>by</b>. “Until Friday” means continuously up to Friday.'},
+    {s:'I couldn’t concentrate ___ the whole afternoon.', o:[{t:'during',ok:1},{t:'while'},{t:'by'}],
+     note:'<b>During</b> + noun; “while” would need “while I was working”.'},
+    {s:'There was a power cut ___ the night.', o:[{t:'throughout',ok:1},{t:'over'},{t:'by'}],
+     note:'For the whole of the night → <b>throughout</b>.'},
+    {s:'Have your tastes changed ___ the past few years?', o:[{t:'over',ok:1},{t:'during'},{t:'in'}],
+     note:'<b>Over</b> the past few years — the standard phrase for change across time.'}
+  ]);
+
+  /* ================= STANCE + PRODUCTION ================= */
+  var labels = ['','1 · I own one thing','2 · I own several things','3 · I buy the look','4 · I follow the whole world','5 · I live in the universe'];
+  Array.prototype.forEach.call(document.querySelectorAll('#seg button'), function(b){
+    b.addEventListener('click', function(){
+      Array.prototype.forEach.call(document.querySelectorAll('#seg button'), function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      document.getElementById('slabel').textContent = labels[b.dataset.v];
+    });
+  });
+
+  var pb = document.getElementById('prodBox');
+  if (pb){
+    var wcEl = document.getElementById('wc');
+    pb.addEventListener('input', function(){
+      var w = pb.value.trim().split(/\s+/).filter(function(x){ return x.length; }).length;
+      wcEl.textContent = w + ' words · target 140–180';
+      wcEl.classList.toggle('ok', w >= 140 && w <= 180);
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.check'), function(c){
+    c.addEventListener('click', function(){ c.classList.toggle('ticked'); });
+  });
+  var mb = document.getElementById('modelBtn');
+  if (mb){
+    mb.addEventListener('click', function(){
+      var p = document.getElementById('modelText');
+      p.classList.toggle('show');
+      mb.textContent = p.classList.contains('show') ? 'Hide model answer' : 'Model answer';
+    });
+  }
+
+    paint();
+})();
+</script>
+</body>
+</html>
