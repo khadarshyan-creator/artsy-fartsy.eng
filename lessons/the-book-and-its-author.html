@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The book and its author</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Poster design vocabulary — native site-style lesson. Wall-label hero, numbered rooms, inline self-marking drills. */
+:root{color-scheme:light;--bg:#ececea;--card:#f7f7f5;--ink:#2a1a4a;--soft:#5d4f78;--line:#c9c4d4;--acc:#d6246e;--ok:#2f7a4f;--wrong:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,48px)}h3{font-size:26px}
+p{max-width:68ch;margin:0}a{color:var(--ink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+.rule{border:0;border-top:1px solid var(--ink);margin:0}
+button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.room{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.tag{font-size:14px;color:var(--soft)}
+.eyebrow{font-size:14px;color:var(--soft)}.eyebrow.acc{color:var(--acc);font-weight:600}
+.lede{font-size:18px}
+.hero{padding-top:clamp(36px,6vw,80px)}
+.back{margin:0 0 18px;font-size:15px}
+.label{background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(42,26,74,.35);padding:clamp(22px,4vw,48px);max-width:900px}
+.label .who{font-family:"Bebas Neue";font-size:clamp(44px,7.4vw,86px);line-height:.95}
+.label .who span{color:var(--acc)}
+.label .what{font-size:clamp(19px,2.4vw,25px);font-weight:500;margin:10px 0 2px;max-width:60ch}
+.label .meta{color:var(--soft);font-size:14.5px}
+.label hr{border:0;border-top:1px solid var(--ink);margin:20px 0}
+.bodytxt{font-size:19px;border-left:3px solid var(--acc);padding-left:16px}
+.axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin-top:22px}
+.axes div{border-top:1px solid var(--ink);padding-top:8px}
+.axes h5{margin:0 0 4px;font:600 14.5px Outfit}.axes p{font-size:14.5px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14px}
+.chip.a{background:var(--ink);color:var(--bg)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:30px;font-size:15px}
+.toc a{text-decoration:none;border-bottom:1px solid var(--line)}.toc a:hover{border-color:var(--acc)}
+.coda{color:var(--soft);font-size:15.5px}.coda b{color:var(--ink)}
+.teach{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:68ch}
+.diagstrip,.axes2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
+.diagstrip div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.diagstrip h5{margin:0 0 4px;font:600 15px Outfit}.diagstrip p{font-size:15px;color:var(--soft)}
+.dfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.status{font-size:14px;color:var(--soft)}
+.btn{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}
+.btn:hover,.btn.solid{background:var(--ink);color:var(--bg)}
+/* drills */
+.drill{border-top:1px solid var(--ink)}
+.item{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.item .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1;width:34px;flex:0 0 auto}
+.item .body{flex:1 1 320px}
+.lead{font-size:14px;color:var(--soft)}.sent{font-size:17px;font-weight:500}
+.note{display:none;margin-top:8px;font-size:15px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.note.show{display:block}
+.slot,.rw{display:flex!important;flex-wrap:wrap;gap:8px;flex:1 1 280px!important;justify-content:flex-start;max-width:100%}
+.slot button,.rw button{max-width:100%;border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left}
+.slot button:hover:not(:disabled),.rw button:hover{background:var(--ink);color:var(--bg)}
+.slot button.ok,.rw button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.slot button.no,.rw button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.slot button:disabled{cursor:default}
+.tbody{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.tbody .sent{flex:1 1 280px}
+.tin{width:180px;max-width:100%;border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px}
+.tin.ok{border-color:var(--ok);background:#e3f1e8}.tin.bad{border-color:var(--wrong);background:#f8e4e2}
+/* 12 questions */
+.q12{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px;cursor:pointer}
+.q12>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.q12 .q{display:flex;gap:12px}.q12 .k{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.tgt{display:none;margin-top:8px;font-size:14px;color:var(--acc);font-weight:600}
+.q12>div.on{background:var(--ink);color:var(--bg)}.q12>div.on .tgt{display:block;color:#f4a9c8}.q12>div.on .k{color:#f4a9c8}
+/* flashcards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.flip{border:1px solid var(--line);background:var(--card);padding:0;min-height:150px;text-align:left}
+.flip-in{display:block;padding:14px 16px}
+.flip-f,.flip-b{display:flex;flex-direction:column;gap:8px}.flip-b{display:none}
+.flip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.flip.on .flip-f{display:none}.flip.on .flip-b{display:flex}
+.fnum{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}.flip.on .fnum{color:#f4a9c8}
+.fterm{font-family:"Bebas Neue";font-size:32px;line-height:1}
+.fdef{font-weight:500}.fex{font-size:14.5px;opacity:.85}
+/* registers */
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.reg>div{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.reg h3{color:var(--acc)}.gloss{font-weight:500}
+.sig{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.not{font-size:15px;color:var(--soft)}
+.say{border-top:1px solid var(--line);padding-top:8px;font-style:italic}.say b{display:block;font-style:normal;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:600}
+/* matcher */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.mcol{display:flex;flex-direction:column;gap:8px}
+.mcol .eyebrow{border-bottom:1px solid var(--ink);padding-bottom:7px}
+.tile{border:1px solid var(--line);background:var(--card);text-align:left;padding:9px 12px;min-height:50px;display:flex;align-items:center;font-size:15px}
+.tile:hover{border-color:var(--ink)}
+.tile.sel{border-color:var(--acc);color:var(--acc)}.tile.bad{border-color:var(--wrong)}
+.tile.done{background:#e3f1e8;border-color:transparent;color:var(--ok);cursor:default}
+@media(max-width:560px){.match{grid-template-columns:1fr}}
+/* speaking */
+.critic{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.critic{grid-template-columns:1fr}}
+.moves{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.moves li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.mq{font-style:italic;color:var(--soft);margin-top:2px}
+.timerbox{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-self:start}
+.clock{font-family:"Bebas Neue";font-size:84px;line-height:1}.clock.run{color:var(--acc)}.clock.done{color:var(--ok)}
+.tbtns{display:flex;gap:8px;flex-wrap:wrap}
+.script{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:75ch}
+/* writing */
+.prod{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.task{margin-bottom:12px}
+.writebox textarea{width:100%;min-height:280px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
+.wc{font-size:14px;color:var(--soft);margin-top:6px}.wc.ok{color:var(--ok);font-weight:600}
+.checks{display:flex;flex-direction:column;gap:8px}.checks h4{font-size:26px}
+.check{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);padding:10px 12px;min-height:44px}
+.box{flex:0 0 20px;height:20px;border:1.5px solid var(--ink);margin-top:2px;position:relative}
+.check.ticked .box{background:var(--acc);border-color:var(--acc)}.check.ticked .box::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:14px;line-height:17px;text-align:center}
+.model{margin-top:10px}#modelText{display:none;margin-top:10px;background:var(--card);border-left:3px solid var(--acc);padding:14px 16px}#modelText.show{display:block}
+.marking{margin-top:10px;border-top:1px solid var(--ink);padding-top:10px;font-size:15px}.marking h5{margin:0 0 6px;font:600 15px Outfit}.marking p{margin-bottom:6px}
+/* recap table */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);border-bottom:1px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td.k{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}
+@media(max-width:700px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--ink);padding:10px 0}td{border:0;padding:3px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+.qcard{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.qnum{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}.qtext{font-weight:500;font-size:17.5px}
+.reveal{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}.reveal:hover{background:var(--ink);color:var(--bg)}
+.phrase{display:none;font-style:italic}.phrase.open{display:block}
+.closing{font-size:18px;font-weight:500}
+.fru{font-weight:500}
+.matchwrap{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}@media(max-width:560px){.matchwrap{grid-template-columns:1fr}}
+.tile.done{background:#e3f1e8;color:var(--ok);border-color:transparent;cursor:default}
+.tile.shake{border-color:var(--wrong)}
+.matchfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.readwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}@media(max-width:820px){.readwrap{grid-template-columns:1fr}}
+.read-body{display:grid;gap:14px;font-size:17.5px;line-height:1.7}.read-body p{max-width:none}
+.gl{border:0;border-bottom:2px solid var(--acc);background:rgba(214,36,110,.1);padding:0 2px;font:inherit;color:inherit;cursor:pointer}.gl.seen{background:transparent;border-bottom-color:var(--ok)}
+.glpanel{background:var(--card);border:1px solid var(--line);padding:18px 20px;position:sticky;top:16px;display:grid;gap:8px}
+.glpanel h3{color:var(--acc)}.glhint,.def{color:var(--soft);font-size:15.5px}.def{color:var(--ink);font-weight:500}.glmeta{font-size:14px;color:var(--soft)}
+.srcline{font-size:13.5px;color:var(--soft)}
+.quizwrap{display:grid;gap:22px}
+.stem{font-weight:600;font-size:17.5px;margin-bottom:10px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;text-align:left;background:var(--card);border:1px solid var(--ink);border-radius:12px;padding:11px 14px;min-height:44px}
+.opt .k{font-family:"Bebas Neue";font-size:22px;color:var(--acc);line-height:1.2}
+.opt:hover{background:var(--ink);color:var(--bg)}.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}.opt.no{background:var(--wrong);border-color:var(--wrong);color:#fff}.opt.ok .k,.opt.no .k{color:#fff}
+.fb{display:none;margin-top:10px;font-size:15px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.fb.show{display:block}
+#tfWrap{border-top:1px solid var(--ink)}
+.tfrow{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
+.tfrow>div:first-child{flex:1 1 360px}.stmt{font-weight:500;font-size:17px}
+.ev{display:none;margin-top:8px;font-size:15px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.ev.show{display:block}
+.tfbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
+.tf,.evbtn{border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px}.evbtn{border-style:dashed;background:transparent}
+.tf:hover{background:var(--ink);color:var(--bg)}.tf.ok{background:var(--ok);border-color:var(--ok);color:#fff}.tf.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.bank{display:flex;flex-wrap:wrap;gap:8px}
+.word{border:1px solid var(--ink);background:var(--card);border-radius:999px;padding:8px 16px;min-height:44px}.word.sel{background:var(--acc);border-color:var(--acc);color:#fff}.word[data-used="1"]{opacity:.35;text-decoration:line-through}
+.gaps{display:grid;gap:4px;border-top:1px solid var(--ink)}
+.gitem{max-width:none;display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:2.1}
+.gitem .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);width:32px}
+.gap{border:0;border-bottom:2px solid var(--ink);background:transparent;min-width:110px;padding:2px 8px;font:inherit}
+.gap.filled{background:rgba(214,36,110,.1)}.gap.ok{background:#e3f1e8;border-color:var(--ok);color:var(--ok)}.gap.bad{background:#f8e4e2;border-color:var(--wrong);color:var(--wrong)}.gap .fix{display:block;font-size:13px;color:var(--ok)}
+.wf{border-top:1px solid var(--ink)}
+.wfrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}
+.src{font-weight:600;width:130px}.arw{color:var(--acc)}
+.wfrow input{border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px;width:220px;max-width:100%}
+.wfrow input.ok{border-color:var(--ok);background:#e3f1e8}.wfrow input.bad{border-color:var(--wrong);background:#f8e4e2}
+.corr{display:none;color:var(--ok);font-weight:600}.corr.show{display:inline}
+.pcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin-top:8px}
+.pcols>div{background:var(--card);border:1px solid var(--line);padding:12px 14px}.pcols .p{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}.pcols p{font-size:15px}
+.stance{background:var(--card);border:1px solid var(--line);padding:20px 22px;display:grid;gap:12px}
+.st{font-size:clamp(20px,2.6vw,26px);font-weight:500}
+.seg{display:flex;gap:8px}.seg button{width:48px;height:48px;border:1px solid var(--ink);background:transparent;border-radius:50%;font-weight:600}.seg button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.slabel{color:var(--soft)}
+.prompts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
+.prompt{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);padding:14px 16px}.pn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.speaktask{border-left:3px solid var(--acc);padding-left:16px}.speaktask .body{font-size:17px}
+.chiprow{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chiprow span{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14.5px}
+.chips:has(.chiprow){display:block}
+.langbank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
+.langbank>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}.langbank h4{font-size:24px;color:var(--acc);margin-bottom:6px}.langbank p{font-style:italic;color:var(--soft);font-size:15.5px}
+.prodwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}@media(max-width:820px){.prodwrap{grid-template-columns:1fr}}
+.brief{margin-bottom:12px}
+.lines{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--ink)}.lines li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.lines .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);width:30px}.lines small{display:block;color:var(--soft)}
+.checklist{display:flex;flex-direction:column;gap:8px}.checklist h4{font-size:26px}
+.writebox textarea{width:100%;min-height:240px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
+.recap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px}@media(max-width:820px){.recap{grid-template-columns:1fr}}
+.takes{list-style:none;margin:0 0 20px;padding:0;border-top:1px solid var(--ink)}.takes li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}.takes .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.lexis .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:2px 16px;margin-top:6px}.lexis .item{display:block;padding:4px 0;border-bottom:1px solid var(--line);font-size:15px;border-top:0}
+.recapfoot{font-size:13.5px;color:var(--soft);margin-top:14px}
+.scorebox,.homework{background:var(--card);border:1px solid var(--line);padding:18px 20px;margin-bottom:14px;display:grid;gap:6px}
+.scorebox .big{font-family:"Bebas Neue";font-size:64px;line-height:1;color:var(--acc)}.of{color:var(--soft);font-size:14.5px}
+
+.tbtn{display:flex;gap:8px;flex-wrap:wrap}.sel2{border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px}
+.mrow{display:flex;gap:14px;flex-wrap:wrap;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.mrow p{flex:1 1 320px}
+.gi{display:inline-block;width:auto;min-width:120px;max-width:100%;border:0;border-bottom:2px solid var(--ink);background:transparent;padding:2px 6px;font:inherit}
+.gi.ok{background:#e3f1e8;border-color:var(--ok)}.gi.bad{background:#f8e4e2;border-color:var(--wrong)}
+.gline{max-width:none;line-height:2.1;padding:10px 0;border-bottom:1px solid var(--line);font-size:17px}
+.gline .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);margin-right:10px}
+.answer{display:none;font-size:14.5px;color:var(--ok)}.answer.show{display:inline}
+.pn{font-size:13px;color:var(--soft);margin-right:8px}
+.text{background:var(--card);border:1px solid var(--line);padding:clamp(20px,4vw,40px);display:grid;gap:14px}.text p{max-width:none;font-size:17.5px;line-height:1.75}
+
+</style>
+</head>
+<body>
+
+<header class="band hero"><div class="wrap">
+ <p class="back"><a href="../#english">&larr; All things English</a></p>
+ <div class="label">
+  <div class="who">The book and its <span>author</span></div>
+  <div class="what">A reading and lexis lesson on Sally Rooney’s books leaving UK shops</div>
+  <p class="meta">Literature · B2–C1 · about 60 minutes · reading for gist and detail, then the language of publishing and public positions</p>
+  <hr>
+  <p class="bodytxt">Can we separate the art from the artist?</p>
+  <p style="margin-top:16px;color:var(--soft);font-size:15px">The politics stay in the background. The lesson is about what happens to a book, a publisher and a reader, and every discussion question can be answered from the art world.</p>
+  <div class="chips"><span class="chip a">Literature</span><span class="chip">Reading</span><span class="chip">Vocabulary</span><span class="chip">Discussion</span></div>
+  <p style="margin-top:18px;font-size:15px"><a href="https://claude.ai/artifact/XRu6EAkkXAZ1Wu5FTRPGQc" target="_blank" rel="noopener">Teacher’s plan: procedure, language analysis and answer key &#8599;</a></p>
+ </div>
+ <nav class="toc"><a href="#before">Before you read</a><a href="#text">The text</a><a href="#t1">Gist</a><a href="#t2">Detail</a><a href="#t3">Words</a><a href="#t4">Practice</a><a href="#t5">Discussion</a><a href="#t6">Homework</a></nav>
+</div></header>
+<hr class="rule">
+<section class="band" id="before"><div class="wrap room"><p class="tag">Warm-up · in pairs</p><h2>Before you read</h2>
+ <ol class="task"><li>Do you know Sally Rooney, her novels, or the series <i>Normal People</i>?</li><li>Where do you usually buy books: a big chain, an independent shop, online?</li><li>Can a book ever disappear from the shops? Why might that happen?</li></ol></div></section>
+<hr class="rule">
+<section class="band" id="text"><div class="wrap room readwrap"><div class="room"><p class="tag">Reading · click the underlined phrases</p><h2>Rooney novels to disappear from UK shelves</h2>
+ <div class="text"><p><span class="pn">1</span>The Irish novelist Sally Rooney, author of <i>Normal People</i> and <i>Intermezzo</i>, has said that her books will no longer be supplied to shops in the UK. Her British publisher, Faber, announced on 14 October 2026 that it would stop supplying her work “in any format”, a decision taken with the author’s full agreement. Faber will continue to sell her books in other countries.</p><p><span class="pn">2</span>The reason is legal rather than literary. In July 2025 the UK government banned the protest group Palestine Action under terrorism law, which made supporting it a criminal offence. Rooney, who has long been <button class="gl" data-term="outspoken">outspoken</button> about her political views, publicly <button class="gl" data-term="pledged">pledged</button> to give the money she earns from her books and their television adaptations to the group. Faber says that, under current UK law, it can no longer pay her <button class="gl" data-term="royalties">royalties</button> from British sales. Rooney said that fulfilling her UK contracts “could now constitute a serious criminal offence”.</p><p><span class="pn">3</span>The books have not vanished overnight. They have been <button class="gl" data-term="withdrawn from sale">withdrawn from sale</button> by the publisher, but the <button class="gl" data-term="existing stock">existing stock</button> already in shops can still be sold. What bookshops cannot do is order new copies. Some booksellers rushed to buy as many as they could before supplies ran out, and sales reportedly rose sharply in the week after the announcement. Soon, many shops will simply have nothing left to <button class="gl" data-term="stock">stock</button>.</p><p><span class="pn">4</span>Reactions have been divided. Dozens of writers, actors and artists signed an open letter defending Rooney and calling the decision an attack on <button class="gl" data-term="freedom of expression">freedom of expression</button>; one London bookseller called it the <button class="gl" data-term="censorship">censorship</button> of a major writer. Others see it differently. Jonathan Hall, the government’s independent reviewer of terrorism legislation, argued that nobody is objecting to the content of her novels, and that Rooney had made “a very clear choice to censor herself”.</p><p><span class="pn">5</span>Rooney says she has always been honest about her beliefs and is ready to <button class="gl" data-term="accept the consequences">accept the consequences</button>. Her supporters call that a <button class="gl" data-term="principled">principled</button> position; her critics call it a choice. For readers, the story raises an old question in a new form: can we <button class="gl" data-term="separate the art from the artist">separate the art from the artist</button>, and what happens to a book when its author decides to <button class="gl" data-term="take a stand">take a stand</button>?</p><p class="srcline">Adapted for the classroom from news reports, October–November 2026.</p></div></div>
+ <aside class="glpanel"><p class="eyebrow">Glossary</p><h3 id="glTerm">Click a phrase</h3><p class="glhint def" id="glDef">Open each underlined phrase and say it in your own words.</p><p class="glmeta" id="glCount">0 / 12 checked</p></aside></div></section>
+<hr class="rule">
+<section class="band" id="t1"><div class="wrap room"><p class="tag">Task 1 · gist · three minutes</p><h2>Match a heading to each paragraph</h2><p>There is one heading you do not need.</p>
+ <ol class="task" type="A"><li>A legal problem, not a literary one</li><li>An announcement from the publisher</li><li>What happens to the books already in shops</li><li>Two sides of the argument</li><li>An old question for readers</li><li>A new novel on the way</li></ol>
+ <div id="gist"></div>
+ <div class="dfoot"><p class="status" id="gistStatus">0 / 5</p><button class="btn solid" id="gistCheck">Check</button></div></div></section>
+<hr class="rule">
+<section class="band" id="t2"><div class="wrap room"><p class="tag">Task 2 · detail</p><h2>True, false or not given?</h2><p>Does the text say yes, no, or nothing? Choose, then show the line.</p>
+ <div id="tfWrap"></div><div class="dfoot"><p class="status" id="tfStatus">0 / 8</p></div></div></section>
+<hr class="rule">
+<section class="band" id="t3"><div class="wrap room"><p class="tag">Task 3 · words in the text</p><h2>Phrase and meaning</h2><p>Click a phrase, then its meaning.</p>
+ <div class="matchwrap"><div class="mcol" id="leftCol"><p class="eyebrow">Phrase</p></div><div class="mcol" id="rightCol"><p class="eyebrow">Meaning</p></div></div>
+ <div class="matchfoot"><p class="status" id="matchStatus">0 / 11 matched</p><p class="status">Say each phrase aloud</p></div></div></section>
+<hr class="rule">
+<section class="band" id="t4"><div class="wrap room"><p class="tag">Task 4 · practice</p><h2>Complete the sentences</h2><p>Use phrases from Task 3. Change the form if you need to.</p>
+ <div id="gaps"></div><div class="dfoot"><p class="status" id="gapStatus">0 / 12</p><button class="btn solid" id="gapCheck">Check</button></div></div></section>
+<hr class="rule">
+<section class="band" id="t5"><div class="wrap room"><p class="tag">Task 5 · in groups</p><h2>Art and the artist</h2><p>Choose three questions. Try to use at least four phrases from Task 3.</p>
+ <div class="prompts"><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">01</span><span>Have you ever stopped reading, watching or listening to something because of what you learned about the person who made it?</span></div><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">02</span><span>Can you separate the art from the artist? Does it depend on the artist, or on what they did?</span></div><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">03</span><span>Should artists use their fame to take a stand on public issues, or keep their art and their opinions apart?</span></div><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">04</span><span>You run an independent bookshop and have your last 20 copies of a book that can no longer be ordered. Do you put them in the window, sell them quietly, or keep one for yourself? Agree as a group.</span></div><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">05</span><span>Is self-censorship ever a good thing for an artist or designer?</span></div></div></div></section>
+<hr class="rule">
+<section class="band" id="t6"><div class="wrap room"><p class="tag">Task 6 · homework · 150–180 words</p><h2>Should we care what authors believe?</h2>
+ <p>A book blog asks its readers this question. Write a comment: give your opinion, one example from literature, film or art, and use at least five phrases from this lesson.</p>
+ <div class="writebox"><textarea id="hw" aria-label="Your comment" placeholder="Write your comment here."></textarea><p class="wc" id="wc">0 words · target 150–180</p></div></div></section>
+
+<script>
+
+(function(){
+var gloss=[["royalties", "Money an author gets each time a copy of their book is sold."], ["withdrawn from sale", "Stopped offering a product for people to buy."], ["existing stock", "The goods a shop already has. As a verb, <i>stock</i> means to keep a product for sale."], ["stock", "To keep a product for sale. As a noun: the goods a shop already has."], ["outspoken", "Saying openly what you think, even when people disagree."], ["pledged", "Promised publicly."], ["take a stand", "Say publicly what you believe and act on it."], ["censorship", "Stopping people from publishing or saying something."], ["freedom of expression", "The right to say, write and make art about what you think."], ["principled", "Acting on firm moral beliefs."], ["accept the consequences", "Agree to deal with the results of your actions, usually bad ones."], ["separate the art from the artist", "Judge a work on its own, not by the life or views of the person who made it."]],paras=["The Irish novelist Sally Rooney, author of <i>Normal People</i> and <i>Intermezzo</i>, has said that her books will no longer be supplied to shops in the UK. Her British publisher, Faber, announced on 14 October 2026 that it would stop supplying her work “in any format”, a decision taken with the author’s full agreement. Faber will continue to sell her books in other countries.", "The reason is legal rather than literary. In July 2025 the UK government banned the protest group Palestine Action under terrorism law, which made supporting it a criminal offence. Rooney, who has long been <button class=\"gl\" data-term=\"outspoken\">outspoken</button> about her political views, publicly <button class=\"gl\" data-term=\"pledged\">pledged</button> to give the money she earns from her books and their television adaptations to the group. Faber says that, under current UK law, it can no longer pay her <button class=\"gl\" data-term=\"royalties\">royalties</button> from British sales. Rooney said that fulfilling her UK contracts “could now constitute a serious criminal offence”.", "The books have not vanished overnight. They have been <button class=\"gl\" data-term=\"withdrawn from sale\">withdrawn from sale</button> by the publisher, but the <button class=\"gl\" data-term=\"existing stock\">existing stock</button> already in shops can still be sold. What bookshops cannot do is order new copies. Some booksellers rushed to buy as many as they could before supplies ran out, and sales reportedly rose sharply in the week after the announcement. Soon, many shops will simply have nothing left to <button class=\"gl\" data-term=\"stock\">stock</button>.", "Reactions have been divided. Dozens of writers, actors and artists signed an open letter defending Rooney and calling the decision an attack on <button class=\"gl\" data-term=\"freedom of expression\">freedom of expression</button>; one London bookseller called it the <button class=\"gl\" data-term=\"censorship\">censorship</button> of a major writer. Others see it differently. Jonathan Hall, the government’s independent reviewer of terrorism legislation, argued that nobody is objecting to the content of her novels, and that Rooney had made “a very clear choice to censor herself”.", "Rooney says she has always been honest about her beliefs and is ready to <button class=\"gl\" data-term=\"accept the consequences\">accept the consequences</button>. Her supporters call that a <button class=\"gl\" data-term=\"principled\">principled</button> position; her critics call it a choice. For readers, the story raises an old question in a new form: can we <button class=\"gl\" data-term=\"separate the art from the artist\">separate the art from the artist</button>, and what happens to a book when its author decides to <button class=\"gl\" data-term=\"take a stand\">take a stand</button>?"],gistKey=["B", "A", "C", "D", "E"],tf=[["Faber made the decision without asking Rooney.", "F", "“a decision taken with the author’s full agreement” (¶1)"], ["Faber will stop selling her books everywhere.", "F", "“Faber will continue to sell her books in other countries.” (¶1)"], ["The problem is the content of Rooney’s novels.", "F", "“The reason is legal rather than literary.” (¶2)"], ["Rooney promised to give her earnings to the banned group.", "T", "she “publicly pledged to give the money she earns” (¶2)"], ["Bookshops must take all her books off their shelves.", "F", "“the existing stock already in shops can still be sold” (¶3)"], ["Some shops tried to buy extra copies before supplies ended.", "T", "“Some booksellers rushed to buy as many as they could” (¶3)"], ["The open letter was published in a newspaper.", "NG", "The text does not say where the letter was published."], ["Jonathan Hall thinks Rooney’s novels are being censored.", "F", "He says nobody objects to the content, and that she chose to censor herself. (¶4)"]],match=[["royalties", "money an author gets each time a copy of their book is sold"], ["withdrawn from sale", "stopped offering a product for people to buy"], ["stock", "the goods a shop already has; (as a verb) to keep a product for sale"], ["outspoken", "saying openly what you think, even when people disagree"], ["pledged", "promised publicly"], ["take a stand", "say publicly what you believe and act on it"], ["censorship", "stopping people from publishing or saying something"], ["freedom of expression", "the right to say, write and make art about what you think"], ["principled", "acting on firm moral beliefs"], ["accept the consequences", "agree to deal with the results of your actions, usually bad ones"], ["separate the art from the artist", "judge a work on its own, not by the life or views of the person who made it"]],gaps=[["The auction house decided to {0} the print {1} after doubts about who made it.", [["withdraw"], ["from sale"]]], ["Every time the film is shown on television, the screenwriter receives {0}.", [["royalties"]]], ["Our little bookshop doesn’t {0} poetry any more. Nobody buys it.", [["stock"]]], ["Once the {0} is gone, the gallery won’t reprint the catalogue.", [["existing stock", "stock"]]], ["She has always been {0} about the lack of women in art history textbooks.", [["outspoken"]]], ["The festival director {0} to give ten per cent of ticket sales to local art schools.", [["pledged"]]], ["The design studio decided to {0} against unpaid internships.", [["take a stand"]]], ["Many writers say {0} is the hardest kind to notice: you simply stop writing about certain things.", [["self-censorship", "self censorship"]]], ["Art schools should protect students’ {0}, even when their work makes people uncomfortable.", [["freedom of expression"]]], ["The photographer turned down the prize money. It was a {0} decision, even though it cost her.", [["principled"]]], ["The band knew the song would upset their sponsors, and they were ready to {0}.", [["accept the consequences"]]], ["Some people find it easy to {0} the art {1} the artist. Others can’t.", [["separate"], ["from"]]]];
+function norm(s){return s.toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/[.,!?;:]/g,'').replace(/\s+/g,' ').trim()}
+/* glossary */
+var gm={};gloss.forEach(function(g){gm[g[0]]=g[1]});var seen=0,btns=document.querySelectorAll('.gl');
+btns.forEach(function(b){b.addEventListener('click',function(){document.getElementById('glTerm').textContent=b.textContent;var d=document.getElementById('glDef');d.innerHTML=gm[b.dataset.term]||'';if(!b.classList.contains('seen')){b.classList.add('seen');seen++;document.getElementById('glCount').textContent=seen+' / '+btns.length+' checked'}})});
+document.getElementById('glCount').textContent='0 / '+btns.length+' checked';
+/* gist */
+var heads=["A legal problem, not a literary one", "An announcement from the publisher", "What happens to the books already in shops", "Two sides of the argument", "An old question for readers", "A new novel on the way"],gh=document.getElementById('gist');
+gistKey.forEach(function(k,i){var d=document.createElement('div');d.className='mrow';var o='<option value="">Choose</option>';'ABCDEF'.split('').forEach(function(l,j){o+='<option value="'+l+'">'+l+'. '+heads[j]+'</option>'});d.innerHTML='<p><b>Paragraph '+(i+1)+'</b></p><select class="sel2" data-k="'+k+'">'+o+'</select>';gh.appendChild(d)});
+document.getElementById('gistCheck').addEventListener('click',function(){var ok=0;gh.querySelectorAll('select').forEach(function(s){var g=s.value===s.dataset.k;s.style.borderColor=g?'var(--ok)':'var(--wrong)';s.style.background=g?'#e3f1e8':'#f8e4e2';if(g)ok++});document.getElementById('gistStatus').textContent=ok+' / 5'});
+/* T/F/NG */
+var tw=document.getElementById('tfWrap'),tok=0,tdone=0;
+tf.forEach(function(t,i){var r=document.createElement('div');r.className='tfrow';r.dataset.ans=t[1];r.innerHTML='<div><p class="stmt">'+(i+1)+'. '+t[0]+'</p><p class="ev">'+t[2]+'</p></div><div class="tfbtns"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="tf" data-v="NG">Not given</button></div>';tw.appendChild(r);
+r.querySelectorAll('.tf').forEach(function(b){b.addEventListener('click',function(){if(r.dataset.done)return;r.dataset.done='1';var ok=b.dataset.v===t[1];b.classList.add(ok?'ok':'no');if(!ok)r.querySelectorAll('.tf').forEach(function(x){if(x.dataset.v===t[1])x.classList.add('ok')});r.querySelector('.ev').classList.add('show');tdone++;if(ok)tok++;document.getElementById('tfStatus').textContent=tok+' / 8'})})});
+/* matcher */
+var L=document.getElementById('leftCol'),R=document.getElementById('rightCol');
+match.forEach(function(p,i){var b=document.createElement('button');b.className='tile';b.type='button';b.textContent=p[0];b.dataset.pair=i;L.appendChild(b)});
+[3,7,0,9,5,2,10,1,6,4,8].forEach(function(i){var b=document.createElement('button');b.className='tile';b.type='button';b.textContent=match[i][1];b.dataset.pair=i;R.appendChild(b)});
+var sel=null,mm=0;document.querySelectorAll('#leftCol .tile,#rightCol .tile').forEach(function(t){t.addEventListener('click',function(){if(t.classList.contains('done'))return;
+if(!sel){sel=t;t.classList.add('sel');return}if(sel===t){t.classList.remove('sel');sel=null;return}
+if(sel.parentNode===t.parentNode){sel.classList.remove('sel');sel=t;t.classList.add('sel');return}
+if(sel.dataset.pair===t.dataset.pair){[sel,t].forEach(function(x){x.classList.remove('sel');x.classList.add('done')});mm++;sel=null;document.getElementById('matchStatus').textContent=mm+' / 11 matched'}
+else{var a=sel;[a,t].forEach(function(x){x.classList.add('bad')});setTimeout(function(){[a,t].forEach(function(x){x.classList.remove('bad','sel')})},320);sel=null}})});
+/* gaps */
+var gw=document.getElementById('gaps');
+gaps.forEach(function(g,i){var p=document.createElement('p');p.className='gline';var h='<span class="n">'+(i<9?'0':'')+(i+1)+'</span>'+g[0].replace(/\{(\d)\}/g,function(m,k){return '<input class="gi" data-i="'+i+'" data-k="'+k+'" aria-label="gap">'});p.innerHTML=h;gw.appendChild(p)});
+document.getElementById('gapCheck').addEventListener('click',function(){var ok=0;gaps.forEach(function(g,i){var allok=true;g[1].forEach(function(ans,k){var inp=gw.querySelector('input[data-i="'+i+'"][data-k="'+k+'"]');var v=norm(inp.value);var hit=ans.some(function(a){return norm(a)===v});inp.classList.remove('ok','bad');inp.classList.add(hit?'ok':'bad');if(!hit)allok=false});if(allok)ok++});document.getElementById('gapStatus').textContent=ok+' / '+gaps.length});
+/* homework */
+var hw=document.getElementById('hw');hw.addEventListener('input',function(){var w=hw.value.trim().split(/\s+/).filter(function(x){return x}).length;var e=document.getElementById('wc');e.textContent=w+' words · target 150–180';e.classList.toggle('ok',w>=150&&w<=180)});
+})();
+</script>
+</body>
+</html>
