@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading the Walls: Brussels 1900</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a teacher's field notebook, calm and precise, written in the gallery
+   IDEA: a museum wall label — rules, title block, medium line, numbered rooms
+   PICTURE: a large wall label built in type at the top, the lesson title as its "work"
+   COLOUR and TYPE: site grey ground, purple ink, raspberry accent; Bebas Neue + Outfit
+   LAYOUT: one column of rooms, each opening like a gallery section, exercises inline */
+:root{color-scheme:light;--bg:#ececea;--card:#f7f7f5;--ink:#2a1a4a;--soft:#5d4f78;--line:#c9c4d4;--acc:#d6246e;--ok:#2f7a4f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,48px)}h3{font-size:26px;margin-top:28px}
+p{max-width:68ch}a{color:var(--ink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+.rule{border-top:1px solid var(--ink);margin:0}
+button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding-top:clamp(36px,6vw,80px)}
+.label{background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(42,26,74,.35);padding:clamp(22px,4vw,48px);max-width:860px}
+.label .who{font-family:"Bebas Neue";font-size:clamp(46px,8vw,92px);line-height:.95}
+.label .who span{color:var(--acc)}
+.label .what{font-size:clamp(20px,2.6vw,26px);font-weight:500;margin:10px 0 2px}
+.label .meta{color:var(--soft);font-size:14.5px;margin:0}
+.label hr{border:0;border-top:1px solid var(--ink);margin:20px 0}
+.label .body{font-size:17px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14px}
+.chip.a{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:30px;font-size:15px}
+.toc a{text-decoration:none;border-bottom:1px solid var(--line)}
+.toc a:hover{border-color:var(--acc)}
+</style>
+<header class="band hero"><div class="wrap">
+  <p style="margin:0 0 18px;font-size:15px"><a href="../#english">&larr; All things English</a></p>
+  <div class="label">
+    <div class="who">Reading the <span>walls</span></div>
+    <div class="what">An English lesson built from exhibition wall texts</div>
+    <p class="meta">Brussels, December 2026 · Belgian Symbolism and Art Nouveau around 1900 · B2, with a B1 warm-up · about 90 minutes</p>
+    <hr>
+    <p class="body">Every word in this lesson comes from the English wall labels of the exhibition. Museums write in a very particular register: dense, elegant and full of passives and participles. Learn to read it, and you can talk about any show you visit.</p>
+    <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Vocabulary</span><span class="chip">Grammar</span><span class="chip">Speaking</span></div>
+  </div>
+  <nav class="toc" aria-label="Lesson parts">
+    <a href="#warmup">Warm-up: plain language</a><a href="#verbs">Verbs curators love</a><a href="#adjectives">Adjectives</a><a href="#materials">Materials</a><a href="#grammar">Grammar</a><a href="#practice">Practice</a><a href="#errors">Spot the mistake</a><a href="#talk">Let's talk</a>
+  </nav>
+</div></header>
+
+<hr class="rule">
+
+<style>
+.room{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.tag{font-size:14px;color:var(--soft)}
+.quote{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;margin:0;max-width:68ch}
+.quote p{margin:0 0 6px}
+.reveal{border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:10px 18px;min-height:44px}
+.reveal:hover{background:var(--ink);color:var(--bg)}
+.answer{display:none;margin-top:10px;font-weight:500}
+.answer.on{display:block}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin-top:6px}
+.mini div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.mini b{display:block;font-weight:600}
+</style>
+<section class="band" id="warmup"><div class="wrap room">
+  <span class="tag">B1 · 15 minutes</span>
+  <h2>Warm-up: plain language</h2>
+  <p>Some labels in the exhibition are written for children, next to a little jester figure. They use simple, friendly English, which makes them a perfect place to start.</p>
+  <figure class="quote"><p>"A leopard-woman and a young man are seen embracing in a surreal landscape. It looks like a dream."</p><p class="tag">Label for Fernand Khnopff, <i>Caresses</i></p></figure>
+  <div class="mini">
+    <div><b>it looks like + noun</b>It looks like a dream.</div>
+    <div><b>be seen / shown + -ing</b>Crows are shown fighting with a bird.</div>
+    <div><b>could for guessing</b>Who could they be?</div>
+    <div><b>let's + verb</b>Let's snuggle up with them!</div>
+  </div>
+  <h3>Answer the Sphinx</h3>
+  <p>The same label ends with the creature's riddle. Read it aloud, then answer in a full sentence.</p>
+  <figure class="quote"><p>"What walks on four legs in the morning, two at noon, and three in the evening?"</p></figure>
+  <div><button class="reveal" data-t="sphinx">Show the answer</button><p class="answer" id="sphinx">A human being: a baby crawls, an adult walks, and an old person walks with a stick.</p></div>
+  <p><b>Your turn:</b> choose a painting you love and write a riddle about it in two lines. Your partner guesses the work.</p>
+</div></section>
+
+<hr class="rule">
+
+<style>
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.grp{background:var(--card);border:1px solid var(--line);padding:18px 20px}
+.grp h4{margin:0 0 10px;font-size:15px;font-weight:600;color:var(--soft)}
+.grp ul{list-style:none;margin:0;padding:0}
+.grp li{border-top:1px solid var(--line);padding:9px 0}
+.grp li:first-child{border-top:0}
+.w{font-weight:600}.ex{display:block;color:var(--soft);font-size:15px}
+.ex em{color:var(--ink);font-style:normal;background:linear-gradient(transparent 62%,rgba(214,36,110,.22) 0)}
+</style>
+<section class="band" id="verbs"><div class="wrap room">
+  <span class="tag">B2 · 20 minutes</span>
+  <h2>Verbs curators love</h2>
+  <p>Wall texts rarely say an artist "painted" or "showed" something. Here are the verbs they use instead, each with its sentence from a label.</p>
+  <div class="groups" id="verbGroups"></div>
+</div></section>
+
+<hr class="rule">
+
+<section class="band" id="adjectives"><div class="wrap room">
+  <span class="tag">B2 · 10 minutes</span>
+  <h2>Adjectives for judging and describing</h2>
+  <div class="groups" id="adjGroups"></div>
+  <p><b>Collocation tip:</b> curators like an adverb in front of the adjective: <i>highly</i> skilled, <i>richly</i> ornamented, <i>somewhat</i> broad, <i>deliberately</i> archaic. Try describing one work using an adverb + adjective pair.</p>
+</div></section>
+
+<hr class="rule">
+
+<style>
+.mats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:0;border-top:1px solid var(--ink)}
+.mat{padding:16px 18px 18px 0;border-bottom:1px solid var(--line)}
+.mat h4{font-family:"Bebas Neue";font-weight:400;font-size:24px;margin:0 0 6px}
+.mat p{margin:0;font-size:15.5px}
+.fr{color:var(--acc);font-weight:600}
+</style>
+<section class="band" id="materials"><div class="wrap room">
+  <span class="tag">B2 · 10 minutes</span>
+  <h2>Materials and media</h2>
+  <p>The line under a label's title tells you what a work is made of. Words marked <span class="fr">*</span> appeared only on the French labels, so the English here is a translation.</p>
+  <div class="mats" id="mats"></div>
+  <p><b>False friend:</b> one label says a design was "created from cartoons (drawings)". In art history a <i>cartoon</i> is a full-size preparatory drawing for embroidery, tapestry or fresco. It has nothing to do with comics.</p>
+</div></section>
+
+<hr class="rule">
+
+<style>
+.gram{display:grid;gap:14px}
+.g{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);padding:18px 20px}
+.g h4{margin:0;font-family:"Bebas Neue";font-weight:400;font-size:26px;line-height:1}
+.g p{margin:0 0 6px}.g ul{margin:6px 0 0;padding-left:18px}.g li{margin:3px 0}
+@media(max-width:600px){.g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="grammar"><div class="wrap room">
+  <span class="tag">B2 · 15 minutes</span>
+  <h2>Grammar of the wall label</h2>
+  <div class="gram">
+    <div class="g"><h4>Passive, with a twist</h4><div><p>Labels put the work first, so the passive is everywhere. Look out for passives after modals and perception verbs.</p><ul><li>Symbolist art <i>was perceived as</i> a refuge.</li><li>Her works <i>can be situated within</i> the legacy of Puvis de Chavannes.</li><li>A satanic figure <i>is seen dancing</i> gracefully.</li><li>The three women <i>may be said to mirror</i> the mourners on medieval tombs.</li></ul></div></div>
+    <div class="g"><h4>Participle clauses</h4><div><p>One sentence, two actions. The participle opens the sentence or closes it.</p><ul><li><i>Faced with</i> this changing world, many artists focused on dreams.</li><li><i>Revisiting</i> a classic subject, she presents it in a minimalist composition.</li><li><i>Driven by</i> this spirit of creativity, Brussels made a name for itself.</li><li>Female figures seem to descend from the branches, <i>thus evoking</i> the finitude of life.</li></ul></div></div>
+    <div class="g"><h4>Relative clauses</h4><div><p>Curators pack extra detail into <i>whose</i>, <i>where</i> and <i>preposition + which</i>.</p><ul><li>a figure <i>whose</i> wings transform into tentacles</li><li>macabre atmospheres, <i>where</i> a fear of death prevailed</li><li>a majestic oak lectern <i>on which</i> he could display the album</li></ul></div></div>
+    <div class="g"><h4>Present for the work, past for history</h4><div><ul><li>In this work, Ensor <i>depicts</i> himself painting in his studio.</li><li>Khnopff <i>exhibited</i> this bust in 1898.</li></ul></div></div>
+  </div>
+</div></section>
+
+<hr class="rule">
+
+<style>
+.ex-list{counter-reset:q;display:grid;gap:12px;padding:0;margin:0;list-style:none}
+.ex-list li{background:var(--card);border:1px solid var(--line);padding:14px 18px;counter-increment:q}
+.ex-list li::before{content:counter(q) ". ";font-weight:600}
+.ex-list input{font:inherit;font-size:16px;width:12em;max-width:100%;border:0;border-bottom:2px solid var(--ink);background:transparent;color:var(--ink);padding:2px 4px;margin:0 4px}
+.ex-list input.ok{border-color:var(--ok);color:var(--ok)}
+.ex-list input.no{border-color:var(--acc)}
+.bank{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 2px}
+.bank span{border:1px dashed var(--soft);padding:4px 12px;border-radius:999px;font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.solid{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 22px;min-height:44px}
+.solid:hover{background:var(--acc)}
+#score{font-weight:600}
+</style>
+<section class="band" id="practice"><div class="wrap room">
+  <span class="tag">B2 · 10 minutes</span>
+  <h2>Practice: complete the labels</h2>
+  <p>Fill each gap with a word from the bank. These sentences are taken from the exhibition.</p>
+  <div class="bank" id="bank"></div>
+  <ol class="ex-list" id="gaps"></ol>
+  <div class="row"><button class="solid" id="check">Check answers</button><button class="reveal" id="show">Show answers</button><span id="score" aria-live="polite"></span></div>
+</div></section>
+
+<hr class="rule">
+
+<style>
+.err{display:grid;gap:12px}
+.e{background:var(--card);border:1px solid var(--line);padding:16px 20px}
+.e p{margin:0}
+.e .bad{text-decoration:underline wavy var(--acc);text-underline-offset:4px}
+</style>
+<section class="band" id="errors"><div class="wrap room">
+  <span class="tag">B2+ · 5 minutes</span>
+  <h2>Spot the mistake</h2>
+  <p>Even museum labels slip. Each of these real phrases contains a small error, often borrowed from French. Can you fix it before you look?</p>
+  <div class="err">
+    <div class="e"><p>"…referred to its first function as a <span class="bad">recipient</span> for flowers."</p><button class="reveal" data-t="e1" style="margin-top:10px">Fix it</button><p class="answer" id="e1">A <b>vessel</b> or <b>container</b> for flowers. French <i>récipient</i> means container; English <i>recipient</i> is a person who receives something.</p></div>
+    <div class="e"><p>"Perceived as the <span class="bad">parangon</span> of a renewed 'Gothic' art…"</p><button class="reveal" data-t="e2" style="margin-top:10px">Fix it</button><p class="answer" id="e2">The English word is <b>paragon</b>. <i>Parangon</i> is French.</p></div>
+    <div class="e"><p>"The head emerging from the marble block <span class="bad">endows a morbid quality to the work</span>."</p><button class="reveal" data-t="e3" style="margin-top:10px">Fix it</button><p class="answer" id="e3">The pattern is <b>endow something with something</b>: the head endows the work with a morbid quality.</p></div>
+    <div class="e"><p>"…four cherubs surrounded by <span class="bad">a lush nature</span>."</p><button class="reveal" data-t="e4" style="margin-top:10px">Fix it</button><p class="answer" id="e4"><b>lush nature</b>, with no article. Here <i>nature</i> is uncountable.</p></div>
+  </div>
+</div></section>
+
+<hr class="rule">
+
+<style>
+.talk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+.t{border-top:3px solid var(--ink);padding-top:12px}
+.t h4{margin:0 0 6px;font-weight:600}.t p{margin:0}
+.phr{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.phr span{background:var(--card);border:1px solid var(--line);padding:6px 12px;font-size:15px}
+footer{font-size:14px;color:var(--soft)}
+</style>
+<section class="band" id="talk"><div class="wrap room">
+  <span class="tag">B2 · 15 minutes</span>
+  <h2>Let's talk</h2>
+  <div class="talk">
+    <div class="t"><h4>1. Describe a work</h4><p>Pick any painting or object. In one minute, describe it using one curator verb, one adjective from today and one participle clause.</p></div>
+    <div class="t"><h4>2. Colonialism and Art Nouveau</h4><p>One room shows ivory works made for the 1897 Colonial Exhibition. The labels say a painting "erases all traces of the violence imposed on the local populations". Should museums show these objects? How should their labels speak about them?</p></div>
+    <div class="t"><h4>3. A refuge from the world</h4><p>The Symbolists saw art as "a refuge from the ugliness of the modern world". Where do you go to escape? Is art still a refuge today?</p></div>
+  </div>
+  <h3>Useful phrases at an exhibition</h3>
+  <div class="phr"><span>What strikes me is…</span><span>It reminds me of…</span><span>I'm drawn to…</span><span>It seems to allude to…</span><span>The label suggests that…</span><span>I'm not convinced that…</span></div>
+</div></section>
+
+<hr class="rule">
+<footer class="band"><div class="wrap">Lesson by Daria Khadyshyan · English for the artsy-fartsy · Quotations from the exhibition's English wall labels, used for teaching.</div></footer>
+
+<script>
+{
+const esc=s=>s;
+const verbs=[
+ ["Showing and representing",[["depict","Ensor <em>depicts himself</em> painting in his studio."],["portray","this theme <em>portrays</em> the Danish prince's beloved"],["evoke","each canvas <em>evokes</em> the Naturalism of Early Netherlandish painting"],["embody","the countryside, which <em>embodied</em> an ideal of simplicity"],["allude to","the trio of figures implicitly <em>allude to</em> the Fates"]]],
+ ["Sources and influence",[["draw on","<em>Drawing on</em> esoteric journals…"],["revisit","<em>Revisiting</em> a classic New Testament subject…"],["immortalize","already <em>immortalized</em> by John Everett Millais"],["take inspiration from","The Four Seasons <em>takes inspiration from</em> the traditional allegorical link…"]]],
+ ["Change and development",[["undergo","Belgium <em>underwent</em> profound transformations"],["take on","this quest <em>took on</em> varied forms"],["break away from","his figures <em>broke away from</em> Classicism"],["distance itself from","this infernal scene <em>distances itself from</em> European tradition"],["forge a new path","all these artists wanted <em>to forge a new path</em> for art"]]],
+ ["Effect and atmosphere",[["heighten","a dimension <em>heightened</em> by subtle touches of polychromy"],["underpin","<em>underpinned</em> by a limited colour palette"],["haunt","her distinctive profile <em>haunts</em> his world"],["elude","this young woman <em>eludes</em> our gaze"],["conceal","whose caresses <em>conceal</em> terrifying claws"]]],
+ ["The art world",[["exhibit","Khnopff <em>exhibited</em> this bust in 1898"],["commission","Béthune <em>commissioned</em> Wolfers to create a majestic oak lectern"],["vie with","works on paper <em>vied with</em> paintings"],["make a name for oneself","Brussels soon <em>made a name for itself</em>"]]]
+];
+const adjs=[
+ ["Quality and importance",[["meticulous","meticulous craftsmanship"],["highly skilled","highly skilled at depicting women"],["emblematic","Khnopff's most emblematic work"],["novel","this novel approach to scenography"],["remarkable","a remarkable technical mastery"]]],
+ ["Calm and ideal",[["idyllic","the idyllic 'natural life'"],["bucolic / ethereal","bucolic or ethereal landscapes"],["majestic / restrained","majestic and restrained"],["dreamlike","esoteric and dreamlike paintings"]]],
+ ["Dark and strange",[["enigmatic","Khnopff's enigmatic women"],["macabre","macabre atmospheres"],["morbid","a morbid quality"],["sombre / harrowing","his sombre, harrowing works"],["ambiguous","an ambiguous, quasi-seductive ideal"]]],
+ ["Style and form",[["synthetic / minimalist","a synthetic, minimalist composition"],["highly stylized","depicted in a highly stylized manner"],["ascetic","adolescent, ascetic figures"],["richly ornamented","richly ornamented scenes"]]]
+];
+const mats=[
+ ["Painting","oil on canvas<span class='fr'>*</span>, canvas, panel, polyptych, frieze, colour palette"],
+ ["Sculpture","bronze, marble, plaster, wood, ivory, bust, base, polychromy, editions and versions"],
+ ["Works on paper","charcoal, pastel, coloured chalk, pencil, ink, watercolour, wash<span class='fr'>*</span>, gouache<span class='fr'>*</span>, cartoon"],
+ ["Print and book arts","poster, colour lithograph<span class='fr'>*</span>, illustration, frontispiece, binding, engraver, printmaker"],
+ ["Precious objects","silver, silversmith, precious stones, onyx, enamel<span class='fr'>*</span>, baroque pearls<span class='fr'>*</span>, rubies<span class='fr'>*</span>"],
+ ["Textiles and interiors","embroidery on silk<span class='fr'>*</span>, textile art, oak lectern, woodwork, partitions, openwork motif, sgraffito"]
+];
+const gaps=[
+ ["Faced with this changing world, many artists focused on dreams, creating imaginary universes"," by the unconscious and fantasy.","fuelled"],
+ ["Some works emphasized introspection, like Khnopff's women, closed off within their inner selves, while others explored more"," atmospheres.","macabre"],
+ ["Her holy women are shown discovering the open tomb, presented in a minimalist composition"," by a limited colour palette.","underpinned"],
+ ["Each canvas, characterized by a deliberate archaism and"," craftsmanship, evokes Early Netherlandish painting.","meticulous"],
+ ["Belgian painter Alix d'Anethan's works can be"," within the legacy of Pierre Puvis de Chavannes.","situated"],
+ ["They can be seen carrying elephants' tusks, thus"," to the large-scale pillaging of Congolese resources.","attesting"]
+];
+const box=(d)=>d.map(([h,items])=>`<div class="grp"><h4>${h}</h4><ul>${items.map(([w,e])=>`<li><span class="w">${w}</span><span class="ex">${e}</span></li>`).join('')}</ul></div>`).join('');
+document.getElementById('verbGroups').innerHTML=box(verbs);
+document.getElementById('adjGroups').innerHTML=box(adjs.map(([h,i])=>[h,i.map(([w,e])=>[w,e.replace(w.split(' / ')[0],'<em>$&</em>')])]));
+document.getElementById('mats').innerHTML=mats.map(([h,t])=>`<div class="mat"><h4>${h}</h4><p>${t}</p></div>`).join('');
+const shuffled=gaps.map(g=>g[2]).sort();
+document.getElementById('bank').innerHTML=shuffled.map(w=>`<span>${w}</span>`).join('');
+document.getElementById('gaps').innerHTML=gaps.map(([a,b],i)=>`<li>${a} <input id="g${i}" aria-label="Gap ${i+1}" autocomplete="off" spellcheck="false">${b}</li>`).join('');
+const inputs=gaps.map((g,i)=>document.getElementById('g'+i));
+document.getElementById('check').addEventListener('click',()=>{
+  let n=0;inputs.forEach((el,i)=>{const ok=el.value.trim().toLowerCase()===gaps[i][2];el.classList.toggle('ok',ok);el.classList.toggle('no',!ok&&el.value.trim()!=='');if(ok)n++;});
+  document.getElementById('score').textContent=`${n} of ${gaps.length} correct`;
+});
+document.getElementById('show').addEventListener('click',()=>{inputs.forEach((el,i)=>{el.value=gaps[i][2];el.classList.add('ok');el.classList.remove('no');});document.getElementById('score').textContent='';});
+document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':(b.dataset.t==='sphinx'?'Show the answer':'Fix it');}));
+}
+</script>
+</body>
+</html>
