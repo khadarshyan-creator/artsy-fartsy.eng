@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lettre formelle DELF B2</title>
+<meta name="claude:search" content="A one-page DELF B2 phrase sheet for a formal letter of protest in French: set expressions in the order of the letter, from the subject line and opening to arguments, proposals and the closing formula, plus three common traps. Tap a phrase to copy it. Purple and raspberry study sheet, like a letter-writing cheat sheet.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm writing aid, exact and quick to scan mid-exam-practice
+   IDEA: a formal letter laid out on the page, each part with its phrases
+   PICTURE: the numbered letter parts down a ruled margin
+   COLOUR and TYPE: light grey, purple ink, raspberry accent; Bebas Neue + Outfit
+   LAYOUT: one column, the letter's order top to bottom, traps at the end */
+:root{--bg:#f7f7f6;--card:#fff;--ink:#2b1747;--mute:#6c5d86;--line:#d2c9e0;--pu:#4a2d72;--ra:#c8175d;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;padding:clamp(18px,4vw,56px) max(5vw,16px);overflow-x:clip}
+main{max-width:760px;margin:0 auto}
+a.back{color:var(--pu);text-decoration:none;font-weight:500}
+h1{font:400 clamp(44px,8vw,72px)/1 "Bebas Neue",Impact,sans-serif;color:var(--ra);margin:20px 0 8px}
+.lead{color:var(--mute);margin:0 0 28px;max-width:60ch}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px;border-top:2px solid var(--pu);padding:18px 0 10px;background:linear-gradient(var(--card),var(--card)) 0 0/100% 100% no-repeat}
+.n{font:400 44px/1 "Bebas Neue",Impact,sans-serif;color:var(--ra);padding-left:12px}
+h2{font:400 30px/1.05 "Bebas Neue",Impact,sans-serif;color:var(--pu);margin:2px 0 4px}
+.hint{color:var(--mute);font-size:15px;margin:0 0 8px}
+ul{list-style:none;margin:0 0 6px;padding:0 12px 0 0}
+li{margin:0}
+.ph{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;color:inherit;padding:10px 0;cursor:pointer;min-height:44px}
+.ph:hover{color:var(--ra)}.ph:focus-visible{outline:3px solid var(--ra);outline-offset:2px}
+.ph i{color:var(--mute);font-size:15px}
+.ph.ok::after{content:" ✓ copié";color:var(--ra);font-size:14px}
+.traps{background:var(--ra);color:#fff;padding:24px clamp(18px,3vw,32px);margin:32px 0 16px}
+.traps h2{color:#fff}.traps ol{margin:8px 0 0;padding-left:22px}.traps li{margin:8px 0}
+.foot{color:var(--mute);font-size:14px}
+@media(max-width:560px){.part{grid-template-columns:40px minmax(0,1fr);gap:0 10px}.n{font-size:34px;padding-left:6px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head>
+<body><main>
+<a class="back" href="../#delf">&larr; DELF Docs</a>
+<h1>La lettre formelle</h1>
+<p class="lead">Set expressions for a DELF B2 letter of protest or complaint, in the order the letter uses them. Tap a phrase to copy it. Example: a resident writes to the public-health official about the closure of local health centres.</p>
+<div id="parts"></div>
+<section class="traps"><h2>Three traps that cost marks</h2><ol>
+<li><b>Veuillez agréer / Je vous prie d’agréer</b> repeats the exact address you opened with. If you began with <i>Madame, Monsieur,</i> the closing says <i>Madame, Monsieur</i> too.</li>
+<li><b>Il est regrettable que, je propose que, bien que</b> take the subjunctive.</li>
+<li><b>Vous all the way through:</b> no <i>ça</i>, no <i>on</i> meaning <i>nous</i>, and never drop the <i>ne</i> of the negative.</li>
+</ol></section>
+<p class="foot">Part of DELF Docs, a research diary on the road to the DELF B2 exam.</p>
+</main>
+<script>
+{
+const P=[
+["Mise en page","Before the first line.",["Objet : Fermeture des centres de santé du quartier","Madame, Monsieur,","Monsieur le Responsable de la santé publique,"]],
+["Introduction","Who you are and why you are writing.",["En tant que résident(e) de [ville] depuis … ans, je me permets de vous écrire au sujet de…","J’ai appris avec inquiétude que…","J’ai appris avec consternation que…","Je souhaiterais attirer votre attention sur…","Par la présente, je tiens à exprimer mon profond désaccord avec…"]],
+["Exprimer son désaccord","Say clearly that you are against the decision.",["Je ne peux que déplorer cette décision.","Cette mesure me semble injuste / précipitée / inacceptable.","Je m’oppose fermement à…","Il est regrettable que la municipalité ait pris cette décision sans consulter les habitants.","Je comprends les contraintes budgétaires ; néanmoins, …"]],
+["Argumenter","Two or three arguments, each with an example.",["Tout d’abord, … / En premier lieu, …","De plus, … / Par ailleurs, … / En outre, …","Enfin, … / Pour finir, …","Cette fermeture risque d’aggraver les inégalités d’accès aux soins.","Cela aurait des conséquences graves sur…","Les premières victimes seraient les personnes âgées et les familles modestes.","Force est de constater que…"]],
+["Proposer des solutions","The task asks for alternatives: give at least two.",["Permettez-moi de vous suggérer quelques solutions.","Ne serait-il pas possible de… ?","Il serait judicieux / souhaitable de…","Pourquoi ne pas envisager… ?","Une autre piste consisterait à…","Je propose que la ville sollicite une aide régionale."]],
+["Demande et formule finale","End with what you ask for, then the full formula.",["Je vous demande donc de bien vouloir reconsidérer votre décision.","Je vous serais reconnaissant(e) de bien vouloir…","Je reste à votre disposition pour tout renseignement complémentaire.","Dans l’attente de votre réponse, je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées.","Prénom NOM"]]];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('parts').innerHTML=P.map(([t,h,xs],i)=>`<section class="part"><div class="n">${i+1}</div><div><h2>${esc(t)}</h2><p class="hint">${esc(h)}</p><ul>${xs.map(x=>`<li><button class="ph" type="button">${esc(x)}</button></li>`).join('')}</ul></div></section>`).join('');
+document.getElementById('parts').addEventListener('click',async e=>{const b=e.target.closest('.ph');if(!b)return;try{await navigator.clipboard.writeText(b.textContent);b.classList.add('ok');setTimeout(()=>b.classList.remove('ok'),1400)}catch(err){}});
+}
+</script>
+</body></html>
