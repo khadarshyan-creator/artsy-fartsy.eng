@@ -42,10 +42,11 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ra);outline-off
 <p style="margin:0 0 18px"><a href="../#delf" style="color:var(--pu);font-weight:500;text-decoration:none">&larr; DELF Docs</a></p>
 <header class="top">
 <h1>Mots clés <em>DELF B2</em></h1>
-<p>Three decks. <b>Général</b>: about 110 words that come up again and again in DELF B2, by theme. <b>Lettre</b>: the words for the letter about closing health centres. <b>Mariage</b>: the words for the monologue on the cost of weddings. Each word has a simple French definition and a collocation to reuse.</p>
+<p>Three decks. <b>Général</b>: about 110 words that come up again and again in DELF B2, by theme. <b>Lettre</b>: the words for the letter about closing health centres. <b>Mariage</b>: the words for the monologue on the cost of weddings. Each word has a simple French definition and a collocation to reuse. <b>Essentiel</b> shows the words to use first; switch to <b>+ B2</b> to add the harder ones.</p>
 </header>
 <div class="bar">
 <div class="seg" role="group" aria-label="Paquet" id="decks"></div>
+<div class="seg" role="group" aria-label="Niveau" id="lv"><button aria-pressed="true" data-l="e">Essentiel</button><button aria-pressed="false" data-l="all">+ B2</button></div>
 <div class="seg" role="group" aria-label="Vue"><button id="vCards" aria-pressed="true">Cartes</button><button id="vList" aria-pressed="false">Liste</button></div>
 </div>
 <div class="chips" id="chips"></div>
@@ -220,6 +221,15 @@ const GEN={
 };
 
 const LET={
+"Mots simples":[
+["fermer","arrêter d’ouvrir un lieu","La ville va fermer plusieurs centres."],
+["faire des économies","dépenser moins d’argent","La ville veut faire des économies."],
+["avoir besoin de","ne pas pouvoir faire sans","Les personnes âgées ont besoin de ces centres."],
+["un médecin","une personne qui soigne les malades","consulter un médecin"],
+["attendre longtemps","attendre beaucoup de temps","Les patients devront attendre longtemps."],
+["loin","à une grande distance","Le prochain centre est trop loin."],
+["proposer","donner une idée","Je propose de garder un centre ouvert."],
+["être en difficulté","avoir des problèmes","Les familles modestes seront en difficulté."]],
 "Le problème":[
 ["la fermeture","le fait de fermer définitivement un lieu","annoncer la fermeture d’un établissement"],
 ["les restrictions budgétaires","la réduction des dépenses publiques","en raison de restrictions budgétaires"],
@@ -251,6 +261,15 @@ const LET={
 ["mes salutations distinguées","formule finale d’une lettre formelle","Je vous prie d’agréer, Monsieur, l’expression de mes salutations distinguées."]]
 };
 const MAR={
+"Mots simples":[
+["coûter cher","avoir un prix élevé","Un mariage coûte très cher."],
+["dépenser","utiliser de l’argent","dépenser beaucoup d’argent"],
+["économiser","garder de l’argent pour plus tard","économiser pour son mariage"],
+["se marier","devenir mari et femme","se marier jeune"],
+["les invités","les personnes qu’on invite","inviter beaucoup d’invités"],
+["une grande fête","une fête avec beaucoup de monde","organiser une grande fête"],
+["emprunter","prendre de l’argent qu’on rendra","emprunter de l’argent à la banque"],
+["se sentir obligé de","penser qu’on doit faire quelque chose","se sentir obligé de faire comme les autres"]],
 "Le problème":[
 ["le coût","le prix total de quelque chose","le coût élevé des mariages"],
 ["faramineux","extrêmement élevé (pour un prix)","des dépenses faramineuses"],
@@ -283,20 +302,20 @@ const MAR={
 ["en guise de conclusion","pour conclure","En guise de conclusion, …"]]
 };
 const DECKS={gen:['Général',GEN],let:['Lettre : centres de santé',LET],mar:['Monologue : mariage',MAR]};
-let deckKey='gen',T=GEN;
+let deckKey='gen',T=GEN,lvl='e';const HARD={"gen": ["une problématique", "nuancer", "un constat", "une prise de conscience", "une controverse", "or", "quant à", "en somme", "bien que (+ subjonctif)", "d’une part… d’autre part", "les mœurs", "la précarité", "l’épanouissement", "un biais", "la sédentarité", "la surconsommation", "la fracture numérique", "déshumaniser", "l’uniformisation", "une subvention", "la rentabilité", "la concertation", "revendiquer"], "let": ["déplorer", "mutualiser", "réaffecter", "un dispositif", "la concertation", "je vous serais reconnaissant(e)", "dans l’attente de", "les urgences", "la prévention"], "mar": ["faramineux", "dissuader", "grandiose", "le prestige", "une empreinte", "viable", "nuire à", "plafonner", "un rite de passage", "en guise de conclusion", "soulever la question de"]};
 
-let ALL=[];function mkAll(){ALL=Object.entries(T).flatMap(([t,a])=>a.map(([w,d,c])=>({t,w,d,c,id:(deckKey==="gen"?"":deckKey+"|")+t+"|"+w})))}mkAll();
+let ALL=[];function mkAll(){const H=HARD[deckKey]||[];ALL=Object.entries(T).flatMap(([t,a])=>a.map(([w,d,c])=>({t,w,d,c,b2:H.includes(w),id:(deckKey==="gen"?"":deckKey+"|")+t+"|"+w}))).filter(x=>lvl==="all"||!x.b2)}mkAll();
 const KEY='delfb2-mots-v1';
 let marks={};try{marks=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(marks))}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let theme='Tous',view='cards',deck=[],pos=0,flip=false,defFirst=false,onlyReview=false;
-let themes=['Tous',...Object.keys(T)];
+let themes=['Tous',...Object.keys(T)];const tc=t=>t==='Tous'?ALL.length:ALL.filter(x=>x.t===t).length;
 const chips=document.getElementById('chips'),cards=document.getElementById('cards'),list=document.getElementById('list'),lbody=document.getElementById('lbody'),q=document.getElementById('q');
-function drawChips(){chips.innerHTML=themes.map(t=>`<button aria-pressed="${t===theme}" data-t="${esc(t)}">${esc(t)}<small>${t==='Tous'?ALL.length:T[t].length}</small></button>`).join('')}
+function drawChips(){themes=['Tous',...Object.keys(T)].filter(t=>tc(t));chips.innerHTML=themes.map(t=>`<button aria-pressed="${t===theme}" data-t="${esc(t)}">${esc(t)}<small>${tc(t)}</small></button>`).join('')}
 function build(){deck=ALL.filter(x=>(theme==='Tous'||x.t===theme)&&(!onlyReview||marks[x.id]!=='k'));pos=0;flip=false}
 function drawCards(){
- const known=ALL.filter(x=>(theme==='Tous'||x.t===theme)&&marks[x.id]==='k').length,tot=theme==='Tous'?ALL.length:T[theme].length;
+ const known=ALL.filter(x=>(theme==='Tous'||x.t===theme)&&marks[x.id]==='k').length,tot=tc(theme);
  const opts=`<div class="opts"><label><input type="checkbox" id="oDef" ${defFirst?'checked':''}> Définition d’abord (deviner le mot)</label><label><input type="checkbox" id="oRev" ${onlyReview?'checked':''}> Seulement les cartes à revoir</label></div>`;
  const head=`<div class="meta"><span>${known} / ${tot} su${known>1?'s':''}</span><span>${deck.length?`Carte ${pos+1} / ${deck.length}`:''}</span></div><div class="prog"><i style="width:${tot?known/tot*100:0}%"></i></div>`;
  if(!deck.length){cards.innerHTML=head+`<div class="done"><h2 style="font-size:34px;color:var(--pu);margin:0">Tout est su ici</h2><p>Untick “seulement les cartes à revoir” or pick another theme.</p></div>`+opts;bind();return}
@@ -323,7 +342,7 @@ function step(d){if(!deck.length)return;pos=(pos+d+deck.length)%deck.length;flip
 function mark(v){const x=deck[pos];marks[x.id]=v;save();if(onlyReview&&v==='k'){deck.splice(pos,1);if(pos>=deck.length)pos=0;flip=false;drawCards()}else step(1)}
 function drawList(){
  const s=q.value.trim().toLowerCase();
- const groups=Object.keys(T).filter(t=>theme==='Tous'||t===theme).map(t=>{
+ const groups=Object.keys(T).filter(t=>tc(t)).filter(t=>theme==='Tous'||t===theme).map(t=>{
   const rows=ALL.filter(x=>x.t===t&&(!s||(x.w+' '+x.d+' '+x.c).toLowerCase().includes(s)));
   return rows.length?`<div class="grp"><h2>${esc(t)}</h2><table class="stack"><thead><tr><th>Mot</th><th>Définition</th><th>Collocation</th></tr></thead><tbody>${rows.map(x=>`<tr><td data-l="Mot">${esc(x.w)}${marks[x.id]==='k'?'<span class="k-mark">✓</span>':''}</td><td data-l="Définition">${esc(x.d)}</td><td data-l="Collocation">${esc(x.c)}</td></tr>`).join('')}</tbody></table></div>`:''}).join('');
  lbody.innerHTML=groups||'<p class="none">Aucun mot trouvé.</p>';
@@ -335,7 +354,8 @@ q.oninput=drawList;
 document.addEventListener('keydown',e=>{if(view!=='cards'||e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')step(1);else if(e.key==='ArrowLeft')step(-1);else if(e.key===' '){e.preventDefault();const f=document.getElementById('fc');if(f){flip=!flip;f.classList.toggle('on',flip)}}});
 const decksEl=document.getElementById('decks');
 function drawDecks(){decksEl.innerHTML=Object.entries(DECKS).map(([k,[n]])=>`<button aria-pressed="${k===deckKey}" data-k="${k}">${esc(n)}</button>`).join('')}
-decksEl.onclick=e=>{const b=e.target.closest('button');if(!b)return;deckKey=b.dataset.k;T=DECKS[deckKey][1];mkAll();themes=['Tous',...Object.keys(T)];theme='Tous';q.value='';drawDecks();drawChips();build();view==='cards'?drawCards():drawList()};
+decksEl.onclick=e=>{const b=e.target.closest('button');if(!b)return;deckKey=b.dataset.k;T=DECKS[deckKey][1];mkAll();themes=['Tous',...Object.keys(T)].filter(t=>tc(t));theme='Tous';q.value='';drawDecks();drawChips();build();view==='cards'?drawCards():drawList()};
+const lvEl=document.getElementById('lv');lvEl.onclick=e=>{const b=e.target.closest('button');if(!b)return;lvl=b.dataset.l;[...lvEl.children].forEach(x=>x.setAttribute('aria-pressed',x===b));mkAll();if(theme!=='Tous'&&!tc(theme))theme='Tous';drawChips();build();view==='cards'?drawCards():drawList()};
 drawDecks();drawChips();build();setView('cards');
 }
 </script>
