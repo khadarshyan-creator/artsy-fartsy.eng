@@ -451,9 +451,10 @@ const LORD=['lesson-03','lesson-02','lesson-01','lesson-05','lesson-04','materia
 const GP={politics:['images/g-wall.jpg','Black and white film photograph of a pale wall with a narrow window',45]};
 const LESSONS=()=>{LN=0;return '<div class="lessons">'+LGRP.map(([g,t])=>{const a=items('lessons').filter(i=>i.grp===g).sort((x,y)=>LORD.indexOf(x.id)-LORD.indexOf(y.id));return a.length?`<h2 class="gh">${t}</h2><div class="list">${a.map((i,k)=>row(pad(++LN,2),i.title+(i.lock?' <span class="lk">Boosty</span>':''),[i.meta,i.tactic,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}</div>${GP[g]?`<figure class="gp"><img style="object-position:50% ${GP[g][2]||30}%" src="${GP[g][0]}" alt="${GP[g][1]}" loading="lazy"></figure>`:''}`:''}).join('')+'</div>'};
 const CGRP=[['interviews','Job interviews'],['arts','Creative professionals']];
-const SOON=t=>fold('',t,'Coming soon','<div class="empty">Coming soon</div>','');
+const SOONROW=(n,t)=>`<div class="row"><span class="n">${n}</span><span class="t">${t}</span><span class="d">Coming soon</span><span></span></div>`;
 const CEXTRA={arts:['From scratch: English for an artist']};
-const CASES=()=>{let n=0;return CGRP.map(([g,t])=>{const a=items('students').filter(i=>i.grp===g);const x=(CEXTRA[g]||[]).map(SOON).join('');return a.length||x?`<h2 class="gh">${t}</h2>${a.length?`<div class="list">${a.map(i=>row(pad(++n,2),i.title,[i.meta,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}</div>`:''}${x?`<div class="fl">${x}</div>`:''}`:''}).join('')+`<h2 class="gh">Young learners</h2><div class="fl">${SOON('English for my nephews')}${SOON('Teaching Art and Design at a bilingual school')}</div>`};
+const CYOUNG=['English for my nephews','Teaching Art and Design at a bilingual school'];
+const CASES=()=>{let n=0;const grp=(t,a,x)=>`<h2 class="gh">${t}</h2><div class="list">${a.map(i=>row(pad(++n,2),i.title,[i.meta,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}${x.map(s=>SOONROW(pad(++n,2),s)).join('')}</div>`;return CGRP.map(([g,t])=>grp(t,items('students').filter(i=>i.grp===g),CEXTRA[g]||[])).join('')+grp('Young learners',[],CYOUNG)};
 function section(id){
  if(id==='about')return about();
  const s=SECTIONS.find(x=>x.id===id)||LIVE_SECS.find(x=>x.id===id),d=DELF_SECS.find(x=>x.id===id),x=s||d;if(!x)return home();
