@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mots clés DELF B2</title>
+<meta name="claude:search" content="A DELF B2 French vocabulary page with three decks (general, a formal letter about health-centre closures, a monologue on the cost of weddings): key words grouped by theme, each with a simple French definition and a collocation. Switch between a searchable list and flip flashcards, filter by theme, shuffle, and mark cards as known or to review. Purple and light-grey study deck, like a word box or vocabulary notebook.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a study tool from her own site: calm, exact, a little playful
+   IDEA: a box of index cards from a French classroom, one per mot clé
+   PICTURE: the card itself, large, at the top of the cards view
+   COLOUR and TYPE: light grey ground, purple ink, raspberry accent; Bebas Neue + Outfit
+   LAYOUT: title, view switch, theme chips, then the card or the list */
+:root{color-scheme:light dark;--bg:light-dark(#ececea,#16121c);--ink:light-dark(#1d1726,#efeaf5);--mute:light-dark(#5f5870,#b3aac2);--pu:light-dark(#4b2a86,#b99cf0);--ra:light-dark(#d1235f,#ff6d9a);--card:light-dark(#fff,#221b2c);--line:light-dark(#cfccd6,#3a3147)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.bb{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.01em}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ra);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top h1{font-size:clamp(40px,7vw,64px);line-height:1;margin:0;color:var(--pu)}
+.top h1 em{font-style:normal;color:var(--ra)}
+.top p{margin:8px 0 0;color:var(--mute);max-width:62ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:24px 0 12px}
+.seg{display:inline-flex;flex-wrap:wrap;border:1.5px solid var(--pu);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:none;padding:10px 18px;min-height:44px;color:var(--pu);font-weight:500}
+.seg button[aria-pressed=true]{background:var(--pu);color:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.chips button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;min-height:36px;font-size:14px}
+.chips button[aria-pressed=true]{border-color:var(--pu);background:var(--pu);color:var(--bg)}
+.chips small{opacity:.65;margin-left:4px}
+</style>
+<div class="wrap">
+<p style="margin:0 0 18px"><a href="../#delf" style="color:var(--pu);font-weight:500;text-decoration:none">&larr; DELF Docs</a></p>
+<header class="top">
+<h1>Mots clés <em>DELF B2</em></h1>
+<p>Three decks. <b>Général</b>: about 110 words that come up again and again in DELF B2, by theme. <b>Lettre</b>: the words for the letter about closing health centres. <b>Mariage</b>: the words for the monologue on the cost of weddings. Each word has a simple French definition and a collocation to reuse.</p>
+</header>
+<div class="bar">
+<div class="seg" role="group" aria-label="Paquet" id="decks"></div>
+<div class="seg" role="group" aria-label="Vue"><button id="vCards" aria-pressed="true">Cartes</button><button id="vList" aria-pressed="false">Liste</button></div>
+</div>
+<div class="chips" id="chips"></div>
+
+<style>
+#cards{display:grid;gap:16px}
+.meta{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:14px;flex-wrap:wrap}
+.scene{perspective:1400px}
+.fc{position:relative;width:100%;min-height:clamp(300px,46vw,380px);border:0;background:none;padding:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.3,.7,.3,1);display:block;text-align:left}
+.fc.on{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;background:var(--card);box-shadow:0 1px 0 var(--line),0 14px 40px -18px light-dark(#4b2a8655,#0009);padding:clamp(22px,4vw,40px);display:flex;flex-direction:column;justify-content:center;overflow:hidden;
+ background-image:repeating-linear-gradient(transparent 0 37px,light-dark(#4b2a8618,#b99cf01a) 37px 38px);background-position:0 18px}
+.face::before{content:"";position:absolute;left:clamp(40px,7vw,64px);top:0;bottom:0;width:1.5px;background:light-dark(#d1235f55,#ff6d9a55)}
+.face>*{position:relative;padding-left:clamp(28px,5vw,44px)}
+.back{transform:rotateY(180deg)}
+.tag{font-size:13px;color:var(--ra);font-weight:500;margin-bottom:10px}
+.word{font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(40px,8vw,72px);line-height:1;color:var(--pu);text-wrap:balance}
+.hint{position:absolute;bottom:16px;right:20px;font-size:13px;color:var(--mute)}
+.lab{font-size:13px;color:var(--mute);margin:0 0 2px}
+.def{font-size:clamp(18px,2.6vw,22px);margin:0 0 18px;max-width:40ch}
+.col{font-size:clamp(20px,3vw,26px);font-weight:500;color:var(--pu);margin:0;max-width:34ch}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.ctl div{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:10px 16px;min-height:44px;font-weight:500}
+.btn.k{border-color:var(--pu);color:var(--pu)}.btn.r{border-color:var(--ra);color:var(--ra)}
+.opts{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--mute)}
+.opts label{display:flex;gap:6px;align-items:center;min-height:36px;cursor:pointer}
+.opts input{width:18px;height:18px;accent-color:var(--pu)}
+.prog{height:6px;background:var(--line);border-radius:6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--pu);transition:width .3s}
+.done{padding:40px;text-align:center;background:var(--card);border-radius:14px}
+</style>
+<section id="cards" aria-live="polite"></section>
+
+<style>
+#list{display:none}
+.search{width:100%;max-width:420px;font:16px Outfit,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-bottom:8px}
+.grp h2{font-size:30px;color:var(--pu);margin:28px 0 8px;border-bottom:1.5px solid var(--pu);padding-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--mute);font-size:13px}
+td:first-child{font-weight:600;color:var(--pu);width:24%}
+td:last-child{font-style:italic;width:34%}
+.k-mark{color:var(--ra);font-style:normal;font-size:13px;margin-left:4px}
+.none{color:var(--mute);padding:20px 0}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-weight:400;font-style:normal;font-size:13px}}
+</style>
+<section id="list"><input class="search" id="q" type="search" placeholder="Chercher un mot, une définition…" aria-label="Chercher"><div id="lbody"></div></section>
+<p style="color:var(--mute);font-size:13px;margin-top:40px">Your “Je sais” / “À revoir” marks are saved only in this browser.</p>
+</div>
+
+<script>
+{
+const GEN={
+"Argumenter":[
+["un enjeu","ce qu’on peut gagner ou perdre dans une situation","un enjeu majeur"],
+["une problématique","la question centrale qu’on se pose sur un sujet","dégager une problématique"],
+["un argument","une raison qui soutient une idée","avancer un argument de poids"],
+["un point de vue","une manière personnelle de voir les choses","défendre son point de vue"],
+["nuancer","rendre une idée moins absolue","nuancer son propos"],
+["remettre en question","douter de quelque chose qu’on croyait acquis","remettre en question une décision"],
+["un inconvénient","un point négatif","peser le pour et le contre"],
+["un constat","ce qu’on observe de manière objective","dresser un constat alarmant"],
+["souligner","mettre en évidence, insister sur","souligner l’importance de"],
+["une prise de conscience","le moment où l’on comprend un problème","une prise de conscience collective"],
+["une controverse","un débat où les opinions s’opposent fortement","susciter une vive controverse"]],
+"Connecteurs":[
+["en effet","introduit une explication ou une preuve","En effet, les chiffres le montrent."],
+["cependant","exprime une opposition","Cependant, il faut nuancer ce constat."],
+["d’une part… d’autre part","présente deux aspects d’une question","d’une part les coûts, d’autre part les bénéfices"],
+["or","introduit un fait qui change le raisonnement","Or, la réalité est tout autre."],
+["bien que (+ subjonctif)","malgré le fait que","bien que ce soit coûteux"],
+["en revanche","au contraire, par opposition","En revanche, les jeunes s’y opposent."],
+["par conséquent","introduit une conséquence","Par conséquent, il faut agir."],
+["certes… mais","concède un point, puis s’y oppose","Certes, c’est cher, mais c’est utile."],
+["afin de / afin que (+ subj.)","dans le but de","afin de réduire les coûts"],
+["quant à","en ce qui concerne","Quant aux familles, elles hésitent."],
+["en somme","pour résumer","En somme, la question reste ouverte."]],
+"Famille et traditions":[
+["la pression sociale","l’influence du groupe qui pousse à agir d’une certaine façon","céder à la pression sociale"],
+["une tradition","une coutume transmise d’une génération à l’autre","perpétuer une tradition"],
+["les attentes","ce que les autres espèrent de nous","répondre aux attentes de sa famille"],
+["le célibat","le fait de ne pas être marié","choisir le célibat"],
+["s’engager","prendre une responsabilité durable","s’engager dans une relation"],
+["le gaspillage","l’usage inutile de ressources ou d’argent","dénoncer le gaspillage"],
+["s’endetter","emprunter de l’argent qu’on devra rembourser","s’endetter pour des années"],
+["les mœurs","les habitudes et les valeurs d’une société","l’évolution des mœurs"],
+["la solidarité","l’aide mutuelle entre personnes","faire preuve de solidarité"],
+["le mode de vie","la façon de vivre","adopter un mode de vie plus simple"],
+["les inégalités","les différences injustes entre personnes","creuser les inégalités"]],
+"Travail":[
+["le recrutement","l’action d’embaucher de nouvelles personnes","le processus de recrutement"],
+["un candidat","une personne qui postule à un emploi","présélectionner des candidats"],
+["le chômage","la situation de quelqu’un qui n’a pas d’emploi","un taux de chômage élevé"],
+["le télétravail","le fait de travailler à distance","généraliser le télétravail"],
+["la précarité","une situation instable, sans sécurité","la précarité de l’emploi"],
+["l’épanouissement","le fait de se développer pleinement","l’épanouissement professionnel"],
+["un biais","une erreur systématique de jugement","reproduire des biais"],
+["la reconversion","le fait de changer de métier","une reconversion professionnelle"],
+["les compétences","ce qu’on sait faire","développer ses compétences"],
+["l’équilibre","une juste proportion entre deux choses","préserver l’équilibre entre vie professionnelle et vie privée"]],
+"Éducation":[
+["l’échec scolaire","le fait de ne pas réussir à l’école","lutter contre l’échec scolaire"],
+["la réussite","le fait d’atteindre son objectif","favoriser la réussite des élèves"],
+["l’apprentissage","l’action d’apprendre","l’apprentissage tout au long de la vie"],
+["l’enseignement","la transmission des savoirs","l’enseignement supérieur"],
+["la formation","la préparation à un métier","suivre une formation"],
+["l’égalité des chances","les mêmes possibilités pour tous","garantir l’égalité des chances"],
+["l’esprit critique","la capacité à juger par soi-même","développer l’esprit critique"],
+["un diplôme","un document qui certifie des études","obtenir un diplôme"]],
+"Santé":[
+["l’accès aux soins","la possibilité de se faire soigner","garantir l’accès aux soins"],
+["un désert médical","une zone où il manque des médecins","lutter contre les déserts médicaux"],
+["la prévention","les actions pour éviter une maladie","mener une campagne de prévention"],
+["la santé publique","la santé de toute la population","un enjeu de santé publique"],
+["un centre de santé","un lieu où l’on consulte des médecins","la fermeture d’un centre de santé"],
+["les restrictions budgétaires","la réduction des dépenses","imposer des restrictions budgétaires"],
+["un professionnel de santé","un médecin, un infirmier, un pharmacien…","la pénurie de professionnels de santé"],
+["la téléconsultation","une consultation médicale à distance","recourir à la téléconsultation"],
+["la sédentarité","le manque d’activité physique","combattre la sédentarité"],
+["le bien-être","un état agréable du corps et de l’esprit","améliorer le bien-être"]],
+"Environnement":[
+["le réchauffement climatique","la hausse des températures sur la Terre","lutter contre le réchauffement climatique"],
+["la transition écologique","le passage à un modèle plus respectueux de la nature","accélérer la transition écologique"],
+["durable","qui peut durer sans nuire à l’avenir","le développement durable"],
+["les émissions","les gaz rejetés dans l’air","réduire les émissions de CO₂"],
+["l’empreinte carbone","la quantité de CO₂ produite par une activité","réduire son empreinte carbone"],
+["la biodiversité","la diversité des espèces vivantes","préserver la biodiversité"],
+["les énergies renouvelables","les énergies qui ne s’épuisent pas (soleil, vent)","investir dans les énergies renouvelables"],
+["la surconsommation","le fait de consommer plus que nécessaire","remettre en cause la surconsommation"],
+["sensibiliser","faire prendre conscience d’un problème","sensibiliser le public à"],
+["le recyclage","la réutilisation des matériaux","favoriser le recyclage"]],
+"Médias et numérique":[
+["l’intelligence artificielle","une technologie qui imite l’intelligence humaine","le recours à l’intelligence artificielle"],
+["les données personnelles","les informations sur une personne","protéger ses données personnelles"],
+["les réseaux sociaux","les plateformes de partage en ligne","l’influence des réseaux sociaux"],
+["une fausse information","une information inexacte diffusée comme vraie","propager de fausses informations"],
+["la vie privée","ce qui ne regarde que soi","porter atteinte à la vie privée"],
+["la dépendance","le besoin excessif de quelque chose","la dépendance aux écrans"],
+["la fracture numérique","l’inégalité d’accès aux outils numériques","réduire la fracture numérique"],
+["un algorithme","une suite d’instructions suivie par un programme","être piloté par un algorithme"],
+["la liberté d’expression","le droit de dire ce qu’on pense","défendre la liberté d’expression"],
+["déshumaniser","retirer le caractère humain","un processus déshumanisé"]],
+"Culture":[
+["le patrimoine","les biens hérités du passé","préserver le patrimoine"],
+["l’accès à la culture","la possibilité de profiter de la culture","démocratiser l’accès à la culture"],
+["le public","l’ensemble des spectateurs ou des visiteurs","toucher un large public"],
+["la gratuité","le fait de ne rien coûter","la gratuité des musées"],
+["une subvention","une aide financière publique","accorder une subvention"],
+["le tourisme de masse","un tourisme excessif et concentré","les effets du tourisme de masse"],
+["les loisirs","les activités du temps libre","consacrer du temps à ses loisirs"],
+["l’uniformisation","le fait de devenir partout semblable","l’uniformisation culturelle"]],
+"Économie":[
+["le pouvoir d’achat","ce qu’on peut acheter avec ses revenus","la baisse du pouvoir d’achat"],
+["le coût de la vie","le prix des besoins essentiels","la hausse du coût de la vie"],
+["les dépenses","l’argent qu’on dépense","des dépenses faramineuses"],
+["un budget","la prévision des recettes et des dépenses","respecter son budget"],
+["la croissance","l’augmentation de l’activité économique","relancer la croissance"],
+["la consommation responsable","acheter en pensant aux conséquences","adopter une consommation responsable"],
+["investir","placer de l’argent pour un bénéfice futur","investir dans l’avenir"],
+["la rentabilité","la capacité à rapporter de l’argent","un souci de rentabilité"]],
+"Vie citoyenne":[
+["les pouvoirs publics","les autorités de l’État et des collectivités","interpeller les pouvoirs publics"],
+["une mesure","une décision prise pour agir","prendre des mesures concrètes"],
+["la municipalité","l’administration d’une ville","la municipalité a annoncé"],
+["la concertation","une discussion avant une décision","mener une concertation avec les habitants"],
+["un service public","une activité d’intérêt général","défendre les services publics"],
+["revendiquer","réclamer un droit","revendiquer de meilleures conditions"],
+["le désaccord","l’absence d’accord","exprimer son désaccord"],
+["les citoyens","les membres d’une communauté politique","informer les citoyens"],
+["les transports en commun","le bus, le métro, le tram…","développer les transports en commun"],
+["un quartier défavorisé","un quartier où vivent des personnes pauvres","les habitants des quartiers défavorisés"]]
+};
+
+const LET={
+"Le problème":[
+["la fermeture","le fait de fermer définitivement un lieu","annoncer la fermeture d’un établissement"],
+["les restrictions budgétaires","la réduction des dépenses publiques","en raison de restrictions budgétaires"],
+["inquiétant","qui cause de l’inquiétude","une décision inquiétante"],
+["déplorer","regretter vivement","déplorer cette décision"],
+["s’opposer à","être contre quelque chose","s’opposer fermement à la fermeture"],
+["en tant que","dans le rôle de","en tant que résidente du quartier"]],
+"Les conséquences":[
+["l’accès aux soins","la possibilité de se faire soigner","garantir l’accès aux soins"],
+["un désert médical","une zone où il manque des médecins","aggraver les déserts médicaux"],
+["les délais d’attente","le temps qu’il faut attendre","allonger les délais d’attente"],
+["les urgences","le service de l’hôpital pour les cas graves et immédiats","engorger les urgences"],
+["les personnes vulnérables","les personnes fragiles : âgées, malades, précaires","pénaliser les personnes vulnérables"],
+["la prévention","les actions pour éviter une maladie","renoncer à la prévention"],
+["la santé publique","la santé de toute la population","un enjeu de santé publique"]],
+"Les solutions":[
+["mutualiser","mettre des moyens en commun","mutualiser les locaux et le personnel"],
+["la téléconsultation","une consultation médicale à distance","recourir à la téléconsultation"],
+["une subvention","une aide financière publique","solliciter une subvention régionale"],
+["la concertation","une discussion avant une décision","mener une concertation avec les habitants"],
+["un dispositif","un ensemble de mesures organisées","mettre en place un dispositif mobile"],
+["réaffecter","utiliser autrement un budget","réaffecter une partie du budget"],
+["reconsidérer","examiner à nouveau","reconsidérer votre décision"]],
+"Formules de la lettre":[
+["Objet :","la ligne qui annonce le sujet de la lettre","Objet : fermeture des centres de santé"],
+["je me permets de","formule polie pour commencer une démarche","Je me permets de vous écrire au sujet de…"],
+["je vous serais reconnaissant(e)","formule polie pour demander quelque chose","Je vous serais reconnaissante de bien vouloir reconsidérer…"],
+["dans l’attente de","formule avant la salutation finale","Dans l’attente de votre réponse, …"],
+["mes salutations distinguées","formule finale d’une lettre formelle","Je vous prie d’agréer, Monsieur, l’expression de mes salutations distinguées."]]
+};
+const MAR={
+"Le problème":[
+["le coût","le prix total de quelque chose","le coût élevé des mariages"],
+["faramineux","extrêmement élevé (pour un prix)","des dépenses faramineuses"],
+["dissuader","pousser quelqu’un à ne pas faire quelque chose","dissuader les jeunes de se marier"],
+["célibataire","qui n’est pas marié","rester célibataire"],
+["la vie commune","le fait de vivre ensemble en couple","commencer la vie commune"],
+["un rite de passage","une étape qui marque un changement de statut","le mariage comme rite de passage"]],
+"Les causes":[
+["la pression sociale","l’influence du groupe qui pousse à agir d’une certaine façon","céder à la pression sociale"],
+["les attentes","ce que les autres espèrent de nous","répondre aux attentes des familles"],
+["grandiose","très impressionnant, spectaculaire","une célébration grandiose"],
+["le prestige","l’admiration liée à un statut","par souci de prestige"],
+["une empreinte","une trace, un souvenir durable","laisser une empreinte mémorable"],
+["les traditions","les coutumes transmises entre générations","les traditions demeurent fortes"]],
+"Les conséquences":[
+["le gaspillage","l’usage inutile de ressources ou d’argent","dénoncer le gaspillage"],
+["s’endetter","emprunter de l’argent qu’on devra rembourser","s’endetter pour une seule journée"],
+["viable","qui peut durer, réaliste","une solution peu viable"],
+["nuire à","faire du tort à","nuire à l’avenir des jeunes couples"]],
+"Les solutions":[
+["modeste","simple, sans luxe","privilégier une cérémonie modeste"],
+["plafonner","fixer une limite maximale","plafonner les dépenses"],
+["repenser","penser autrement","repenser les attentes autour du mariage"],
+["s’engager","prendre une responsabilité durable","s’engager sans crainte des coûts"],
+["la solidarité familiale","l’aide mutuelle dans la famille","compter sur la solidarité familiale"]],
+"Monologue":[
+["soulever la question de","poser un problème","Ce document soulève la question de…"],
+["à mon sens","selon moi","À mon sens, …"],
+["prenons l’exemple de","pour introduire un exemple à l’oral","Prenons l’exemple de…"],
+["en guise de conclusion","pour conclure","En guise de conclusion, …"]]
+};
+const DECKS={gen:['Général',GEN],let:['Lettre : centres de santé',LET],mar:['Monologue : mariage',MAR]};
+let deckKey='gen',T=GEN;
+
+let ALL=[];function mkAll(){ALL=Object.entries(T).flatMap(([t,a])=>a.map(([w,d,c])=>({t,w,d,c,id:(deckKey==="gen"?"":deckKey+"|")+t+"|"+w})))}mkAll();
+const KEY='delfb2-mots-v1';
+let marks={};try{marks=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(marks))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let theme='Tous',view='cards',deck=[],pos=0,flip=false,defFirst=false,onlyReview=false;
+let themes=['Tous',...Object.keys(T)];
+const chips=document.getElementById('chips'),cards=document.getElementById('cards'),list=document.getElementById('list'),lbody=document.getElementById('lbody'),q=document.getElementById('q');
+function drawChips(){chips.innerHTML=themes.map(t=>`<button aria-pressed="${t===theme}" data-t="${esc(t)}">${esc(t)}<small>${t==='Tous'?ALL.length:T[t].length}</small></button>`).join('')}
+function build(){deck=ALL.filter(x=>(theme==='Tous'||x.t===theme)&&(!onlyReview||marks[x.id]!=='k'));pos=0;flip=false}
+function drawCards(){
+ const known=ALL.filter(x=>(theme==='Tous'||x.t===theme)&&marks[x.id]==='k').length,tot=theme==='Tous'?ALL.length:T[theme].length;
+ const opts=`<div class="opts"><label><input type="checkbox" id="oDef" ${defFirst?'checked':''}> Définition d’abord (deviner le mot)</label><label><input type="checkbox" id="oRev" ${onlyReview?'checked':''}> Seulement les cartes à revoir</label></div>`;
+ const head=`<div class="meta"><span>${known} / ${tot} su${known>1?'s':''}</span><span>${deck.length?`Carte ${pos+1} / ${deck.length}`:''}</span></div><div class="prog"><i style="width:${tot?known/tot*100:0}%"></i></div>`;
+ if(!deck.length){cards.innerHTML=head+`<div class="done"><h2 style="font-size:34px;color:var(--pu);margin:0">Tout est su ici</h2><p>Untick “seulement les cartes à revoir” or pick another theme.</p></div>`+opts;bind();return}
+ const x=deck[pos];
+ const wordFace=`<div class="tag">${esc(x.t)}</div><div class="word">${esc(x.w)}</div>`;
+ const infoFace=`<div class="tag">${esc(x.t)}</div><p class="lab">Définition</p><p class="def">${esc(x.d)}</p><p class="lab">Collocation</p><p class="col">${esc(x.c)}</p>`;
+ const front=defFirst?`<div class="tag">${esc(x.t)}</div><p class="lab">Définition</p><p class="def" style="font-size:clamp(22px,3.4vw,30px)">${esc(x.d)}</p>`:wordFace;
+ const back=defFirst?`${wordFace}<p class="col" style="margin-top:16px">${esc(x.c)}</p>`:infoFace;
+ const m=marks[x.id];
+ cards.innerHTML=head+`<div class="scene"><button class="fc ${flip?'on':''}" id="fc" aria-label="Retourner la carte"><div class="face">${front}<span class="hint">Cliquer ou Espace pour retourner</span></div><div class="face back">${back}${m?`<span class="hint">${m==='k'?'Marquée : je sais':'Marquée : à revoir'}</span>`:''}</div></button></div>
+ <div class="ctl"><div><button class="btn" id="prev">← Préc.</button><button class="btn" id="next">Suiv. →</button><button class="btn" id="shuf">Mélanger</button></div><div><button class="btn r" id="rev">À revoir</button><button class="btn k" id="kn">Je sais</button></div></div>`+opts;
+ bind();
+}
+function bind(){
+ const g=id=>document.getElementById(id);
+ g('fc')&&(g('fc').onclick=()=>{flip=!flip;g('fc').classList.toggle('on',flip)});
+ g('prev')&&(g('prev').onclick=()=>step(-1));g('next')&&(g('next').onclick=()=>step(1));
+ g('shuf')&&(g('shuf').onclick=()=>{for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}pos=0;flip=false;drawCards()});
+ g('kn')&&(g('kn').onclick=()=>mark('k'));g('rev')&&(g('rev').onclick=()=>mark('r'));
+ g('oDef').onchange=e=>{defFirst=e.target.checked;flip=false;drawCards()};
+ g('oRev').onchange=e=>{onlyReview=e.target.checked;build();drawCards()};
+}
+function step(d){if(!deck.length)return;pos=(pos+d+deck.length)%deck.length;flip=false;drawCards()}
+function mark(v){const x=deck[pos];marks[x.id]=v;save();if(onlyReview&&v==='k'){deck.splice(pos,1);if(pos>=deck.length)pos=0;flip=false;drawCards()}else step(1)}
+function drawList(){
+ const s=q.value.trim().toLowerCase();
+ const groups=Object.keys(T).filter(t=>theme==='Tous'||t===theme).map(t=>{
+  const rows=ALL.filter(x=>x.t===t&&(!s||(x.w+' '+x.d+' '+x.c).toLowerCase().includes(s)));
+  return rows.length?`<div class="grp"><h2>${esc(t)}</h2><table class="stack"><thead><tr><th>Mot</th><th>Définition</th><th>Collocation</th></tr></thead><tbody>${rows.map(x=>`<tr><td data-l="Mot">${esc(x.w)}${marks[x.id]==='k'?'<span class="k-mark">✓</span>':''}</td><td data-l="Définition">${esc(x.d)}</td><td data-l="Collocation">${esc(x.c)}</td></tr>`).join('')}</tbody></table></div>`:''}).join('');
+ lbody.innerHTML=groups||'<p class="none">Aucun mot trouvé.</p>';
+}
+function setView(v){view=v;document.getElementById('vCards').setAttribute('aria-pressed',v==='cards');document.getElementById('vList').setAttribute('aria-pressed',v==='list');cards.style.display=v==='cards'?'grid':'none';list.style.display=v==='list'?'block':'none';v==='cards'?drawCards():drawList()}
+chips.onclick=e=>{const b=e.target.closest('button');if(!b)return;theme=b.dataset.t;drawChips();build();view==='cards'?drawCards():drawList()};
+document.getElementById('vCards').onclick=()=>setView('cards');document.getElementById('vList').onclick=()=>setView('list');
+q.oninput=drawList;
+document.addEventListener('keydown',e=>{if(view!=='cards'||e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')step(1);else if(e.key==='ArrowLeft')step(-1);else if(e.key===' '){e.preventDefault();const f=document.getElementById('fc');if(f){flip=!flip;f.classList.toggle('on',flip)}}});
+const decksEl=document.getElementById('decks');
+function drawDecks(){decksEl.innerHTML=Object.entries(DECKS).map(([k,[n]])=>`<button aria-pressed="${k===deckKey}" data-k="${k}">${esc(n)}</button>`).join('')}
+decksEl.onclick=e=>{const b=e.target.closest('button');if(!b)return;deckKey=b.dataset.k;T=DECKS[deckKey][1];mkAll();themes=['Tous',...Object.keys(T)];theme='Tous';q.value='';drawDecks();drawChips();build();view==='cards'?drawCards():drawList()};
+drawDecks();drawChips();build();setView('cards');
+}
+</script>
+</body>
+</html>
