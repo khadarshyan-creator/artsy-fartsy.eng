@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DELF B2: minimum grammar checklist</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f6;--card:#fff;--ink:#2b1747;--mute:#6c5d86;--line:#d2c9e0;--pu:#4a2d72;--ra:#c8175d;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;padding:clamp(16px,4vw,48px)}
+main{max-width:680px;margin:0 auto}a.back{color:var(--pu);text-decoration:none;font-weight:500}
+h1{font:400 clamp(40px,7vw,60px)/1 "Bebas Neue",Impact,sans-serif;color:var(--pu);margin:18px 0 6px}
+.sub{color:var(--mute);margin:0 0 16px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
+.track{height:8px;background:var(--line);overflow:hidden}.fill{height:100%;width:0;background:var(--ra);transition:width .25s}
+.pct{font-size:14px;color:var(--mute);margin-top:4px}
+section{background:var(--card);border-top:2px solid var(--pu);padding:6px 16px 10px;margin:16px 0}
+h2{font:400 26px/1.1 "Bebas Neue",Impact,sans-serif;color:var(--pu);margin:12px 0 4px}
+label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}label:first-of-type{border-top:0}
+input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--ra)}
+.t{flex:1}.ex{display:block;color:var(--mute);font-size:14px;font-style:italic}
+input:checked+.t b{text-decoration:line-through;color:var(--mute)}
+button{margin:8px 0 24px;padding:12px 18px;border:1px solid var(--ra);background:none;color:var(--ra);font:500 15px Outfit,sans-serif;cursor:pointer}
+button:hover{background:var(--ra);color:#fff}
+</style></head><body><main>
+<a class="back" href="../#delf">&larr; DELF Docs</a>
+<h1>DELF B2: minimum grammar</h1>
+<p class="sub">Writing (PE) and speaking (PO). Tick each point once you can use it without thinking. Ticks are saved in this browser only.</p>
+<div class="bar"><div class="track"><div class="fill" id="fill"></div></div><div class="pct" id="pct">0 / 0</div></div>
+<div id="list"></div><button id="reset">Reset all</button>
+</main>
+<script>
+var DATA=[["1. Tenses", [["Point</th><th>Example</th></tr><tr><th>Passé composé vs imparfait", "Il pleuvait quand je suis sorti(e)."], ["Plus-que-parfait", "Les centres avaient déjà fermé."], ["Futur simple", "Nous proposerons des solutions."], ["Conditionnel présent (politeness, advice)", "Il faudrait agir vite."], ["Conditionnel passé (regret, reproach)", "On aurait dû consulter les habitants."]]], ["2. Subjonctif", [["Point</th><th>Example</th></tr><tr><th>Il faut que / il est important que", "Il est essentiel que les citoyens soient soignés."], ["Bien que / pour que / avant que / à condition que", "Bien que le budget soit limité…"], ["Doubt and feeling: je doute que, je regrette que", "Je regrette que cette décision ait été prise."], ["Indicatif after certainty: je pense que, il est clair que", "Il est clair que cette mesure est injuste."]]], ["3. Hypothesis: the three si patterns", [["Point</th><th>Example</th></tr><tr><th>Si + présent → futur", "Si on ferme ces centres, les urgences seront saturées."], ["Si + imparfait → conditionnel présent", "Si on investissait, on économiserait."], ["Si + plus-que-parfait → conditionnel passé", "Si on avait prévu, on aurait évité cela."]]], ["4. Connectors", [["Point</th><th>Example</th></tr><tr><th>Cause: car, puisque, en raison de, grâce à", "En raison de restrictions budgétaires…"], ["Consequence: donc, c’est pourquoi, par conséquent", "C’est pourquoi je vous écris."], ["Opposition: pourtant, cependant, alors que, en revanche", "Certes… cependant…"], ["Concession: bien que, malgré, même si", "Malgré les économies annoncées…"], ["Goal: afin de, afin que, pour que", "Afin de garantir l’accès aux soins…"], ["Addition and order: de plus, par ailleurs, d’abord, enfin", "Par ailleurs, il faut penser aux aînés."], ["Conclusion: en conclusion, somme toute", "En conclusion, je vous demande de…"]]], ["5. Pronouns and relatives", [["Point</th><th>Example</th></tr><tr><th>COD / COI (le, la, les, lui, leur)", "Je leur ai écrit."], ["y and en", "Il faut y réfléchir. On en a besoin."], ["Relatives: qui, que, dont, où", "Les services dont nous avons besoin."], ["Lequel / auquel / duquel", "La raison pour laquelle j’écris."]]], ["6. Structures that raise your level", [["Point</th><th>Example</th></tr><tr><th>Passive voice", "Ces centres seront fermés par la mairie."], ["Gérondif", "En investissant dans la prévention, on économise."], ["Nominalisation", "La fermeture de ces centres inquiète."], ["Opinion phrases", "À mon avis / Il me semble que / Je suis convaincu(e) que"], ["Comparison and quantity", "De plus en plus de… / Plus on…, plus on…"], ["Reported speech (PO discussion)", "Il a dit que les coûts avaient augmenté."]]], ["7. Accuracy basics (check every time)", [["Point</th><th>Example</th></tr><tr><th>Gender and number agreement", "Les décisions prises, les personnes âgées"], ["Past participle agreement (être, COD placed before)", "Les mesures qu’ils ont prises."], ["Articles and prepositions (à, de, en, dans)", "Je m’oppose à cette décision."], ["Negation (ne … pas, jamais, rien, personne)", "Il n’y a plus de solution."], ["Verb conjugations (être, avoir, aller, faire, pouvoir, vouloir)", "Nous pouvons, ils veulent."]]], ["8. Formal letter register (PE)", [["Point</th><th>Example</th></tr><tr><th>Vous form and polite openings", "Je me permets de vous écrire afin de…"], ["Formal closing", "Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées."], ["No contractions or slang, 250+ words", "Always use “ne”, avoid “ça”."]]]];
+var KEY="delf-b2-grammar-v1",state={};try{state=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){state={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+var list=document.getElementById("list"),total=0;
+DATA.forEach(function(g,gi){var s=document.createElement("section"),h=document.createElement("h2");h.textContent=g[0];s.appendChild(h);
+ g[1].forEach(function(it,ii){total++;var id=gi+"-"+ii;var l=document.createElement("label"),c=document.createElement("input");c.type="checkbox";c.checked=!!state[id];
+  c.onchange=function(){state[id]=c.checked;save();update()};var t=document.createElement("span");t.className="t";var b=document.createElement("b");b.textContent=it[0];
+  var e=document.createElement("span");e.className="ex";e.textContent=it[1];t.appendChild(b);t.appendChild(e);l.appendChild(c);l.appendChild(t);s.appendChild(l)});
+ list.appendChild(s)});
+function update(){var n=0;for(var k in state){if(state[k])n++}document.getElementById("fill").style.width=(n/total*100)+"%";document.getElementById("pct").textContent=n+" / "+total+" mastered"}
+document.getElementById("reset").onclick=function(){state={};save();var cs=document.querySelectorAll("input");for(var i=0;i<cs.length;i++)cs[i].checked=false;update()};
+update();
+</script></body></html>
