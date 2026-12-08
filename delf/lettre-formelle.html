@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lettre formelle DELF B2</title>
-<meta name="claude:search" content="A one-page DELF B2 phrase sheet for a formal letter of protest in French: set expressions in the order of the letter, from the subject line and opening to arguments, proposals and the closing formula, plus three common traps. Tap a phrase to copy it. Purple and raspberry study sheet, like a letter-writing cheat sheet.">
+<meta name="claude:search" content="A one-page DELF B2 phrase sheet for a formal letter of protest in French: simple core phrases with harder ones folded away in the order of the letter, from the subject line and opening to arguments, proposals and the closing formula, plus three common traps. Tap a phrase to copy it. Purple and raspberry study sheet, like a letter-writing cheat sheet.">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a calm writing aid, exact and quick to scan mid-exam-practice
@@ -28,6 +28,7 @@ li{margin:0}
 .ph.ok::after{content:" ✓ copié";color:var(--ra);font-size:14px}
 .traps{background:var(--ra);color:#fff;padding:24px clamp(18px,3vw,32px);margin:32px 0 16px}
 .traps h2{color:#fff}.traps ol{margin:8px 0 0;padding-left:22px}.traps li{margin:8px 0}
+details{margin:4px 12px 8px 0}summary{cursor:pointer;color:var(--ra);font-size:15px;padding:8px 0;min-height:44px;display:flex;align-items:center}details .ph{font-size:16px;color:var(--mute)}
 .foot{color:var(--mute);font-size:14px}
 @media(max-width:560px){.part{grid-template-columns:40px minmax(0,1fr);gap:0 10px}.n{font-size:34px;padding-left:6px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -35,11 +36,11 @@ li{margin:0}
 <body><main>
 <a class="back" href="../#delf">&larr; DELF Docs</a>
 <h1>La lettre formelle</h1>
-<p class="lead">Set expressions for a DELF B2 letter of protest or complaint, in the order the letter uses them. Tap a phrase to copy it. Example: a resident writes to the public-health official about the closure of local health centres.</p>
+<p class="lead">Simple, safe phrases for a DELF B2 letter of protest, in the order the letter uses them. Start with these; open “Pour aller plus loin” when you are ready for one or two harder ones. Tap a phrase to copy it. Example: a resident writes to the public-health official about the closure of local health centres.</p>
 <div id="parts"></div>
 <section class="traps"><h2>Three traps that cost marks</h2><ol>
 <li><b>Veuillez agréer / Je vous prie d’agréer</b> repeats the exact address you opened with. If you began with <i>Madame, Monsieur,</i> the closing says <i>Madame, Monsieur</i> too.</li>
-<li><b>Il est regrettable que, je propose que, bien que</b> take the subjunctive.</li>
+<li><b>Si + présent, then futur:</b> <i>Si les centres ferment, les gens devront attendre.</i> Never <i>si + futur</i>.</li>
 <li><b>Vous all the way through:</b> no <i>ça</i>, no <i>on</i> meaning <i>nous</i>, and never drop the <i>ne</i> of the negative.</li>
 </ol></section>
 <p class="foot">Part of DELF Docs, a research diary on the road to the DELF B2 exam.</p>
@@ -47,14 +48,15 @@ li{margin:0}
 <script>
 {
 const P=[
-["Mise en page","Before the first line.",["Objet : Fermeture des centres de santé du quartier","Madame, Monsieur,","Monsieur le Responsable de la santé publique,"]],
-["Introduction","Who you are and why you are writing.",["En tant que résident(e) de [ville] depuis … ans, je me permets de vous écrire au sujet de…","J’ai appris avec inquiétude que…","J’ai appris avec consternation que…","Je souhaiterais attirer votre attention sur…","Par la présente, je tiens à exprimer mon profond désaccord avec…"]],
-["Exprimer son désaccord","Say clearly that you are against the decision.",["Je ne peux que déplorer cette décision.","Cette mesure me semble injuste / précipitée / inacceptable.","Je m’oppose fermement à…","Il est regrettable que la municipalité ait pris cette décision sans consulter les habitants.","Je comprends les contraintes budgétaires ; néanmoins, …"]],
-["Argumenter","Two or three arguments, each with an example.",["Tout d’abord, … / En premier lieu, …","De plus, … / Par ailleurs, … / En outre, …","Enfin, … / Pour finir, …","Cette fermeture risque d’aggraver les inégalités d’accès aux soins.","Cela aurait des conséquences graves sur…","Les premières victimes seraient les personnes âgées et les familles modestes.","Force est de constater que…"]],
-["Proposer des solutions","The task asks for alternatives: give at least two.",["Permettez-moi de vous suggérer quelques solutions.","Ne serait-il pas possible de… ?","Il serait judicieux / souhaitable de…","Pourquoi ne pas envisager… ?","Une autre piste consisterait à…","Je propose que la ville sollicite une aide régionale."]],
-["Demande et formule finale","End with what you ask for, then the full formula.",["Je vous demande donc de bien vouloir reconsidérer votre décision.","Je vous serais reconnaissant(e) de bien vouloir…","Je reste à votre disposition pour tout renseignement complémentaire.","Dans l’attente de votre réponse, je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées.","Prénom NOM"]]];
+["Mise en page","Before the first line.",["Objet : la fermeture des centres de santé","Madame, Monsieur,"],["Monsieur le Responsable de la santé publique,"]],
+["Introduction","Who you are and why you are writing.",["J’habite à [ville] depuis … ans.","J’ai appris que la ville va fermer plusieurs centres de santé.","Je vous écris parce que je ne suis pas d’accord avec cette décision."],["En tant que résident(e) de [ville], je me permets de vous écrire au sujet de…","J’ai appris avec inquiétude que…","Par la présente, je tiens à exprimer mon désaccord avec…"]],
+["Exprimer son désaccord","Say clearly that you are against the decision.",["À mon avis, cette décision n’est pas une bonne idée.","Je pense que c’est une erreur.","Je comprends que la ville doit faire des économies, mais…"],["Je ne peux que déplorer cette décision.","Je m’oppose fermement à…","Il est regrettable que la municipalité ait pris cette décision sans consulter les habitants."]],
+["Argumenter","Two or three arguments, each with an example.",["D’abord, … Ensuite, … Enfin, …","Beaucoup de personnes ont besoin de ces centres, par exemple les personnes âgées.","Si les centres ferment, les gens devront attendre longtemps.","C’est important parce que…","De plus, …"],["Par ailleurs, … / En outre, …","Cette fermeture risque d’aggraver les inégalités d’accès aux soins.","Force est de constater que…"]],
+["Proposer des solutions","The task asks for alternatives: give at least two.",["Je propose de…","La ville pourrait…","Une autre solution serait de…","Par exemple, …"],["Ne serait-il pas possible de… ?","Il serait judicieux de…","Pourquoi ne pas envisager… ?"]],
+["Demande et formule finale","End with what you ask for, then the formula. Learn the last line by heart.",["Pour conclure, je vous demande de changer votre décision.","Merci de votre attention.","Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.","Prénom NOM"],["Je vous serais reconnaissant(e) de bien vouloir reconsidérer votre décision.","Dans l’attente de votre réponse, je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées."]]];
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('parts').innerHTML=P.map(([t,h,xs],i)=>`<section class="part"><div class="n">${i+1}</div><div><h2>${esc(t)}</h2><p class="hint">${esc(h)}</p><ul>${xs.map(x=>`<li><button class="ph" type="button">${esc(x)}</button></li>`).join('')}</ul></div></section>`).join('');
+const li=xs=>`<ul>${xs.map(x=>`<li><button class="ph" type="button">${esc(x)}</button></li>`).join('')}</ul>`;
+document.getElementById('parts').innerHTML=P.map(([t,h,xs,more],i)=>`<section class="part"><div class="n">${i+1}</div><div><h2>${esc(t)}</h2><p class="hint">${esc(h)}</p>${li(xs)}<details><summary>Pour aller plus loin</summary>${li(more)}</details></div></section>`).join('');
 document.getElementById('parts').addEventListener('click',async e=>{const b=e.target.closest('.ph');if(!b)return;try{await navigator.clipboard.writeText(b.textContent);b.classList.add('ok');setTimeout(()=>b.classList.remove('ok'),1400)}catch(err){}});
 }
 </script>
