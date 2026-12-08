@@ -454,7 +454,7 @@ const CGRP=[['interviews','Job interviews'],['arts','Creative professionals']];
 const SOONROW=(n,t)=>`<div class="row"><span class="n">${n}</span><span class="t">${t}</span><span class="d">Coming soon</span><span></span></div>`;
 const CEXTRA={arts:['From scratch: English for an artist']};
 const CYOUNG=['English for my nephews','Teaching Art and Design at a bilingual school'];
-const CASES=()=>{let n=0;const grp=(t,a,x)=>`<h2 class="gh">${t}</h2><div class="list">${a.map(i=>row(pad(++n,2),i.title,[i.meta,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}${x.map(s=>SOONROW(pad(++n,2),s)).join('')}</div>`;return CGRP.map(([g,t])=>grp(t,items('students').filter(i=>i.grp===g),CEXTRA[g]||[])).join('')+grp('Young learners',[],CYOUNG)};
+const CASES=()=>{let n=0;const grp=(t,a,x)=>`<h2 class="gh" style="color:var(--accent)">${t}</h2><div class="list">${a.map(i=>row(pad(++n,2),i.title,[i.meta,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}${x.map(s=>SOONROW(pad(++n,2),s)).join('')}</div>`;return CGRP.map(([g,t])=>grp(t,items('students').filter(i=>i.grp===g),CEXTRA[g]||[])).join('')+grp('Young learners',[],CYOUNG)};
 function section(id){
  if(id==='about')return about();
  const s=SECTIONS.find(x=>x.id===id)||LIVE_SECS.find(x=>x.id===id),d=DELF_SECS.find(x=>x.id===id),x=s||d;if(!x)return home();
