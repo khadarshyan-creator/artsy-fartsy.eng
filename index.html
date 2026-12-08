@@ -425,9 +425,9 @@ function home(){
  <div class="list">${row('01','All things English','Language education for professionals and culturally curious people.','#english')}${row('02','DELF Docs','Tactics for ESL students, tried on myself in French.','#delf')}</div>
  <figure class="pband"><img src="images/philharmonie-bw.jpg" alt="Black and white photograph of a sculptural building against the sky"></figure>`}
 function english(){
- return `${back('#','Home')}<h1 class="big">All things English</h1><p class="lead">${INTRO}</p>
+ return `${back('#','Home')}<h1 class="big" style="color:var(--accent)">All things English</h1><p class="lead">${INTRO}</p>
  <div class="grid g3">${SECTIONS.map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.d}</p></div><span>Open ↗</span></a>`).join('')}</div><figure class="gp"><img src="images/g-kilim.jpg" alt="Black and white film photograph of window shadows falling on a kilim rug" style="object-position:50% 50%"></figure>
- <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px">Live</h2>
+ <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--accent)">Live</h2>
  ${items('live').length?`<div class="list">${items('live').map((i,k)=>row(pad(k+1,2),i.title,[i.meta,i.sum].filter(Boolean).join(' / '),'#i-'+i.id)).join('')}</div>`:`<div class="empty">Coming soon</div>`}
  `}
 const fold=(label,title,n,inner,cls)=>`<details class="fold ${cls||''}" data-k="${title}"><summary>${label?`<p class="label">${label}</p>`:''}<span class="fh"><span class="ft">${title}</span><span class="fc">${n}</span><span class="fx" aria-hidden="true"></span></span></summary><div class="fb">${inner}</div></details>`;
