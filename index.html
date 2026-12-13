@@ -491,7 +491,6 @@ function about(){
  <div class="biorow"><p class="bio">Daria Khadyshyan is an art historian, ESL teacher and cultural mediator. She specialises in teaching English to creatives, and is currently accepting new students for individual and group lessons.</p>
  <figure class="abpic"><img src="images/hero-book.jpg" alt="Daria Khadyshyan peeking over the top of an open book"></figure></div>
  <div class="tri">${col('Education',ED)}${col('Selected experience',EX)}</div>
- <div class="abrow one port"><figure><img src="images/ab-cheek.jpg" alt="Black-and-white portrait of Daria Khadyshyan resting her cheek on her hand" loading="lazy"></figure></div>
  <p class="more">In more detail</p>
  ${ABOUT.map(b=>`<section class="ab"><div><h2>${b.h}</h2></div><div>${b.m?`<p class="m">${b.m}</p>`:''}${(b.p||[]).map(x=>`<p>${x}</p>`).join('')}${b.li?`<ul>${b.li.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${(b.p2||[]).map(x=>`<p style="margin-top:20px">${x}</p>`).join('')}</div></section>`).join('')}
  <section class="contact">${PAT()}<div><p class="label">Contact / social / paperwork</p><h2 class="big">Let’s chat</h2><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a><div class="price"><p class="pm">Individual 60 min · groups and clubs 90 min</p><p>Individual / \u20ac40 / 4,000 \u20bd</p><p>Group / \u20ac20 / 2,000 \u20bd</p><p>Book club / €15 / 1,500 ₽</p><p>Themed speaking club / \u20ac15 / 1,500 \u20bd</p></div></div>
