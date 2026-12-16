@@ -438,8 +438,8 @@ function list(s){const a=items(s);return a.length?`<div class="list">${a.map((i,
 const MQ=()=>{const s='English for the artsy-fartsy \u2731\uFE0E '.repeat(6);return `<div class="mq" aria-hidden="true"><div>${s}${s}</div></div>`};
 const PAT=()=>`<div class="pat" aria-hidden="true">${'ENGLISH \u2731\uFE0E ARTSY \u2731\uFE0E FARTSY \u2731\uFE0E '.repeat(60)}</div>`;
 function home(){
- return `<section class="hero"><div class="hgrid"><h1 class="big">English for the <span style="color:var(--accent)">artsy-fartsy</span></h1><div class="hl"><p>${HERO_LINE}</p></div><div class="hr"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div></div><figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure></section>
- <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
+ return `<section class="hero"><div class="hgrid"><h1 class="big">English for the <span style="color:var(--violet)">artsy-fartsy</span></h1><div class="hl"><p>${HERO_LINE}</p></div><div class="hr"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div></div><figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure></section>
+ <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--accent)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for professionals and young learners','#english')}${row('02','Back to school','Tactics for ESL students, tried on myself in French.','#delf')}</div>
  <figure class="pband"><img src="images/philharmonie-bw.jpg" alt="Black and white photograph of a sculptural building against the sky"></figure>`}
 const SHOW_LIVE=false; // set to true to bring back the "Live" section
