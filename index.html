@@ -228,6 +228,11 @@ html[lang=ru] header,html[lang=ru] header .rt a,html[lang=ru] header .lg button,
 html[lang=ru] .lead,html[lang=ru] .row .d,html[lang=ru] .cell p{font-weight:500}
 @media (max-width:900px){.row{grid-template-columns:2.2rem 1fr 1.5rem}}
 @media (max-width:560px){.cell p{font-size:16px}}
+/* biography: smaller text, larger photo */
+.biorow{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px)}
+.biorow .bio,html[lang=ru] .biorow .bio{font-size:clamp(21px,2.3vw,32px);line-height:1.4;letter-spacing:-.01em;background:repeating-linear-gradient(to bottom,transparent 0 calc(1.4em - 1px),var(--line) calc(1.4em - 1px) 1.4em)}
+.biorow .abpic img{width:100%;height:auto}
+@media (max-width:700px){.biorow{grid-template-columns:1fr}.biorow .abpic{max-width:none}}
 </style>
 </head>
 <body>
