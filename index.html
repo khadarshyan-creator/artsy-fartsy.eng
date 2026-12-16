@@ -215,6 +215,19 @@ html[lang=ru] header,html[lang=ru] header .rt a,html[lang=ru] header .lg button,
 @media (max-width:1000px){.hgrid .hr{width:100%}.hgrid .hr .cta{display:block;box-sizing:border-box;text-align:center;font-size:21px;padding:22px 20px}html[lang=ru] .hgrid .hr .cta{font-size:clamp(16px,4.7vw,21px);padding:22px 8px;white-space:nowrap}}
 .contact .cta:not(.alt):not(.off){background:var(--accent);color:#fff}.contact .cta:not(.alt):not(.off):hover,.contact .cta:not(.alt):not(.off):active{background:#fff;color:var(--accent)}
 @media (min-width:1001px){.hgrid .hr{margin-top:max(-50px,-3.5vw);width:100%;max-width:442px}.hgrid .hr .cta{display:block;box-sizing:border-box;text-align:center;font-size:22px;padding:30px 36px;white-space:nowrap}}
+/* small descriptions: larger and olive everywhere, as on the home page */
+.lead,.hero .hl p{color:var(--olived);font-size:clamp(19px,2vw,28px);line-height:1.35;font-weight:400}
+.row .d,.depts .row .d{color:var(--olived);font-weight:400;line-height:1.35}
+.row .d{font-size:clamp(18px,1.55vw,22px)}.depts .row .d{font-size:clamp(19px,2vw,28px)}
+.row{grid-template-columns:3rem minmax(0,1.35fr) minmax(0,1fr) 1.5rem}
+.row .n,.row>span:last-child{color:var(--olived);font-size:16px}
+.cell p,.cell>span,.board p.s,.chk .st,.empty,.label,.back{color:var(--olived);font-weight:400}
+.cell p,.board p.s,.empty{font-size:clamp(18px,1.4vw,20px);line-height:1.4}.cell>span,.label,.back,.chk .st{font-size:17px}
+.cell:hover p,.cell:hover>span,.cell:active p,.cell:active>span{color:#fff}
+.contact .label,.band .label{color:inherit}
+html[lang=ru] .lead,html[lang=ru] .row .d,html[lang=ru] .cell p{font-weight:500}
+@media (max-width:900px){.row{grid-template-columns:2.2rem 1fr 1.5rem}}
+@media (max-width:560px){.cell p{font-size:16px}}
 </style>
 </head>
 <body>
