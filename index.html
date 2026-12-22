@@ -246,6 +246,11 @@ h1.big.itm{color:var(--violet)}
 .dqo button:hover:enabled{background:var(--olived);color:#fff}.dqo button:disabled{cursor:default;opacity:.55}.dqo button.ok:disabled{background:var(--olived);color:#fff;opacity:1}.dqo button.no:disabled{border-color:#b3261e;color:#b3261e;text-decoration:line-through;opacity:1}
 .body .dqn{margin:12px 0 0;font-size:16px;color:var(--olived);max-width:none}.body .dqt{font-weight:500;color:var(--violet);font-size:20px}
 @media (max-width:760px){.drill{grid-template-columns:1fr}}
+/* home: crayon lettering, apply button under the photo */
+.hero h1.hword{color:var(--olived)}.hero h1.hword img{display:block;filter:none;width:min(100%,6.1em);height:auto;margin:.12em 0 .1em}
+.happly{margin-top:clamp(20px,2.6vw,36px)}.happly .cta{display:block;box-sizing:border-box;margin:0;width:100%;max-width:442px;text-align:center;font-size:22px;padding:30px 36px;white-space:nowrap}
+.hero .happly .cta{background:var(--raspb);color:#fff}.hero .happly .cta:hover,.hero .happly .cta:active,.hero .happly .cta:focus-visible{background:var(--olived);color:#fff}
+@media (max-width:1000px){.happly .cta{max-width:none;font-size:clamp(16px,4.7vw,21px);padding:22px 8px}}
 </style>
 </head>
 <body>
@@ -456,7 +461,7 @@ function list(s){const a=items(s);return a.length?`<div class="list">${a.map((i,
 const MQ=()=>{const s='English for the artsy-fartsy \u2731\uFE0E '.repeat(6);return `<div class="mq" aria-hidden="true"><div>${s}${s}</div></div>`};
 const PAT=()=>`<div class="pat" aria-hidden="true">${'ENGLISH \u2731\uFE0E ARTSY \u2731\uFE0E FARTSY \u2731\uFE0E '.repeat(60)}</div>`;
 function home(){
- return `<section class="hero"><div class="hgrid"><h1 class="big">English for the <span style="color:var(--violet)">artsy-fartsy</span></h1><div class="hl"><p>${HERO_LINE}</p></div><div class="hr"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div></div><figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure></section>
+ return `<section class="hero"><div class="hgrid"><h1 class="big hword">English for the <img src="images/artsy-fartsy.webp" width="1500" height="895" alt="artsy-fartsy"></h1><div class="hl"><p>${HERO_LINE}</p></div></div><figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div></section>
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for professionals and young learners','#english')}${row('02','Back to school','Tactics for ESL students, tried on myself in French.','#delf')}</div>
  <figure class="pband"><img src="images/philharmonie-bw.jpg" alt="Black and white photograph of a sculptural building against the sky"></figure>`}
