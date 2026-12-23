@@ -273,16 +273,12 @@ h1.big.itm{color:var(--violet)}
 .hero .happly .cta{background:var(--raspb);color:#fff}.hero .happly .cta:hover,.hero .happly .cta:active,.hero .happly .cta:focus-visible{background:var(--olived);color:#fff}
 @media (max-width:1000px){.happly .cta{max-width:none;font-size:clamp(16px,4.7vw,21px);padding:22px 8px}}
 .list .label.sr{margin:22px 0 8px}
-/* seated on the button */
-.hero .chl .f4.f4.f4.f4{bottom:auto;top:0;right:3%;width:25%;transform:translateY(-58%)}
-@media (min-width:701px) and (max-width:1000px){.hero .chl .f4.f4.f4.f4{width:19%}}
-@media (max-width:700px){.hero .chl .f4.f4.f4.f4{width:32%;right:0}.hero .chl .happly .cta.cta.cta{padding-right:27%;padding-left:4%;white-space:normal;text-wrap:balance;line-height:1.25;min-height:66px;padding-top:10px;padding-bottom:10px;display:flex;gap:6px;align-items:center;justify-content:center;text-align:center}}
 /* leopard hat on top, two walkers on the button */
 @media (min-width:701px){.hero .clg.clg.clg .f2{width:33%;right:0;top:10.5%}}
 @media (max-width:700px){.hero .clg.clg.clg .f2{width:44%;right:-1%;top:29%}.hero .clg.clg.clg .w4{width:21%;left:33%;top:49%}}
-.hero .chl .f5.f5{position:absolute;right:34%;bottom:calc(100% - 7px);width:25%;height:auto;display:block;z-index:1;pointer-events:none;filter:drop-shadow(2px 0 0 #f6f4ee) drop-shadow(-2px 0 0 #f6f4ee) drop-shadow(0 2px 0 #f6f4ee) drop-shadow(0 -2px 0 #f6f4ee)}
-@media (max-width:1000px){.hero .chl.chl.chl{display:flex;flex-direction:column;margin-top:0}.hero .chl.chl .happly{margin-top:21vw;width:100%}.hero .chl.chl.chl p{order:2;min-height:0!important;margin-top:16px!important;max-width:64%!important;display:block;align-self:flex-start}.hero .chl .f5.f5{width:20%;right:40%}}
-@media (max-width:700px){.hero .chl.chl .happly{margin-top:38vw}.hero .chl .f5.f5{width:36%;right:44%}}
+.hero .chl .f5.f5{position:absolute;right:4%;bottom:calc(100% - 7px);width:32%;height:auto;display:block;z-index:1;pointer-events:none;filter:drop-shadow(2px 0 0 #f6f4ee) drop-shadow(-2px 0 0 #f6f4ee) drop-shadow(0 2px 0 #f6f4ee) drop-shadow(0 -2px 0 #f6f4ee)}
+@media (max-width:1000px){.hero .chl .f5.f5{width:23%;right:3%}}
+@media (max-width:700px){.hero .chl .f5.f5{width:42%;right:0}.hero .chl.chl.chl p{max-width:57%!important}}
 </style>
 </head>
 <body>
@@ -498,7 +494,7 @@ function list(s){const a=items(s);return a.length?`<div class="list">${a.map((i,
 const MQ=()=>{const s='<img src="images/crayon-line.webp" width="3176" height="160" alt="">'.repeat(3);return `<div class="mq" aria-hidden="true"><div>${s}${s}</div></div>`};
 const PAT=()=>`<div class="pat" aria-hidden="true">${'ENGLISH \u2731\uFE0E ARTSY \u2731\uFE0E FARTSY \u2731\uFE0E '.repeat(60)}</div>`;
 function home(){
- return `<section class="hero"><div class="clg"><img class="f2" src="images/cut-hat_r.webp" width="542" height="575" alt="Daria Khadyshyan smiling in a leopard-print bucket hat"><img class="f3" src="images/cut-staff_o.webp" width="1000" height="896" alt="Daria Khadyshyan sitting beside a giant stone head, holding a tall sunflower like a staff"><h1><span class="w1">English <i>for the</i></span><img class="w2" src="images/c4-artsy.webp" width="1721" height="701" alt="artsy-"><img class="w4" src="images/c4-dash.webp" width="1246" height="333" alt=""><img class="w3" src="images/c4-fartsy.webp" width="2109" height="952" alt="fartsy"></h1></div><div class="chl"><p class="lead">${HERO_LINE}</p><div class="happly"><img class="f5" src="images/cut-pair_vv.webp" width="948" height="1143" alt="Daria Khadyshyan walking along the button in a long coat, with a paper figure of a woman reaching out above her"><img class="f4" src="images/cut-sit_v.webp" width="571" height="1330" alt="Daria Khadyshyan sitting on the button, one hand on her hip"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div></div></section>
+ return `<section class="hero"><div class="clg"><img class="f2" src="images/cut-hat_r.webp" width="542" height="575" alt="Daria Khadyshyan smiling in a leopard-print bucket hat"><img class="f3" src="images/cut-staff_o.webp" width="1000" height="896" alt="Daria Khadyshyan sitting beside a giant stone head, holding a tall sunflower like a staff"><h1><span class="w1">English <i>for the</i></span><img class="w2" src="images/c4-artsy.webp" width="1721" height="701" alt="artsy-"><img class="w4" src="images/c4-dash.webp" width="1246" height="333" alt=""><img class="w3" src="images/c4-fartsy.webp" width="2109" height="952" alt="fartsy"></h1></div><div class="chl"><p class="lead">${HERO_LINE}</p><div class="happly"><img class="f5" src="images/cut-pair_vv.webp" width="948" height="1143" alt="Daria Khadyshyan walking along the button in a long coat, with a paper figure of a woman reaching out above her"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div></div></section>
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for professionals and young learners','#english')}${SOONROW('02','Back to school')}</div>`}
 const SHOW_LIVE=false; // set to true to bring back the "Live" section
