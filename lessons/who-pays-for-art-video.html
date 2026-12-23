@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<title>Who pays for art: video and vocabulary review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Who pays for art, part 2: video and vocabulary review. Same classes as part 1. */
+:root{color-scheme:light;--bg:#f0ede7;--card:#faf9f6;--ink:#3b2a35;--soft:#6e6068;--line:#d6d3bf;--acc:#51477a;--ok:#2f7a4f;--wrong:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,48px)}h3{font-size:26px}
+p{max-width:68ch;margin:0}a{color:var(--ink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+.rule{border:0;border-top:1px solid var(--ink);margin:0}
+button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.room{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.tag{font-size:14px;color:var(--soft)}
+.eyebrow{font-size:14px;color:var(--soft)}.eyebrow.acc{color:var(--acc);font-weight:600}
+.lede{font-size:18px}
+.hero{padding-top:clamp(36px,6vw,80px)}
+.back{margin:0 0 18px;font-size:15px}
+.label{background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(77,65,61,.35);padding:clamp(22px,4vw,48px);max-width:900px}
+.label .who{font-family:"Bebas Neue";font-size:clamp(44px,7.4vw,86px);line-height:.95}
+.label .who span{color:var(--acc)}
+.label .what{font-size:clamp(19px,2.4vw,25px);font-weight:500;margin:10px 0 2px;max-width:60ch}
+.label .meta{color:var(--soft);font-size:14.5px}
+.label hr{border:0;border-top:1px solid var(--ink);margin:20px 0}
+.bodytxt{font-size:19px;border-left:3px solid var(--acc);padding-left:16px}
+.axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin-top:22px}
+.axes div{border-top:1px solid var(--ink);padding-top:8px}
+.axes h5{margin:0 0 4px;font:600 14.5px Outfit}.axes p{font-size:14.5px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14px}
+.chip.a{background:var(--ink);color:var(--bg)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:30px;font-size:15px}
+.toc a{text-decoration:none;border-bottom:1px solid var(--line)}.toc a:hover{border-color:var(--acc)}
+.coda{color:var(--soft);font-size:15.5px}.coda b{color:var(--ink)}
+.teach{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:68ch}
+.diagstrip,.axes2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
+.diagstrip div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.diagstrip h5{margin:0 0 4px;font:600 15px Outfit}.diagstrip p{font-size:15px;color:var(--soft)}
+.dfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.status{font-size:14px;color:var(--soft)}
+.btn{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}
+.btn:hover,.btn.solid{background:var(--ink);color:var(--bg)}
+/* drills */
+.drill{border-top:1px solid var(--ink)}
+.item{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.item .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1;width:34px;flex:0 0 auto}
+.item .body{flex:1 1 320px}
+.lead{font-size:14px;color:var(--soft)}.sent{font-size:17px;font-weight:500}
+.note{display:none;margin-top:8px;font-size:15px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.note.show{display:block}
+.slot,.rw{display:flex!important;flex-wrap:wrap;gap:8px;flex:1 1 280px!important;justify-content:flex-start;max-width:100%}
+.slot button,.rw button{max-width:100%;border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left}
+.slot button:hover:not(:disabled),.rw button:hover{background:var(--ink);color:var(--bg)}
+.slot button.ok,.rw button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.slot button.no,.rw button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.slot button:disabled{cursor:default}
+.tbody{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.tbody .sent{flex:1 1 280px}
+.tin{width:180px;max-width:100%;border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px}
+.tin.ok{border-color:var(--ok);background:#e3f1e8}.tin.bad{border-color:var(--wrong);background:#f8e4e2}
+/* 12 questions */
+.q12{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px;cursor:pointer}
+.q12>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.q12 .q{display:flex;gap:12px}.q12 .k{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.tgt{display:none;margin-top:8px;font-size:14px;color:var(--acc);font-weight:600}
+.q12>div.on{background:var(--ink);color:var(--bg)}.q12>div.on .tgt{display:block;color:#cdca9b}.q12>div.on .k{color:#cdca9b}
+/* flashcards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.flip{border:1px solid var(--line);background:var(--card);padding:0;min-height:150px;text-align:left}
+.flip-in{display:block;padding:14px 16px}
+.flip-f,.flip-b{display:flex;flex-direction:column;gap:8px}.flip-b{display:none}
+.flip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.flip.on .flip-f{display:none}.flip.on .flip-b{display:flex}
+.fnum{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}.flip.on .fnum{color:#cdca9b}
+.fterm{font-family:"Bebas Neue";font-size:32px;line-height:1}
+.fdef{font-weight:500}.fex{font-size:14.5px;opacity:.85}
+/* registers */
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.reg>div{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.reg h3{color:var(--acc)}.gloss{font-weight:500}
+.sig{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.not{font-size:15px;color:var(--soft)}
+.say{border-top:1px solid var(--line);padding-top:8px;font-style:italic}.say b{display:block;font-style:normal;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:600}
+/* matcher */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.mcol{display:flex;flex-direction:column;gap:8px}
+.mcol .eyebrow{border-bottom:1px solid var(--ink);padding-bottom:7px}
+.tile{border:1px solid var(--line);background:var(--card);text-align:left;padding:9px 12px;min-height:50px;display:flex;align-items:center;font-size:15px}
+.tile:hover{border-color:var(--ink)}
+.tile.sel{border-color:var(--acc);color:var(--acc)}.tile.bad{border-color:var(--wrong)}
+.tile.done{background:#e3f1e8;border-color:transparent;color:var(--ok);cursor:default}
+@media(max-width:560px){.match{grid-template-columns:1fr}}
+/* speaking */
+.critic{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.critic{grid-template-columns:1fr}}
+.moves{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.moves li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.mq{font-style:italic;color:var(--soft);margin-top:2px}
+.timerbox{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-self:start}
+.clock{font-family:"Bebas Neue";font-size:84px;line-height:1}.clock.run{color:var(--acc)}.clock.done{color:var(--ok)}
+.tbtns{display:flex;gap:8px;flex-wrap:wrap}
+.script{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:75ch}
+/* writing */
+.prod{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.task{margin-bottom:12px}
+.writebox textarea{width:100%;min-height:280px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
+.wc{font-size:14px;color:var(--soft);margin-top:6px}.wc.ok{color:var(--ok);font-weight:600}
+.checks{display:flex;flex-direction:column;gap:8px}.checks h4{font-size:26px}
+.check{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);padding:10px 12px;min-height:44px}
+.box{flex:0 0 20px;height:20px;border:1.5px solid var(--ink);margin-top:2px;position:relative}
+.check.ticked .box{background:var(--acc);border-color:var(--acc)}.check.ticked .box::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:14px;line-height:17px;text-align:center}
+.model{margin-top:10px}#modelText{display:none;margin-top:10px;background:var(--card);border-left:3px solid var(--acc);padding:14px 16px}#modelText.show{display:block}
+.marking{margin-top:10px;border-top:1px solid var(--ink);padding-top:10px;font-size:15px}.marking h5{margin:0 0 6px;font:600 15px Outfit}.marking p{margin-bottom:6px}
+/* video */
+.vid{position:relative;aspect-ratio:16/9;background:#000;max-width:860px}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vnotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px}
+.vnotes label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:16px}.vnotes small{font-weight:400;font-size:14.5px;color:var(--soft);flex:1}
+.vnotes textarea,.vhead{width:100%;border:1px solid var(--ink);background:var(--card);padding:12px;font:inherit;font-weight:400;border-radius:10px;color:inherit}.vnotes textarea{min-height:130px;resize:vertical}.vhead{max-width:760px;min-height:48px}
+.wsub{margin-top:14px}
+/* recap table */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);border-bottom:1px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td.k{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}
+@media(max-width:700px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--ink);padding:10px 0}td{border:0;padding:3px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+.qcard{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.qnum{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}.qtext{font-weight:500;font-size:17.5px}
+.reveal{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}.reveal:hover{background:var(--ink);color:var(--bg)}
+.phrase{display:none;font-style:italic}.phrase.open{display:block}
+.closing{font-size:18px;font-weight:500}
+.fru{font-weight:500}
+.matchwrap{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}@media(max-width:560px){.matchwrap{grid-template-columns:1fr}}
+.tile.done{background:#e3f1e8;color:var(--ok);border-color:transparent;cursor:default}
+.tile.shake{border-color:var(--wrong)}
+.matchfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.readwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}@media(max-width:820px){.readwrap{grid-template-columns:1fr}}
+.read-body{display:grid;gap:14px;font-size:17.5px;line-height:1.7}.read-body p{max-width:none}
+.gl{border:0;border-bottom:2px solid var(--acc);background:rgba(139,135,83,.18);padding:0 2px;font:inherit;color:inherit;cursor:pointer}.gl.seen{background:transparent;border-bottom-color:var(--ok)}
+.glpanel{background:var(--card);border:1px solid var(--line);padding:18px 20px;position:sticky;top:16px;display:grid;gap:8px}
+.glpanel h3{color:var(--acc)}.glhint,.def{color:var(--soft);font-size:15.5px}.def{color:var(--ink);font-weight:500}.glmeta{font-size:14px;color:var(--soft)}
+.srcline{font-size:13.5px;color:var(--soft)}
+.quizwrap{display:grid;gap:22px}
+.stem{font-weight:600;font-size:17.5px;margin-bottom:10px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;text-align:left;background:var(--card);border:1px solid var(--ink);border-radius:12px;padding:11px 14px;min-height:44px}
+.opt .k{font-family:"Bebas Neue";font-size:22px;color:var(--acc);line-height:1.2}
+.opt:hover{background:var(--ink);color:var(--bg)}.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}.opt.no{background:var(--wrong);border-color:var(--wrong);color:#fff}.opt.ok .k,.opt.no .k{color:#fff}
+.fb{display:none;margin-top:10px;font-size:15px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.fb.show{display:block}
+#tfWrap{border-top:1px solid var(--ink)}
+.tfrow{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
+.tfrow>div:first-child{flex:1 1 360px}.stmt{font-weight:500;font-size:17px}
+.ev{display:none;margin-top:8px;font-size:15px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.ev.show{display:block}
+.tfbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
+.tf,.evbtn{border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px}.evbtn{border-style:dashed;background:transparent}
+.tf:hover{background:var(--ink);color:var(--bg)}.tf.ok{background:var(--ok);border-color:var(--ok);color:#fff}.tf.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.bank{display:flex;flex-wrap:wrap;gap:8px}
+.word{border:1px solid var(--ink);background:var(--card);border-radius:999px;padding:8px 16px;min-height:44px}.word.sel{background:var(--acc);border-color:var(--acc);color:#fff}.word[data-used="1"]{opacity:.35;text-decoration:line-through}
+.gaps{display:grid;gap:4px;border-top:1px solid var(--ink)}
+.gitem{max-width:none;display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:2.1}
+.gitem .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);width:32px}
+.gap{border:0;border-bottom:2px solid var(--ink);background:transparent;min-width:110px;padding:2px 8px;font:inherit}
+.gap.filled{background:rgba(139,135,83,.18)}.gap.ok{background:#e3f1e8;border-color:var(--ok);color:var(--ok)}.gap.bad{background:#f8e4e2;border-color:var(--wrong);color:var(--wrong)}.gap .fix{display:block;font-size:13px;color:var(--ok)}
+.wf{border-top:1px solid var(--ink)}
+.wfrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}
+.src{font-weight:600;width:130px}.arw{color:var(--acc)}
+.wfrow input{border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px;width:220px;max-width:100%}
+.wfrow input.ok{border-color:var(--ok);background:#e3f1e8}.wfrow input.bad{border-color:var(--wrong);background:#f8e4e2}
+.corr{display:none;color:var(--ok);font-weight:600}.corr.show{display:inline}
+.pcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin-top:8px}
+.pcols>div{background:var(--card);border:1px solid var(--line);padding:12px 14px}.pcols .p{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}.pcols p{font-size:15px}
+.stance{background:var(--card);border:1px solid var(--line);padding:20px 22px;display:grid;gap:12px}
+.st{font-size:clamp(20px,2.6vw,26px);font-weight:500}
+.seg{display:flex;gap:8px}.seg button{width:48px;height:48px;border:1px solid var(--ink);background:transparent;border-radius:50%;font-weight:600}.seg button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.slabel{color:var(--soft)}
+.prompts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
+.prompt{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);padding:14px 16px}.pn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.speaktask{border-left:3px solid var(--acc);padding-left:16px}.speaktask .body{font-size:17px}
+.chiprow{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chiprow span{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14.5px}
+.chips:has(.chiprow){display:block}
+.langbank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
+.langbank>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}.langbank h4{font-size:24px;color:var(--acc);margin-bottom:6px}.langbank p{font-style:italic;color:var(--soft);font-size:15.5px}
+.prodwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}@media(max-width:820px){.prodwrap{grid-template-columns:1fr}}
+.brief{margin-bottom:12px}
+.lines{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--ink)}.lines li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.lines .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);width:30px}.lines small{display:block;color:var(--soft)}
+.checklist{display:flex;flex-direction:column;gap:8px}.checklist h4{font-size:26px}
+.writebox textarea{width:100%;min-height:240px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
+.recap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px}@media(max-width:820px){.recap{grid-template-columns:1fr}}
+.takes{list-style:none;margin:0 0 20px;padding:0;border-top:1px solid var(--ink)}.takes li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}.takes .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.lexis .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:2px 16px;margin-top:6px}.lexis .item{display:block;padding:4px 0;border-bottom:1px solid var(--line);font-size:15px;border-top:0}
+.recapfoot{font-size:13.5px;color:var(--soft);margin-top:14px}
+.scorebox,.homework{background:var(--card);border:1px solid var(--line);padding:18px 20px;margin-bottom:14px;display:grid;gap:6px}
+.scorebox .big{font-family:"Bebas Neue";font-size:64px;line-height:1;color:var(--acc)}.of{color:var(--soft);font-size:14.5px}
+.fru{font-weight:500;font-size:16px;line-height:1.4}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:14px}
+.grid2.stack{grid-template-columns:1fr}
+.gcell{background:var(--card);border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.gs{font-weight:500;font-size:17px;max-width:none}
+.gcell .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.gcell .chips button{border:1px solid var(--ink);background:var(--bg);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left;max-width:100%}
+.gcell .chips button:hover:not(:disabled){background:var(--ink);color:var(--bg)}
+.gcell .chips button.ok{background:var(--ok);border-color:var(--ok);color:#fff}.gcell .chips button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.gcell .chips button:disabled{cursor:default}
+.read-pull{font-family:"Bebas Neue";font-size:clamp(28px,4vw,40px);line-height:1.05;color:var(--acc);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0;max-width:none}
+.read-note{background:var(--card);border-left:3px solid var(--acc);padding:14px 18px;font-size:16px;max-width:none}
+.read-loose{gap:16px}
+.speak{border-left:3px solid var(--acc);padding-left:16px}.speak .b{font-size:17px}
+.prompt b{display:block;color:var(--acc);font-weight:600}
+.phrase.show{display:block}
+.k{}
+.reveal{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:8px 16px;min-height:44px;margin-top:6px}.reveal:hover{background:var(--ink);color:var(--bg)}
+.phrase{display:none;font-style:italic;margin-top:6px}
+.fru{font-weight:500;font-size:16px;line-height:1.4}
+
+.gcell .note{display:none;margin:0}.gcell .note.show{display:block}
+.fwrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:12px}
+.frame2{border-top:1px solid var(--ink);padding-top:8px}
+.tl{display:grid;gap:10px}.tl>div{background:var(--card);border:1px solid var(--line);padding:12px 16px}.tl b{color:var(--acc);font-family:"Bebas Neue";font-size:22px;font-weight:400}
+.say{font-style:italic;color:var(--soft);margin-top:6px;border-left:3px solid var(--acc);padding-left:10px}
+.bigq{font-size:clamp(20px,2.6vw,26px);font-weight:500;max-width:60ch}
+
+.objs{margin-top:18px;max-width:70ch}.objs h5{margin:0 0 4px;font:600 15px Outfit}.objs p{font-size:15px;color:var(--soft);margin:0 0 4px}.objs ul{margin:0;padding-left:20px;font-size:15px;color:var(--soft)}.objs li{margin:3px 0}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="wrap">
+  <p class="back"><a href="../#s-lessons">&larr; Lesson Library</a> &nbsp;·&nbsp; <a href="who-pays-for-art.html">Part 1: reading</a></p>
+  <div class="label">
+    <div class="who">Who pays for art: <span>the video</span></div>
+    <div class="what">Part 2 of the Nan Goldin series: watch the 2023 report, then use the language of the story again</div>
+    <p class="meta">Art &amp; Design · B2–C1 · video 4 min · vocabulary review, self-marking</p>
+    <hr>
+    <div class="objs"><h5>Learning objectives</h5><p>By the end of the lesson, you can:</p><ul><li>recall and use the key words from the reading: boycott, donation, allegation, denial</li><li>read a headline critically and say whose judgement it carries</li><li>watch a news report twice and sort what Goldin says from what the reporter says</li><li>write a neutral headline of no more than 14 words for the same story</li></ul></div>
+  </div>
+  <nav class="toc" aria-label="Lesson parts"><a href="#recall">Recall</a><a href="#review">Match</a><a href="#before">Before you watch</a><a href="#watch">Watch</a><a href="#after">Word choice</a><a href="#write">Write</a></nav>
+</div></header>
+<hr class="rule"><section class="band" id="recall"><div class="wrap room"><p class="tag">01 · Recall · 4 min</p><h2>What do you remember?</h2><p>Look at each word from the reading. Say what it means and who used it in the story. Then open the card to check.</p><div class="qgrid" id="recallGrid"></div></div></section>
+<hr class="rule"><section class="band" id="review"><div class="wrap room"><p class="tag">02 · Match · 8 pairs</p><h2>Word and meaning</h2><p>Click a word, then its meaning.</p><div class="matchwrap"><div class="mcol" id="pm_l"><p class="eyebrow">Word</p></div><div class="mcol" id="pm_r"><p class="eyebrow">Meaning</p></div></div><div class="matchfoot"><p class="status" id="pm_s">0 / 8 matched</p></div></div></section>
+<hr class="rule"><section class="band" id="lexb"><div class="wrap room"><p class="tag">03 · Partners · 8 pairs</p><h2>What institutions do with money</h2><p>Click a verb, then its partner.</p><div class="matchwrap"><div class="mcol" id="lb_l"><p class="eyebrow">Verb</p></div><div class="mcol" id="lb_r"><p class="eyebrow">Partner</p></div></div><div class="matchfoot"><p class="status" id="lb_s">0 / 8 matched</p></div></div></section>
+<hr class="rule"><section class="band" id="before"><div class="wrap room"><p class="tag">04 · Before you watch · 4 questions</p><h2>Read the headline first</h2><p>The report is called “Nan Goldin: The woman who took on Big Pharma and won”. Start with that headline.</p><div class="grid2" id="g_watch"></div><div class="dfoot"><p class="status" id="s_watch">0 / 4</p></div></div></section>
+<hr class="rule"><section class="band" id="watch"><div class="wrap room"><p class="tag">05 · Video · about 15 min, video 4 min</p><h2>Four years later: did she win?</h2>
+<p>In February 2023 Channel 4 News returned to the story, as a documentary about Goldin’s campaign, <i>All the Beauty and the Bloodshed</i>, was up for a Bafta. The report deals with addiction.</p>
+<h3 class="wsub">Watch twice</h3>
+<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/ZQ1-nxJrplY" title="Nan Goldin: The woman who took on Big Pharma and won, Channel 4 News" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p class="srcline">Channel 4 News, 16 February 2023. If the video does not play here, <a href="https://www.youtube.com/watch?v=ZQ1-nxJrplY" target="_blank" rel="noopener">watch it on YouTube</a>.</p>
+<p><b>First time:</b> no notes. Then say in one sentence what the report wants you to think of Goldin. <b>Second time:</b> sort what you hear. Note key words, not full sentences.</p>
+<div class="vnotes"><label>Goldin says<small>Her own claims, feelings and memories.</small><textarea placeholder="She says that…"></textarea></label><label>The reporter says<small>What is stated as fact, and what is attributed to someone?</small><textarea placeholder="According to the report…"></textarea></label><label>Evidence for “won”<small>What exactly has changed, and who tells you so?</small><textarea placeholder="The report shows that…"></textarea></label></div>
+<h3 class="wsub">After you watch: discuss</h3><div class="qgrid"><article class="qcard"><span class="qnum">01</span><p class="qtext">Does the report prove the word “won”? What would count as winning here?</p><button class="reveal" data-target="vp1">Useful phrase</button><p class="phrase" id="vp1">“It depends how you define winning: she changed who museums take money from, but…”</p></article><article class="qcard"><span class="qnum">02</span><p class="qtext">Whose voice is missing from the report? What would they object to?</p><button class="reveal" data-target="vp2">Useful phrase</button><p class="phrase" id="vp2">“The report would have been fairer if it had included…”</p></article><article class="qcard"><span class="qnum">03</span><p class="qtext">What does the video version of the story give you that the 2019 news text could not?</p><button class="reveal" data-target="vp3">Useful phrase</button><p class="phrase" id="vp3">“Reading it, I understood the dispute; watching it, I noticed…”</p></article></div></div></section>
+<hr class="rule"><section class="band" id="after"><div class="wrap room"><p class="tag">06 · Word choice · 8 pairs of near-synonyms</p><h2>Which word does the job?</h2><div class="grid2" id="g_prec"></div><div class="dfoot"><p class="status" id="s_prec">0 / 8</p></div></div></section>
+<hr class="rule"><section class="band" id="write"><div class="wrap room"><p class="tag">07 · Write · one headline</p><h2>Now rewrite the headline</h2><p>Write a neutral headline for the same report, in no more than 14 words. No fighting verbs, no winner, nothing you cannot attribute.</p>
+<input class="vhead" type="text" aria-label="Your neutral headline" placeholder="Your headline"><div class="model" style="margin-top:0"><button class="btn" id="vBtn">Two possible answers</button><p class="phrase" id="vAns">“Nan Goldin on her campaign against Sackler funding in museums”<br>“Artist Nan Goldin discusses addiction, activism and the Sackler name”</p></div>
+<p class="coda">A headline is allowed to choose a side. A reader should notice when it does. <span id="scoreLine" style="margin-left:12px;font-weight:600;color:var(--ink)">Running score 0 / 0</span></p></div></section>
+<script>
+(function(){var D={"gloss": {"Nan Goldin": "American photographer and activist, known for her diary-like photographs of friends and lovers.", "boycott": "To refuse to take part in something, or to buy or use something, as a protest.", "donation": "Money or a gift given to an organisation, usually to support it.", "retrospective": "An exhibition that shows the whole development of an artist’s work over many years.", "activist group": "A group that campaigns publicly for social or political change.", "staged protests": "Organised protests: stage here means to organise and carry out a public event.", "lawsuits": "Cases brought to a court by one side against another.", "accused of": "Said to have done something wrong, but not proved. Followed by -ing: accused of concealing.", "concealing": "Hiding something so that others do not find out.", "vigorously denies": "Says very strongly that something is not true.", "transformation project": "A large building or renovation project that changes how a place looks or works.", "jointly agreed": "Decided together. The phrase names no single person as responsible.", "test case": "A case that sets an example for how similar cases will be treated later.", "distance themselves": "Make clear that you are not connected with someone or something."}, "lexB": [["to accept", "a donation"], ["to decline", "an invitation"], ["to withdraw", "the offer"], ["to face", "lawsuits"], ["to stage", "a protest"], ["to issue", "a statement"], ["to distance oneself", "from a donor"], ["to hold", "someone to account"]], "watch": [{"s": "To take on Big Pharma means to…", "o": ["work for it", "challenge it", "accept its money"], "ok": 1, "note": "Take on + an opponent = to challenge someone powerful. Take on + work or staff means something else: to accept it, or to hire them."}, {"s": "“Big Pharma” is…", "o": ["the name of a company", "a neutral term for medicine", "a critical name for large drug companies as a group"], "ok": 2, "note": "Compare Big Tobacco, Big Tech. The phrase already carries an opinion, so in an essay write “the pharmaceutical industry”."}, {"s": "The video’s description says Goldin “declared war on” the Sackler family. In neutral English:", "o": ["She campaigned publicly against them", "She took them to court", "She threatened them"], "ok": 0, "note": "A war metaphor for a protest campaign. It sounds dramatic and tells you nothing about what she actually did."}, {"s": "“…and won.” Whose judgement is this?", "o": ["A court’s", "The headline writer’s", "The Sackler family’s"], "ok": 1, "note": "Nobody is quoted. It is the channel’s own conclusion, so listen for the evidence behind it."}], "prec": [{"s": "The family ___ the allegations — they say they are untrue.", "o": ["refuses", "denies"], "ok": 1, "note": "You deny a claim; you refuse an offer. “Refuses the allegations” is a common slip."}, {"s": "The newspaper reported that the company ___ misled doctors.", "o": ["allegedly", "apparently"], "ok": 0, "note": "Allegedly = someone claims it, unproven. Apparently = it seems so — the wrong kind of hedge for a legal claim."}, {"s": "They are ___ of concealing the risks.", "o": ["blamed", "accused"], "ok": 1, "note": "Accused of + -ing. You are blamed for something, not “blamed of”."}, {"s": "The donation was ___ before it was made.", "o": ["withdrawn", "retracted"], "ok": 0, "note": "Money and offers are withdrawn; statements are retracted."}, {"s": "Taking the money would make the gallery ___ in the harm.", "o": ["compliant", "complicit"], "ok": 1, "note": "Complicit = involved in wrongdoing. Compliant = obedient to rules. One letter, opposite implications."}, {"s": "The trustees had a ___ of interest: the donor sat on their board.", "o": ["conflict", "clash"], "ok": 0, "note": "A conflict of interest is the fixed term. “Clash” is for schedules and colours."}, {"s": "She ___ to take part unless the gift was refused.", "o": ["warned", "threatened"], "ok": 1, "note": "Threaten to do + infinitive. Warn needs an object: “warned them that…”."}, {"s": "The family ___ the claims but did not admit wrongdoing.", "o": ["settled", "solved"], "ok": 0, "note": "To settle a case = to end it by agreement, usually with money and no admission. The precise word matters here."}], "gist": [{"s": "What did Goldin threaten to do?", "o": ["Sue the gallery", "Picket the gallery’s entrance", "Refuse a retrospective if the gallery took Sackler money"], "ok": 2, "note": "The threat was to withdraw her own work — which is the only thing an artist controls."}, {"s": "What was the gallery planning to do with the money?", "o": ["Pay off existing debts", "Help fund a £35.5m transformation", "Buy new acquisitions"], "ok": 1, "note": "£1m of £35.5m — small in proportion, large in symbolism."}, {"s": "How did it end?", "o": ["The trust withdrew; both sides said they had jointly agreed not to proceed", "The gallery accepted the money and Goldin cancelled the show", "The gallery refused the money and criticised the family"], "ok": 0, "note": "Nobody lost face in public. That is what “jointly agreed” is for."}, {"s": "What did the family say about the allegations?", "o": ["They admitted them", "They said nothing", "They vigorously denied them"], "ok": 2, "note": "An essay that turns “accused of” into “guilty of” is no longer reporting."}], "pairs": [["boycott", "To refuse to take part in something, or to buy or use something, as a protest."], ["donation", "Money or a gift given to an organisation, usually to support it."], ["retrospective", "An exhibition that shows the whole development of an artist’s work over many years."], ["activist group", "A group that campaigns publicly for social or political change."], ["staged protests", "Organised protests: stage here means to organise and carry out a public event."], ["lawsuits", "Cases brought to a court by one side against another."], ["accused of", "Said to have done something wrong, but not proved. Followed by -ing: accused of concealing."], ["concealing", "Hiding something so that others do not find out."]], "recall": [["boycott", "To refuse to take part in something, or to buy or use something, as a protest."], ["donation", "Money or a gift given to an organisation, usually to support it."], ["accused of", "Said to have done something wrong, but not proved. Followed by -ing: accused of concealing."], ["vigorously denies", "Says very strongly that something is not true."], ["jointly agreed", "Decided together. The phrase names no single person as responsible."], ["distance themselves", "Make clear that you are not connected with someone or something."]]};var stats={ok:0,done:0};
+function score(){document.getElementById('scoreLine').textContent='Running score '+stats.ok+' / '+stats.done}
+var rg=document.getElementById('recallGrid');D.recall.forEach(function(r,i){var a=document.createElement('article');a.className='qcard';a.innerHTML='<span class="qnum">0'+(i+1)+'</span><p class="qtext"></p><button class="reveal" data-target="rc'+i+'">Check</button><p class="phrase" id="rc'+i+'"></p>';a.querySelector('.qtext').textContent=r[0];a.querySelector('.phrase').textContent=r[1];rg.appendChild(a)});
+document.querySelectorAll('.reveal').forEach(function(b){b.addEventListener('click',function(){var p=document.getElementById(b.dataset.target);p.classList.toggle('open');b.textContent=p.classList.contains('open')?'Hide':(b.dataset.target.indexOf('rc')===0?'Check':'Useful phrase')})});
+['watch','prec'].forEach(function(id){var items=D[id],host=document.getElementById('g_'+id),n=0;
+items.forEach(function(it){var c=document.createElement('div');c.className='gcell';c.innerHTML='<p class="gs">'+it.s+'</p><div class="chips"></div><p class="note">'+it.note+'</p>';var ch=c.querySelector('.chips');
+it.o.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.textContent=t;b.dataset.ok=i===it.ok?'1':'0';ch.appendChild(b)});host.appendChild(c)});
+host.addEventListener('click',function(e){var b=e.target.closest('.chips button');if(!b||b.disabled)return;var box=b.parentNode;var ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'no');if(!ok)box.querySelectorAll('button').forEach(function(x){if(x.dataset.ok==='1')x.classList.add('ok')});box.querySelectorAll('button').forEach(function(x){x.disabled=true});box.parentNode.classList.add('shown');stats.done++;if(ok){stats.ok++;n++}score();document.getElementById('s_'+id).textContent=(host.querySelectorAll('.chips button.ok:not(.no)').length&&n)+' / '+items.length})});
+function matcher(L,R,S,pairs,order){var l=document.getElementById(L),r=document.getElementById(R);pairs.forEach(function(p,i){var a=document.createElement('button');a.className='tile';a.type='button';a.textContent=p[0];a.dataset.pair=i;l.appendChild(a)});order.forEach(function(i){var b=document.createElement('button');b.className='tile';b.type='button';b.textContent=pairs[i][1];b.dataset.pair=i;r.appendChild(b)});
+var sel=null,m=0;document.querySelectorAll('#'+L+' .tile,#'+R+' .tile').forEach(function(t){t.addEventListener('click',function(){if(t.classList.contains('done'))return;if(!sel){sel=t;t.classList.add('sel');return}if(sel===t){t.classList.remove('sel');sel=null;return}if(sel.parentNode===t.parentNode){sel.classList.remove('sel');sel=t;t.classList.add('sel');return}
+if(sel.dataset.pair===t.dataset.pair){[sel,t].forEach(function(x){x.classList.remove('sel');x.classList.add('done')});m++;sel=null;stats.done++;stats.ok++;score();document.getElementById(S).textContent=m+' / '+pairs.length+' matched'}else{var a=sel;[a,t].forEach(function(x){x.classList.add('no')});sel=null;stats.done++;score();setTimeout(function(){[a,t].forEach(function(x){x.classList.remove('no','sel')})},600)}})})}
+matcher('pm_l','pm_r','pm_s',D.pairs,[5,2,7,0,3,6,1,4]);matcher('lb_l','lb_r','lb_s',D.lexB,[3,6,1,4,0,7,2,5]);
+var vb=document.getElementById('vBtn');vb.addEventListener('click',function(){var o=document.getElementById('vAns').classList.toggle('open');vb.textContent=o?'Hide answers':'Two possible answers'});
+})();
+</script>
+</body>
+</html>
