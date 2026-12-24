@@ -173,9 +173,9 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
 #score{font-weight:600}
 </style>
 <section class="band" id="practice"><div class="wrap room">
-  <span class="tag">B2 · 10 minutes</span>
-  <h2>Practice: complete the labels</h2>
-  <p>Fill each gap with a word from the bank. These sentences are taken from the exhibition.</p>
+  <span class="tag">B1+ · 10 minutes</span>
+  <h2>Practice: use the verbs</h2>
+  <p>Fill each gap with the correct form of a verb from the bank. The tense is in brackets. These sentences are taken from the exhibition labels.</p>
   <div class="bank" id="bank"></div>
   <ol class="ex-list" id="gaps"></ol>
   <div class="row"><button class="solid" id="check">Check answers</button><button class="reveal" id="show">Show answers</button><span id="score" aria-live="polite"></span></div>
@@ -245,19 +245,17 @@ const mats=[
  ["Textiles and interiors","embroidery on silk<span class='fr'>*</span>, textile art, oak lectern, woodwork, partitions, openwork motif, sgraffito"]
 ];
 const gaps=[
- ["Faced with this changing world, many artists focused on dreams, creating imaginary universes"," by the unconscious and fantasy.","fuelled"],
- ["Some works emphasized introspection, like Khnopff's women, closed off within their inner selves, while others explored more"," atmospheres.","macabre"],
- ["Her holy women are shown discovering the open tomb, presented in a minimalist composition"," by a limited colour palette.","underpinned"],
- ["Each canvas, characterized by a deliberate archaism and"," craftsmanship, evokes Early Netherlandish painting.","meticulous"],
- ["Belgian painter Alix d'Anethan's works can be"," within the legacy of Pierre Puvis de Chavannes.","situated"],
- ["They can be seen carrying elephants' tusks, thus"," to the large-scale pillaging of Congolese resources.","attesting"]
+ ["In this work, Ensor"," himself painting in his studio.","depicts","present"],
+ ["Khnopff"," this bust in 1898.","exhibited","past"],
+ ["Belgium"," profound transformations.","underwent","past"],
+ ["Béthune"," Wolfers to create a majestic oak lectern.","commissioned","past"]
 ];
+const bankWords=["commission","depict","exhibit","undergo"];
 const box=(d)=>d.map(([h,items])=>`<div class="grp"><h4>${h}</h4><ul>${items.map(([w,g,e])=>`<li><span class="w">${w}</span> <span class="gl">= ${g}</span><span class="ex">${e}</span></li>`).join('')}</ul></div>`).join('');
 document.getElementById('verbGroups').innerHTML=box(verbs);
 document.getElementById('mats').innerHTML=mats.map(([h])=>`<div class="mat"><h4>${h}</h4></div>`).join('');
-const shuffled=gaps.map(g=>g[2]).sort();
-document.getElementById('bank').innerHTML=shuffled.map(w=>`<span>${w}</span>`).join('');
-document.getElementById('gaps').innerHTML=gaps.map(([a,b],i)=>`<li>${a} <input id="g${i}" aria-label="Gap ${i+1}" autocomplete="off" spellcheck="false">${b}</li>`).join('');
+document.getElementById('bank').innerHTML=bankWords.map(w=>`<span>${w}</span>`).join('');
+document.getElementById('gaps').innerHTML=gaps.map(([a,b],i)=>`<li>${a} <input id="g${i}" aria-label="Gap ${i+1}" autocomplete="off" spellcheck="false">${b} <span class="tag">(${gaps[i][3]})</span></li>`).join('');
 const inputs=gaps.map((g,i)=>document.getElementById('g'+i));
 document.getElementById('check').addEventListener('click',()=>{
   let n=0;inputs.forEach((el,i)=>{const ok=el.value.trim().toLowerCase()===gaps[i][2];el.classList.toggle('ok',ok);el.classList.toggle('no',!ok&&el.value.trim()!=='');if(ok)n++;});
