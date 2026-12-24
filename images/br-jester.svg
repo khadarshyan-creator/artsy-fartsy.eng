@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" role="img" aria-label="A cheerful jester in a three-pointed hat with bells, one hand on his hip and one arm raised">
+  <defs>
+    <clipPath id="tunic"><path d="M92 152 L148 152 L160 222 L80 222 Z"/></clipPath>
+    <pattern id="dia" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M12 2 L22 12 L12 22 L2 12 Z" fill="none" stroke="#faf9f6" stroke-width="1.6" opacity=".55"/>
+    </pattern>
+  </defs>
+  <g stroke="#3b2a35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- shadow -->
+    <ellipse cx="116" cy="306" rx="70" ry="7" fill="#3b2a35" stroke="none" opacity=".12"/>
+
+    <!-- legs -->
+    <path d="M100 236 L98 288 L116 288 L118 236 Z" fill="#b0245f"/>
+    <path d="M124 236 L126 288 L144 288 L142 236 Z" fill="#51477a"/>
+    <!-- shoes with curled toes and bells -->
+    <path d="M98 286 C84 286 72 292 62 288 C56 286 54 278 58 274 C60 282 70 282 80 280 C90 278 98 274 106 276 L116 280 L116 292 C108 298 98 298 94 296 Z" fill="#8b8753"/>
+    <circle cx="57" cy="272" r="5.5" fill="#e8c35a"/>
+    <path d="M144 286 C158 286 170 292 180 288 C186 286 188 278 184 274 C182 282 172 282 162 280 C152 278 144 274 136 276 L126 280 L126 292 C134 298 144 298 148 296 Z" fill="#8b8753"/>
+    <circle cx="185" cy="272" r="5.5" fill="#e8c35a"/>
+
+    <!-- right arm raised (ta-da) -->
+    <path d="M146 166 Q184 172 190 128" fill="none" stroke="#3b2a35" stroke-width="17"/>
+    <path d="M146 166 Q184 172 190 128" fill="none" stroke="#b0245f" stroke-width="11"/>
+    <circle cx="190" cy="122" r="9" fill="#f3dcc4"/>
+    <!-- left arm on hip -->
+    <path d="M94 166 Q56 188 88 210" fill="none" stroke="#3b2a35" stroke-width="17"/>
+    <path d="M94 166 Q56 188 88 210" fill="none" stroke="#51477a" stroke-width="11"/>
+    <circle cx="90" cy="211" r="8.5" fill="#f3dcc4"/>
+
+    <!-- tunic -->
+    <g clip-path="url(#tunic)" stroke="none">
+      <rect x="70" y="150" width="50" height="80" fill="#51477a"/>
+      <rect x="120" y="150" width="50" height="80" fill="#b0245f"/>
+      <rect x="70" y="150" width="100" height="80" fill="url(#dia)"/>
+    </g>
+    <path d="M92 152 L148 152 L160 222 L80 222 Z" fill="none"/>
+    <rect x="86" y="204" width="68" height="9" rx="2" fill="#3b2a35"/>
+    <rect x="112" y="202" width="16" height="13" rx="2" fill="#e8c35a"/>
+    <!-- zigzag hem -->
+    <path d="M80 222 L92 242 L104 222 L116 242 L128 222 L140 242 L152 222 L160 222 L160 220 L80 220 Z" fill="#8b8753"/>
+
+    <!-- collar -->
+    <polygon points="84,136 84,144 96,162 108,144 120,162 132,144 144,162 156,144 156,136" fill="#faf9f6"/>
+
+    <!-- head -->
+    <circle cx="120" cy="108" r="30" fill="#f3dcc4"/>
+    <circle cx="109" cy="106" r="3.2" fill="#3b2a35" stroke="none"/>
+    <circle cx="131" cy="106" r="3.2" fill="#3b2a35" stroke="none"/>
+    <circle cx="100" cy="117" r="6" fill="#e07a9a" stroke="none" opacity=".6"/>
+    <circle cx="140" cy="117" r="6" fill="#e07a9a" stroke="none" opacity=".6"/>
+    <circle cx="120" cy="115" r="3.6" fill="#b0245f" stroke-width="2"/>
+    <path d="M106 123 Q120 137 134 123" fill="none"/>
+    <path d="M103 97 Q109 93 115 96 M125 96 Q131 93 137 97" fill="none" stroke-width="2.2"/>
+
+    <!-- hat: three horns -->
+    <path d="M84 84 C68 46 42 34 20 54 C46 54 82 58 112 70 Z" fill="#51477a"/>
+    <path d="M156 84 C172 46 198 34 220 54 C194 54 158 58 128 70 Z" fill="#b0245f"/>
+    <path d="M104 72 C98 40 108 16 138 10 C134 32 138 52 138 72 Z" fill="#8b8753"/>
+    <rect x="82" y="74" width="76" height="14" rx="6" fill="#faf9f6"/>
+    <circle cx="20" cy="55" r="6" fill="#e8c35a"/>
+    <circle cx="220" cy="55" r="6" fill="#e8c35a"/>
+    <circle cx="139" cy="9" r="6" fill="#e8c35a"/>
+  </g>
+</svg>
