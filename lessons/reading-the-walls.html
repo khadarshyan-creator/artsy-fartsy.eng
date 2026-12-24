@@ -56,7 +56,7 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
     <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Vocabulary</span><span class="chip">Grammar</span><span class="chip">Speaking</span></div>
   </div>
   <nav class="toc" aria-label="Lesson parts">
-    <a href="#warmup">Warm-up: plain language</a><a href="#story">The story</a><a href="#verbs">Verbs curators love</a><a href="#materials">Materials</a><a href="#grammar">Grammar</a><a href="#practice">Practice</a><a href="#talk">Let's talk</a>
+    <a href="#warmup">Warm-up: plain language</a><a href="#story">The story</a><a href="#verbs">Verbs curators love</a><a href="#materials">Materials</a><a href="#grammar">Grammar</a><a href="#practice">Practice</a><a href="#talk">Let's talk</a><a href="#homework">Homework</a>
   </nav>
 </div></header>
 
@@ -231,6 +231,19 @@ footer{font-size:15.5px;color:var(--soft)}
 </div></section>
 
 <hr class="rule">
+<section class="band" id="homework"><div class="wrap room">
+  <span class="tag">B1+ · homework</span>
+  <h2>Homework: read the opening text</h2>
+  <p>This is the text at the entrance of the exhibition. Read it at home, then answer the three questions. Use a dictionary only for words that stop you from understanding the main idea.</p>
+  <figure style="margin:0;max-width:560px"><img src="../images/br-opening-text.jpg" alt="The opening wall text of the exhibition, titled Brussels and the Arts" style="display:block;width:100%;height:auto"><figcaption style="font-size:15px;color:var(--soft);margin-top:8px">The opening wall text of the exhibition: <i>Brussels and the Arts</i></figcaption></figure>
+  <ol>
+    <li>Which three art associations does the text name?</li>
+    <li>How many works did the official salons show, and how many did the new associations show?</li>
+    <li>Which two people supported the associations, and what special place did they give to music?</li>
+  </ol>
+  <div><button class="reveal" data-t="hw">Show the answers</button><div class="answer" id="hw"><ol><li>La Libre Esthétique, Pour l'Art and Le Sillon.</li><li>The official salons showed almost a thousand works. The new associations showed around one hundred.</li><li>Octave Maus and Edmond Picard. They gave music a special place by organizing concerts.</li></ol></div></div>
+</div></section>
+<hr class="rule">
 <footer class="band"><div class="wrap">Lesson by Daria Khadyshyan · English for the artsy-fartsy · Quotations from the exhibition's English wall labels, used for teaching.</div></footer>
 
 <script>
@@ -269,7 +282,7 @@ document.getElementById('check').addEventListener('click',()=>{
   document.getElementById('score').textContent=`${n} of ${gaps.length} correct`;
 });
 document.getElementById('show').addEventListener('click',()=>{inputs.forEach((el,i)=>{el.value=gaps[i][2];el.classList.add('ok');el.classList.remove('no');});document.getElementById('score').textContent='';});
-document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':({sphinx:'Show the answer',rel:'Show a possible answer'}[b.dataset.t]||'Fix it');}));
+document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':({sphinx:'Show the answer',rel:'Show a possible answer',hw:'Show the answers'}[b.dataset.t]||'Fix it');}));
 }
 </script>
 </body>
