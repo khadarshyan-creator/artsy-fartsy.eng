@@ -117,15 +117,15 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
 
 <style>
 .mats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:0;border-top:1px solid var(--ink)}
-.mat{padding:16px 18px 18px 0;border-bottom:1px solid var(--line)}
-.mat h4{font-family:"Bebas Neue";font-weight:400;font-size:24px;margin:0 0 6px}
+.mat{padding:18px 18px 16px 0;border-bottom:1px solid var(--line)}
+.mat h4{font-family:"Bebas Neue";font-weight:400;font-size:30px;margin:0}
 .mat p{margin:0;font-size:15.5px}
 .fr{color:var(--acc);font-weight:600}
 </style>
 <section class="band" id="materials"><div class="wrap room">
-  <span class="tag">B2 · 10 minutes</span>
+  <span class="tag">B1 · 5 minutes</span>
   <h2>Materials and media</h2>
-  <p>The line under a label's title tells you what a work is made of. Words marked <span class="fr">*</span> appeared only on the French labels, so the English here is a translation.</p>
+  <p>The line under a label's title tells you what a work is made of. In this exhibition you will meet six kinds of media.</p>
   <div class="mats" id="mats"></div>
   <p><b>False friend:</b> one label says a design was "created from cartoons (drawings)". In art history a <i>cartoon</i> is a full-size preparatory drawing for embroidery, tapestry or fresco. It has nothing to do with comics.</p>
 </div></section>
@@ -249,7 +249,7 @@ const gaps=[
 ];
 const box=(d)=>d.map(([h,items])=>`<div class="grp"><h4>${h}</h4><ul>${items.map(([w,g,e])=>`<li><span class="w">${w}</span> <span class="gl">= ${g}</span><span class="ex">${e}</span></li>`).join('')}</ul></div>`).join('');
 document.getElementById('verbGroups').innerHTML=box(verbs);
-document.getElementById('mats').innerHTML=mats.map(([h,t])=>`<div class="mat"><h4>${h}</h4><p>${t}</p></div>`).join('');
+document.getElementById('mats').innerHTML=mats.map(([h])=>`<div class="mat"><h4>${h}</h4></div>`).join('');
 const shuffled=gaps.map(g=>g[2]).sort();
 document.getElementById('bank').innerHTML=shuffled.map(w=>`<span>${w}</span>`).join('');
 document.getElementById('gaps').innerHTML=gaps.map(([a,b],i)=>`<li>${a} <input id="g${i}" aria-label="Gap ${i+1}" autocomplete="off" spellcheck="false">${b}</li>`).join('');
