@@ -102,13 +102,13 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
 .grp ul{list-style:none;margin:0;padding:0}
 .grp li{border-top:1px solid var(--line);padding:9px 0}
 .grp li:first-child{border-top:0}
-.w{font-weight:600}.ex{display:block;color:var(--soft);font-size:15px}
+.w{font-weight:600}.gl{color:var(--acc);font-size:15px;font-weight:500}.ex{display:block;color:var(--soft);font-size:15px}
 .ex em{color:var(--ink);font-style:normal;background:linear-gradient(transparent 62%,rgba(139,135,83,.28) 0)}
 </style>
 <section class="band" id="verbs"><div class="wrap room">
-  <span class="tag">B2 · 20 minutes</span>
+  <span class="tag">B1+ · 15 minutes</span>
   <h2>Verbs curators love</h2>
-  <p>Wall texts rarely say an artist "painted" or "showed" something. Here are the verbs they use instead, each with its sentence from a label.</p>
+  <p>Even in the plain, friendly labels there are words that curators just love. They rarely write that an artist "painted" or "showed" something. Study these ten verbs and you will start to notice them on every wall. The sentences are simplified from the labels.</p>
   <div class="groups" id="verbGroups"></div>
 </div></section>
 
@@ -225,11 +225,11 @@ footer{font-size:14px;color:var(--soft)}
 {
 const esc=s=>s;
 const verbs=[
- ["Showing and representing",[["depict","Ensor <em>depicts himself</em> painting in his studio."],["portray","this theme <em>portrays</em> the Danish prince's beloved"],["evoke","each canvas <em>evokes</em> the Naturalism of Early Netherlandish painting"],["embody","the countryside, which <em>embodied</em> an ideal of simplicity"],["allude to","the trio of figures implicitly <em>allude to</em> the Fates"]]],
- ["Sources and influence",[["draw on","<em>Drawing on</em> esoteric journals…"],["revisit","<em>Revisiting</em> a classic New Testament subject…"],["immortalize","already <em>immortalized</em> by John Everett Millais"],["take inspiration from","The Four Seasons <em>takes inspiration from</em> the traditional allegorical link…"]]],
- ["Change and development",[["undergo","Belgium <em>underwent</em> profound transformations"],["take on","this quest <em>took on</em> varied forms"],["break away from","his figures <em>broke away from</em> Classicism"],["distance itself from","this infernal scene <em>distances itself from</em> European tradition"],["forge a new path","all these artists wanted <em>to forge a new path</em> for art"]]],
- ["Effect and atmosphere",[["heighten","a dimension <em>heightened</em> by subtle touches of polychromy"],["underpin","<em>underpinned</em> by a limited colour palette"],["haunt","her distinctive profile <em>haunts</em> his world"],["elude","this young woman <em>eludes</em> our gaze"],["conceal","whose caresses <em>conceal</em> terrifying claws"]]],
- ["The art world",[["exhibit","Khnopff <em>exhibited</em> this bust in 1898"],["commission","Béthune <em>commissioned</em> Wolfers to create a majestic oak lectern"],["vie with","works on paper <em>vied with</em> paintings"],["make a name for oneself","Brussels soon <em>made a name for itself</em>"]]]
+ ["Showing",[["depict","show something in a picture","Ensor <em>depicts himself</em> painting in his studio."],["evoke","make you think of something","Each painting <em>evokes</em> old Flemish art."]]],
+ ["Where ideas come from",[["draw on","use something as a source","The artist <em>draws on</em> old magazines."],["take inspiration from","get ideas from","This work <em>takes inspiration from</em> the four seasons."]]],
+ ["Change",[["undergo","go through a big change","Belgium <em>underwent</em> big changes."],["break away from","leave an old style behind","His figures <em>broke away from</em> classical art."]]],
+ ["Mood and effect",[["conceal","hide","Soft caresses <em>conceal</em> sharp claws."],["haunt","keep coming back in your mind","Her face <em>haunts</em> his work."]]],
+ ["The art world",[["exhibit","show in a gallery","Khnopff <em>exhibited</em> this bust in 1898."],["commission","ask an artist to make something","Béthune <em>commissioned</em> Wolfers to make a lectern."]]]
 ];
 const mats=[
  ["Painting","oil on canvas<span class='fr'>*</span>, canvas, panel, polyptych, frieze, colour palette"],
@@ -247,7 +247,7 @@ const gaps=[
  ["Belgian painter Alix d'Anethan's works can be"," within the legacy of Pierre Puvis de Chavannes.","situated"],
  ["They can be seen carrying elephants' tusks, thus"," to the large-scale pillaging of Congolese resources.","attesting"]
 ];
-const box=(d)=>d.map(([h,items])=>`<div class="grp"><h4>${h}</h4><ul>${items.map(([w,e])=>`<li><span class="w">${w}</span><span class="ex">${e}</span></li>`).join('')}</ul></div>`).join('');
+const box=(d)=>d.map(([h,items])=>`<div class="grp"><h4>${h}</h4><ul>${items.map(([w,g,e])=>`<li><span class="w">${w}</span> <span class="gl">= ${g}</span><span class="ex">${e}</span></li>`).join('')}</ul></div>`).join('');
 document.getElementById('verbGroups').innerHTML=box(verbs);
 document.getElementById('mats').innerHTML=mats.map(([h,t])=>`<div class="mat"><h4>${h}</h4><p>${t}</p></div>`).join('');
 const shuffled=gaps.map(g=>g[2]).sort();
