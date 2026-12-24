@@ -56,7 +56,7 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
     <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Vocabulary</span><span class="chip">Grammar</span><span class="chip">Speaking</span></div>
   </div>
   <nav class="toc" aria-label="Lesson parts">
-    <a href="#warmup">Warm-up: plain language</a><a href="#story">The story</a><a href="#verbs">Verbs curators love</a><a href="#materials">Materials</a><a href="#grammar">Grammar</a><a href="#practice">Practice</a><a href="#talk">Let's talk</a><a href="#jester2">Jester's question</a><a href="#homework">Homework</a>
+    <a href="#warmup">Warm-up: plain language</a><a href="#story">The story</a><a href="#verbs">Verbs curators love</a><a href="#materials">Materials</a><a href="#grammar">Grammar</a><a href="#practice">Practice</a><a href="#talk">Let's talk</a><a href="#jester2">Jester's questions</a><a href="#homework">Homework</a>
   </nav>
 </div></header>
 
@@ -243,8 +243,8 @@ footer{font-size:15.5px;color:var(--soft)}
 <hr class="rule">
 <section class="band" id="jester2"><div class="wrap room">
   <span class="tag">B1 · 10 minutes</span>
-  <h2>The jester's second question</h2>
-  <p>The jester is back. This question is on a label for children, next to a painting by Léon Frédéric (1856–1940): <i>The Four Seasons</i> (1893–94). Read it aloud, then do the tasks.</p>
+  <h2>The jester's questions</h2>
+  <p>The jester is back. This question is on a label for children, next to a painting by Léon Frédéric (1856–1940): <i>The Four Seasons</i> (1893–94). It is a polyptych: four panels, <i>Spring</i>, <i>Summer</i>, <i>Fall</i> and <i>Winter</i>, now in the Philadelphia Museum of Art. Read the question aloud, then do the tasks.</p>
   <figure class="jester"><img src="../images/br-jester-cutout.webp" alt="A jester from a medieval manuscript, pointing upward"><div class="bubble"><small>Question time!</small>"Roses, lilacs, poppies, cornflowers, twigs, ears of wheat, pears, grapes, plums, dried leaves, withered flowers, snowflakes... What do these four panels depict? Can you see the winged children amidst the multitude of nature's shapes and colours? Who could they be?"</div><figcaption>The question is from the exhibition label for children.</figcaption></figure>
   <div class="wordbox"><span class="wtag">Word in focus</span><b>cherub</b> <i>(noun)</i> = a small angel, often a baby with wings. In art, a group of cherubs is sometimes called <i>putti</i>.<span class="wex">The Four Seasons shows four <em>cherubs</em> surrounded by a lush nature.</span></div>
   <h3>Task 1: Which season?</h3>
@@ -263,6 +263,20 @@ footer{font-size:15.5px;color:var(--soft)}
   <figure class="quote" style="margin-top:26px"><p>"<i>The Four Seasons</i> shows four cherubs surrounded by a lush nature and demonstrates the shift towards idealism in Léon Frederic's work."</p><p class="tag">Label for Léon Frederic, <i>The Four Seasons: Spring, Summer, Autumn, Winter</i> (polyptych), 1893–1894, oil on canvas, Philadelphia Museum of Art</p></figure>
   <h3>Task 3: Use the verb <i>depict</i></h3>
   <p>The label says the panels <em style="font-style:normal;font-weight:600">depict</em> the seasons. Write two sentences with <i>depict</i> about another painting in the exhibition. Use the present tense: <i>This painting depicts…</i></p>
+  <h3 style="margin-top:44px">A third question: winter</h3>
+  <p>Another label for children, next to a silk embroidery by Hélène De Rudder-Du Méry (1869–1962): <i>The Four Seasons: Winter</i> (1900–1903). It is also called <i>The Four Seasons</i>, like the painting above.</p>
+  <figure class="jester"><img src="../images/br-jester-cutout.webp" alt="A jester from a medieval manuscript, pointing upward"><div class="bubble"><small>Cold outside?</small>"Look at this scene with the little girl and her grandparents. Let's snuggle up with them! The central image conveys a sense of calm and tranquillity, undisturbed by the scene unfolding below. Here, crows are shown fighting with a bird. All around, a variety of plants and animals serve to symbolize winter. Can you see the hibernating bats?"</div><figcaption>From the exhibition label for children.</figcaption></figure>
+  <div class="wordbox"><span class="wtag">Two words in focus</span><b>snuggle up</b> = get close to someone to be warm and comfortable<span style="display:block;margin-top:6px"><b>hibernate</b> = sleep through the whole winter (bats and bears do this)</span></div>
+  <h3>Questions for the jester</h3>
+  <ol>
+    <li>Who is in the central image? What mood does it create?</li>
+    <li>What is happening below the central image?</li>
+    <li>Which animals and plants symbolize winter?</li>
+    <li>The painting and the embroidery have the same title. What is the same, and what is different? Think about the material, the colours and the mood.</li>
+  </ol>
+  <div><button class="reveal" data-t="js3">Show possible answers</button><div class="answer" id="js3">
+    <ol><li>A little girl and her grandparents. The mood is calm and quiet, like a warm family evening.</li><li>Crows are fighting with a bird.</li><li>Crows, bats and different plants.</li><li>Same: both show the four seasons and use nature. Different: one is oil paint on canvas and the other is silk embroidery, so the embroidery has a soft, textured look made with thread.</li></ol>
+  </div></div>
 </div></section>
 <hr class="rule">
 <section class="band" id="homework"><div class="wrap room">
@@ -316,7 +330,7 @@ document.getElementById('check').addEventListener('click',()=>{
   document.getElementById('score').textContent=`${n} of ${gaps.length} correct`;
 });
 document.getElementById('show').addEventListener('click',()=>{inputs.forEach((el,i)=>{el.value=gaps[i][2];el.classList.add('ok');el.classList.remove('no');});document.getElementById('score').textContent='';});
-document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':({sphinx:'Show the answer',rel:'Show a possible answer',hw:'Show the answers',js2:'Show possible answers'}[b.dataset.t]||'Fix it');}));
+document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':({sphinx:'Show the answer',rel:'Show a possible answer',hw:'Show the answers',js2:'Show possible answers',js3:'Show possible answers'}[b.dataset.t]||'Fix it');}));
 }
 </script>
 </body>
