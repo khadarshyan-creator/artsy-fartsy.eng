@@ -76,6 +76,10 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
 .bubble{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:18px 22px;font-size:19px;font-weight:500;line-height:1.45}
 .bubble::before{content:"";position:absolute;left:-14px;top:70px;width:22px;height:22px;background:var(--card);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
 .bubble small{display:block;font-size:13.5px;font-weight:400;color:var(--soft);margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase}
+.wordbox{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);padding:16px 20px;max-width:68ch;margin-top:4px}
+.wordbox .wtag{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:4px}
+.wordbox b{font-size:19px}.wordbox .wex{display:block;margin-top:8px;color:var(--soft)}
+.wordbox em{font-style:normal;color:var(--ink);font-weight:600;background:linear-gradient(transparent 62%,rgba(139,135,83,.28) 0)}
 .jester figcaption{grid-column:1/-1;font-size:13.5px;color:var(--soft)}
 @media(max-width:520px){.jester{grid-template-columns:minmax(0,1fr)}.jester img{max-width:170px;margin:0 auto}.bubble::before{display:none}}
 </style>
@@ -90,6 +94,10 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
   <figure class="jester"><img src="../images/br-jester-cutout.webp" alt="A jester from a medieval manuscript: hooded cap with a donkey ear and bells, red and grey hose, curled shoes, a staff with a little head, pointing upward"><div class="bubble"><small>Riddle time!</small>"What walks on four legs in the morning, two at noon, and three in the evening?"</div><figcaption>Jester from a medieval manuscript illumination. The riddle is the one on the exhibition label.</figcaption></figure>
   <figure style="margin:28px 0 0;max-width:900px"><img src="../images/br-khnopff-caresses.jpg" alt="Fernand Khnopff, Caresses, 1896" style="display:block;width:100%;height:auto"><figcaption style="font-size:13.5px;color:var(--soft);margin-top:8px">Fernand Khnopff, <i>Caresses</i>, 1896</figcaption></figure>
   <figure class="quote" style="margin-top:22px"><p>"A leopard-woman and a young man are seen embracing in a surreal landscape. It looks like a dream."</p><p class="tag">Label for Fernand Khnopff, <i>Caresses</i></p></figure>
+  <div class="wordbox"><span class="wtag">Word in focus</span><b>embrace</b> <i>(verb)</i> = hold someone close in your arms. A more informal word is <i>hug</i>.<span class="wex">A leopard-woman and a young man are seen <em>embracing</em> in a surreal landscape.</span></div>
+  <h3>Warm-up question</h3>
+  <p>How are the riddle and the painting related?</p>
+  <div><button class="reveal" data-t="rel">Show a possible answer</button><p class="answer" id="rel">The creature in the painting is a sphinx. In the Greek myth, the Sphinx stopped travellers and asked them this riddle. Oedipus gave the right answer, and the Sphinx lost. So the young man in the painting may be Oedipus, close to the sphinx he has beaten.</p></div>
   <div><button class="reveal" data-t="sphinx">Show the answer</button><p class="answer" id="sphinx">A human being: a baby crawls, an adult walks, and an old person walks with a stick.</p></div>
 </div></section>
 
@@ -259,7 +267,7 @@ document.getElementById('check').addEventListener('click',()=>{
   document.getElementById('score').textContent=`${n} of ${gaps.length} correct`;
 });
 document.getElementById('show').addEventListener('click',()=>{inputs.forEach((el,i)=>{el.value=gaps[i][2];el.classList.add('ok');el.classList.remove('no');});document.getElementById('score').textContent='';});
-document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':(b.dataset.t==='sphinx'?'Show the answer':'Fix it');}));
+document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':({sphinx:'Show the answer',rel:'Show a possible answer'}[b.dataset.t]||'Fix it');}));
 }
 </script>
 </body>
