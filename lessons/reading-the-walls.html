@@ -56,7 +56,7 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
     <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Vocabulary</span><span class="chip">Grammar</span><span class="chip">Speaking</span></div>
   </div>
   <nav class="toc" aria-label="Lesson parts">
-    <a href="#warmup">Warm-up: plain language</a><a href="#story">The story</a><a href="#verbs">Verbs curators love</a><a href="#materials">Materials</a><a href="#grammar">Grammar</a><a href="#practice">Practice</a><a href="#talk">Let's talk</a><a href="#homework">Homework</a>
+    <a href="#warmup">Warm-up: plain language</a><a href="#story">The story</a><a href="#verbs">Verbs curators love</a><a href="#materials">Materials</a><a href="#grammar">Grammar</a><a href="#practice">Practice</a><a href="#talk">Let's talk</a><a href="#jester2">Jester's question</a><a href="#homework">Homework</a>
   </nav>
 </div></header>
 
@@ -231,6 +231,30 @@ footer{font-size:15.5px;color:var(--soft)}
 </div></section>
 
 <hr class="rule">
+<section class="band" id="jester2"><div class="wrap room">
+  <span class="tag">B1 · 10 minutes</span>
+  <h2>The jester's second question</h2>
+  <p>The jester is back. This question is on a label for children, next to a painting by Léon Frédéric (1856–1940): <i>The Four Seasons</i> (1893–94). Read it aloud, then do the tasks.</p>
+  <figure class="jester"><img src="../images/br-jester-cutout.webp" alt="A jester from a medieval manuscript, pointing upward"><div class="bubble"><small>Question time!</small>"Roses, lilacs, poppies, cornflowers, twigs, ears of wheat, pears, grapes, plums, dried leaves, withered flowers, snowflakes... What do these four panels depict? Can you see the winged children amidst the multitude of nature's shapes and colours? Who could they be?"</div><figcaption>The question is from the exhibition label for children.</figcaption></figure>
+  <div class="wordbox"><span class="wtag">Word in focus</span><b>cherub</b> <i>(noun)</i> = a small angel, often a baby with wings. In art, a group of cherubs is sometimes called <i>putti</i>.<span class="wex">The Four Seasons shows four <em>cherubs</em> surrounded by a lush nature.</span></div>
+  <h3>Task 1: Which season?</h3>
+  <p>Put each word from the label in the season it belongs to: <b>spring, summer, autumn, winter</b>. Some words can go in two seasons. Explain your choice.</p>
+  <p><i>roses · lilacs · poppies · cornflowers · twigs · ears of wheat · pears · grapes · plums · dried leaves · withered flowers · snowflakes</i></p>
+  <h3>Task 2: Answer the jester</h3>
+  <ol>
+    <li>What do the four panels depict?</li>
+    <li>Who are the winged children?</li>
+    <li>Why do you think the painter put children, not adults, in the seasons?</li>
+  </ol>
+  <div><button class="reveal" data-t="js2">Show possible answers</button><div class="answer" id="js2">
+    <p><b>Task 1.</b> Spring: lilacs. Summer: roses, poppies, cornflowers, ears of wheat. Autumn: pears, grapes, plums, dried leaves. Winter: twigs, withered flowers, snowflakes.</p>
+    <p><b>Task 2.</b> 1. The four seasons: spring, summer, autumn and winter. 2. They are cherubs, small angels. There is one in each panel. 3. Your own opinion. For example: children are new and fresh, like nature in spring, or they make the scene feel like a dream.</p>
+  </div></div>
+  <figure class="quote" style="margin-top:26px"><p>"<i>The Four Seasons</i> shows four cherubs surrounded by a lush nature and demonstrates the shift towards idealism in Léon Frederic's work."</p><p class="tag">Label for Léon Frederic, <i>The Four Seasons: Spring, Summer, Autumn, Winter</i> (polyptych), 1893–1894, oil on canvas, Philadelphia Museum of Art</p></figure>
+  <h3>Task 3: Use the verb <i>depict</i></h3>
+  <p>The label says the panels <em style="font-style:normal;font-weight:600">depict</em> the seasons. Write two sentences with <i>depict</i> about another painting in the exhibition. Use the present tense: <i>This painting depicts…</i></p>
+</div></section>
+<hr class="rule">
 <section class="band" id="homework"><div class="wrap room">
   <span class="tag">B1+ · homework</span>
   <h2>Homework: read the opening text</h2>
@@ -282,7 +306,7 @@ document.getElementById('check').addEventListener('click',()=>{
   document.getElementById('score').textContent=`${n} of ${gaps.length} correct`;
 });
 document.getElementById('show').addEventListener('click',()=>{inputs.forEach((el,i)=>{el.value=gaps[i][2];el.classList.add('ok');el.classList.remove('no');});document.getElementById('score').textContent='';});
-document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':({sphinx:'Show the answer',rel:'Show a possible answer',hw:'Show the answers'}[b.dataset.t]||'Fix it');}));
+document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':({sphinx:'Show the answer',rel:'Show a possible answer',hw:'Show the answers',js2:'Show possible answers'}[b.dataset.t]||'Fix it');}));
 }
 </script>
 </body>
