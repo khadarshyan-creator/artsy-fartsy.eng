@@ -71,10 +71,10 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
 .reveal:hover{background:var(--ink);color:var(--bg)}
 .answer{display:none;margin-top:10px;font-weight:500}
 .answer.on{display:block}
-.jester{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:8px 22px;align-items:center;margin:0;max-width:640px}
+.jester{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:8px 22px;align-items:center;margin:0;max-width:640px}
 .jester img{display:block;width:100%;height:auto}
 .bubble{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:18px 22px;font-size:19px;font-weight:500;line-height:1.45}
-.bubble::before{content:"";position:absolute;left:-14px;top:42px;width:22px;height:22px;background:var(--card);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
+.bubble::before{content:"";position:absolute;left:-14px;top:60px;width:22px;height:22px;background:var(--card);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
 .bubble small{display:block;font-size:13.5px;font-weight:400;color:var(--soft);margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase}
 .jester figcaption{grid-column:1/-1;font-size:13.5px;color:var(--soft)}
 @media(max-width:520px){.jester{grid-template-columns:minmax(0,1fr)}.jester img{max-width:170px;margin:0 auto}.bubble::before{display:none}}
@@ -89,7 +89,7 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
   <p>Some labels in the exhibition are written for children, next to a little jester figure. They use simple, friendly English, which makes them a perfect place to start. Look at the painting and read its label above.</p>
   <h3>Answer the Sphinx</h3>
   <p>The same label ends with the creature's riddle. Read it aloud, then answer in a full sentence.</p>
-  <figure class="jester"><img src="../images/br-jester.svg" alt="A cheerful jester in a three-pointed hat with bells, one hand on his hip and one arm raised"><div class="bubble"><small>Riddle time!</small>"What walks on four legs in the morning, two at noon, and three in the evening?"</div><figcaption>Jester drawn for this lesson. The riddle is the one on the exhibition label.</figcaption></figure>
+  <figure class="jester"><img src="../images/br-jester.svg" alt="A jester in the style of a medieval manuscript: hooded cap with a donkey ear and bells, red and grey hose, curled shoes, a staff with a little head, pointing upward"><div class="bubble"><small>Riddle time!</small>"What walks on four legs in the morning, two at noon, and three in the evening?"</div><figcaption>Jester drawn for this lesson, in the style of a medieval manuscript. The riddle is the one on the exhibition label.</figcaption></figure>
   <div><button class="reveal" data-t="sphinx">Show the answer</button><p class="answer" id="sphinx">A human being: a baby crawls, an adult walks, and an old person walks with a stick.</p></div>
   <p><b>Your turn:</b> choose a painting you love and write a riddle about it in two lines. Your partner guesses the work.</p>
 </div></section>
