@@ -55,7 +55,7 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
     <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Vocabulary</span><span class="chip">Grammar</span><span class="chip">Speaking</span></div>
   </div>
   <nav class="toc" aria-label="Lesson parts">
-    <a href="#warmup">Warm-up: plain language</a><a href="#verbs">Verbs curators love</a><a href="#adjectives">Adjectives</a><a href="#materials">Materials</a><a href="#grammar">Grammar</a><a href="#practice">Practice</a><a href="#errors">Spot the mistake</a><a href="#talk">Let's talk</a>
+    <a href="#warmup">Warm-up: plain language</a><a href="#verbs">Verbs curators love</a><a href="#materials">Materials</a><a href="#grammar">Grammar</a><a href="#practice">Practice</a><a href="#errors">Spot the mistake</a><a href="#talk">Let's talk</a>
   </nav>
 </div></header>
 
@@ -71,27 +71,26 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
 .reveal:hover{background:var(--ink);color:var(--bg)}
 .answer{display:none;margin-top:10px;font-weight:500}
 .answer.on{display:block}
-.jester{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:8px 22px;align-items:center;margin:0;max-width:640px}
+.jester{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:8px 22px;align-items:center;margin:0;max-width:640px}
 .jester img{display:block;width:100%;height:auto}
 .bubble{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:18px 22px;font-size:19px;font-weight:500;line-height:1.45}
-.bubble::before{content:"";position:absolute;left:-14px;top:60px;width:22px;height:22px;background:var(--card);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
+.bubble::before{content:"";position:absolute;left:-14px;top:70px;width:22px;height:22px;background:var(--card);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
 .bubble small{display:block;font-size:13.5px;font-weight:400;color:var(--soft);margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase}
 .jester figcaption{grid-column:1/-1;font-size:13.5px;color:var(--soft)}
 @media(max-width:520px){.jester{grid-template-columns:minmax(0,1fr)}.jester img{max-width:170px;margin:0 auto}.bubble::before{display:none}}
 </style>
 <section class="band" style="padding-bottom:0"><div class="wrap room"><figure style="margin:0;max-width:900px"><img src="../images/br-exhibition-painting.jpg" alt="Symbolist painting: women in white dresses dance around a slim tree in a deep blue garden with golden leaves" style="display:block;width:100%;height:auto"><figcaption style="font-size:13.5px;color:var(--soft);margin-top:8px">A painting in the exhibition</figcaption></figure>
-<figure style="margin:22px 0 0;max-width:900px"><img src="../images/br-khnopff-caresses.jpg" alt="Fernand Khnopff, Caresses, 1896" style="display:block;width:100%;height:auto"><figcaption style="font-size:13.5px;color:var(--soft);margin-top:8px">Fernand Khnopff, <i>Caresses</i>, 1896</figcaption></figure>
-<figure class="quote" style="margin-top:22px"><p>"A leopard-woman and a young man are seen embracing in a surreal landscape. It looks like a dream."</p><p class="tag">Label for Fernand Khnopff, <i>Caresses</i></p></figure>
 </div></section>
 <section class="band" id="warmup"><div class="wrap room">
   <span class="tag">B1 · 15 minutes</span>
   <h2>Warm-up: plain language</h2>
-  <p>Some labels in the exhibition are written for children, next to a little jester figure. They use simple, friendly English, which makes them a perfect place to start. Look at the painting and read its label above.</p>
+  <p>Some labels in the exhibition are written for children, next to a little jester figure. They use simple, friendly English, which makes them a perfect place to start. Look at the painting above.</p>
   <h3>Answer the Sphinx</h3>
-  <p>The same label ends with the creature's riddle. Read it aloud, then answer in a full sentence.</p>
-  <figure class="jester"><img src="../images/br-jester.svg" alt="A jester in the style of a medieval manuscript: hooded cap with a donkey ear and bells, red and grey hose, curled shoes, a staff with a little head, pointing upward"><div class="bubble"><small>Riddle time!</small>"What walks on four legs in the morning, two at noon, and three in the evening?"</div><figcaption>Jester drawn for this lesson, in the style of a medieval manuscript. The riddle is the one on the exhibition label.</figcaption></figure>
+  <p>The jester asks the riddle from the label of the painting below. Read it aloud, then answer in a full sentence.</p>
+  <figure class="jester"><img src="../images/br-jester-cutout.webp" alt="A jester from a medieval manuscript: hooded cap with a donkey ear and bells, red and grey hose, curled shoes, a staff with a little head, pointing upward"><div class="bubble"><small>Riddle time!</small>"What walks on four legs in the morning, two at noon, and three in the evening?"</div><figcaption>Jester from a medieval manuscript illumination. The riddle is the one on the exhibition label.</figcaption></figure>
+  <figure style="margin:28px 0 0;max-width:900px"><img src="../images/br-khnopff-caresses.jpg" alt="Fernand Khnopff, Caresses, 1896" style="display:block;width:100%;height:auto"><figcaption style="font-size:13.5px;color:var(--soft);margin-top:8px">Fernand Khnopff, <i>Caresses</i>, 1896</figcaption></figure>
+  <figure class="quote" style="margin-top:22px"><p>"A leopard-woman and a young man are seen embracing in a surreal landscape. It looks like a dream."</p><p class="tag">Label for Fernand Khnopff, <i>Caresses</i></p></figure>
   <div><button class="reveal" data-t="sphinx">Show the answer</button><p class="answer" id="sphinx">A human being: a baby crawls, an adult walks, and an old person walks with a stick.</p></div>
-  <p><b>Your turn:</b> choose a painting you love and write a riddle about it in two lines. Your partner guesses the work.</p>
 </div></section>
 
 <hr class="rule">
@@ -115,15 +114,6 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);o
 
 <hr class="rule">
 
-<div class="wrap" style="padding-top:34px;padding-bottom:34px"><figure style="margin:0 auto;max-width:440px"><img src="../images/br-ysaye-poster.jpg" alt="Henri Meunier, poster for the Ysaÿe Concerts, 1896" style="display:block;width:100%;height:auto"><figcaption style="font-size:13.5px;color:var(--soft);margin-top:8px">Henri Meunier, poster for the Ysaÿe Concerts, 1896</figcaption></figure></div>
-<section class="band" id="adjectives"><div class="wrap room">
-  <span class="tag">B2 · 10 minutes</span>
-  <h2>Adjectives for judging and describing</h2>
-  <div class="groups" id="adjGroups"></div>
-  <p><b>Collocation tip:</b> curators like an adverb in front of the adjective: <i>highly</i> skilled, <i>richly</i> ornamented, <i>somewhat</i> broad, <i>deliberately</i> archaic. Try describing one work using an adverb + adjective pair.</p>
-</div></section>
-
-<hr class="rule">
 
 <style>
 .mats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:0;border-top:1px solid var(--ink)}
@@ -241,12 +231,6 @@ const verbs=[
  ["Effect and atmosphere",[["heighten","a dimension <em>heightened</em> by subtle touches of polychromy"],["underpin","<em>underpinned</em> by a limited colour palette"],["haunt","her distinctive profile <em>haunts</em> his world"],["elude","this young woman <em>eludes</em> our gaze"],["conceal","whose caresses <em>conceal</em> terrifying claws"]]],
  ["The art world",[["exhibit","Khnopff <em>exhibited</em> this bust in 1898"],["commission","Béthune <em>commissioned</em> Wolfers to create a majestic oak lectern"],["vie with","works on paper <em>vied with</em> paintings"],["make a name for oneself","Brussels soon <em>made a name for itself</em>"]]]
 ];
-const adjs=[
- ["Quality and importance",[["meticulous","meticulous craftsmanship"],["highly skilled","highly skilled at depicting women"],["emblematic","Khnopff's most emblematic work"],["novel","this novel approach to scenography"],["remarkable","a remarkable technical mastery"]]],
- ["Calm and ideal",[["idyllic","the idyllic 'natural life'"],["bucolic / ethereal","bucolic or ethereal landscapes"],["majestic / restrained","majestic and restrained"],["dreamlike","esoteric and dreamlike paintings"]]],
- ["Dark and strange",[["enigmatic","Khnopff's enigmatic women"],["macabre","macabre atmospheres"],["morbid","a morbid quality"],["sombre / harrowing","his sombre, harrowing works"],["ambiguous","an ambiguous, quasi-seductive ideal"]]],
- ["Style and form",[["synthetic / minimalist","a synthetic, minimalist composition"],["highly stylized","depicted in a highly stylized manner"],["ascetic","adolescent, ascetic figures"],["richly ornamented","richly ornamented scenes"]]]
-];
 const mats=[
  ["Painting","oil on canvas<span class='fr'>*</span>, canvas, panel, polyptych, frieze, colour palette"],
  ["Sculpture","bronze, marble, plaster, wood, ivory, bust, base, polychromy, editions and versions"],
@@ -265,7 +249,6 @@ const gaps=[
 ];
 const box=(d)=>d.map(([h,items])=>`<div class="grp"><h4>${h}</h4><ul>${items.map(([w,e])=>`<li><span class="w">${w}</span><span class="ex">${e}</span></li>`).join('')}</ul></div>`).join('');
 document.getElementById('verbGroups').innerHTML=box(verbs);
-document.getElementById('adjGroups').innerHTML=box(adjs.map(([h,i])=>[h,i.map(([w,e])=>[w,e.replace(w.split(' / ')[0],'<em>$&</em>')])]));
 document.getElementById('mats').innerHTML=mats.map(([h,t])=>`<div class="mat"><h4>${h}</h4><p>${t}</p></div>`).join('');
 const shuffled=gaps.map(g=>g[2]).sort();
 document.getElementById('bank').innerHTML=shuffled.map(w=>`<span>${w}</span>`).join('');
