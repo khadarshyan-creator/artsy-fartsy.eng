@@ -89,6 +89,49 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 .jester figcaption{grid-column:1/-1;font-size:19px;color:var(--soft)}
 @media(max-width:520px){.jester{grid-template-columns:minmax(0,1fr)}.jester img{max-width:170px;margin:0 auto}.bubble::before{display:none}}
 </style>
+<style>/* Restored 28 Dec 2026: section styles lost in the 24 Dec restructure */
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.grp{background:var(--card);border:1px solid var(--line);padding:18px 20px}
+.grp h4{margin:0 0 10px;font-size:19px;font-weight:600;color:var(--soft)}
+.grp ul{list-style:none;margin:0;padding:0}
+.grp li{border-top:1px solid var(--line);padding:9px 0}
+.grp li:first-child{border-top:0}
+.w{font-weight:600}.gl{color:var(--acc);font-size:19px;font-weight:500}.ex{display:block;color:var(--soft);font-size:19px}
+.ex em{color:var(--ink);font-style:normal;background:linear-gradient(transparent 62%,rgba(139,135,83,.28) 0)}
+.mats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:0;border-top:1px solid var(--ink)}
+.mat{padding:18px 18px 16px 0;border-bottom:1px solid var(--line)}
+.mat h4{font-family:"Bebas Neue";font-weight:400;font-size:30px;margin:0}
+.mat p{margin:0;font-size:20px}
+.fr{color:var(--acc);font-weight:600}
+.gram{display:grid;gap:14px}
+.g{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);padding:18px 20px}
+.g h4{margin:0;font-family:"Bebas Neue";font-weight:400;font-size:26px;line-height:1}
+.g p{margin:0 0 6px}.g ul{margin:6px 0 0;padding-left:18px}.g li{margin:3px 0}
+@media(max-width:600px){.g{grid-template-columns:minmax(0,1fr)}}
+.ex-list{counter-reset:q;display:grid;gap:12px;padding:0;margin:0;list-style:none}
+.ex-list li{background:var(--card);border:1px solid var(--line);padding:14px 18px;counter-increment:q}
+.ex-list li::before{content:counter(q) ". ";font-weight:600}
+.ex-list input{font:inherit;font-size:19px;width:12em;max-width:100%;border:0;border-bottom:2px solid var(--ink);background:transparent;color:var(--ink);padding:2px 4px;margin:0 4px}
+.ex-list input.ok{border-color:var(--ok);color:var(--ok)}
+.ex-list input.no{border-color:#b3261e;color:#b3261e}
+.bank{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 2px}
+.bank span{border:1px dashed var(--soft);padding:4px 12px;border-radius:999px;font-size:19px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.solid{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 22px;min-height:44px}
+.solid:hover{background:var(--acc)}
+#score{font-weight:600}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px;margin:6px 0 10px}.gal figure{margin:0}.gal img{display:block;width:100%;height:auto}.gal figcaption{font-size:19px;margin-top:8px}.gal figcaption b{font-size:21px}.gal figcaption span{display:block;color:var(--soft);margin-top:4px}
+.talk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+.t{border-top:3px solid var(--ink);padding-top:12px}
+.t h4{margin:0 0 6px;font-weight:600}.t p{margin:0}
+.phr{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.phr span{background:var(--card);border:1px solid var(--line);padding:6px 12px;font-size:19px}
+footer{font-size:19px;color:var(--soft)}
+.plan{width:100%;border-collapse:collapse;font-size:19px}
+.plan th{text-align:left;font-weight:600;border-bottom:1px solid var(--ink);padding:8px 14px 8px 0}
+.plan td{border-bottom:1px solid var(--line);padding:10px 14px 10px 0;vertical-align:top}
+@media(max-width:600px){.plan th{display:none}.plan tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.plan td{display:block;border:0;padding:2px 0}.plan td:first-child{font-weight:600}.plan td:nth-child(3)::after{content:" min"}}
+</style>
 <section class="band" id="plan"><div class="wrap room">
   <span class="tag">Lesson plan · 90 minutes</span>
   <h2>Aims and stages</h2>
