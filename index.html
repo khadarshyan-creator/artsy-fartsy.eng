@@ -372,6 +372,27 @@ html[lang] .tri h2,html[lang] .ab h2{margin-bottom:22px}html[lang] .tri li,html[
 html[lang] h1.big:not(.hword){color:var(--violet)!important}
 html[lang] :is(.tri h2,.ab h2,.body h2,.fmt h2,.learn h2,.pay h2,.fh .ft,.row .t){color:var(--olive)}
 </style>
+<style>/* Lesson page layout: text left, picture right, numbered list below */
+.lhero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start;margin:0 0 clamp(36px,5vw,64px)}
+.lhero.solo{grid-template-columns:minmax(0,1fr)}
+html[lang] .lhero h1.big.itm{font-size:clamp(42px,6vw,88px);margin:0;overflow-wrap:break-word}
+html[lang] .lhero .itmtags{margin:30px 0 0!important}.lhero .tags i{border-radius:99px;border-color:#d3cbee;background:#d3cbee;padding:7px 15px}
+.lhero .tags i.free{background:var(--olive);border-color:var(--olive)}.lhero .tags i.subs{background:var(--violet);border-color:var(--violet)}
+.lhero .lsum{font-size:var(--ld);line-height:1.55;font-weight:500;margin:30px 0 0;max-width:30em}
+html[lang] .lhero .start{margin:36px 0 0}
+.lpics{display:flex;gap:16px;justify-content:flex-end;align-items:flex-start}
+.lpics figure{margin:0;min-width:0}.lpics img{display:block;width:auto;max-width:100%;height:auto;max-height:540px}
+.lpics.two img{max-height:400px}
+.lpics figcaption{font-size:var(--s);line-height:1.35;color:var(--mute);margin-top:10px}
+.ltop{margin:0 0 clamp(36px,5vw,64px)}.ltop h2{font:500 var(--h2)/1.12 var(--hf);text-transform:uppercase;color:var(--olive);margin:0 0 20px}
+.ltop ol{list-style:none;margin:0;padding:0;counter-reset:l}
+.ltop li{counter-increment:l;display:grid;grid-template-columns:60px minmax(0,1fr);gap:clamp(16px,2vw,28px);align-items:center}
+.ltop li:before{content:counter(l);width:60px;height:60px;border-radius:50%;background:#d3cbee;color:var(--ink);display:grid;place-items:center;font:500 30px/1 var(--hf)}
+.ltop li>div,.ltop li>a{display:block;padding:24px 0;min-height:36px;border-bottom:1px solid var(--line);font-size:var(--b);line-height:1.6;font-weight:500;color:var(--ink);align-self:stretch;align-content:center}
+.ltop li:last-child>*{border-bottom:0}.ltop li>div:first-letter{text-transform:uppercase}
+.ltop li>a b{font-weight:500;font-size:var(--ld);color:var(--olive)}.ltop li>a:hover b{color:var(--violet)}
+@media(max-width:760px){.lhero{grid-template-columns:minmax(0,1fr)}.lpics{justify-content:flex-start}.lpics img{max-height:420px}.ltop li{grid-template-columns:46px minmax(0,1fr);gap:16px}.ltop li:before{width:46px;height:46px;font-size:24px}}
+</style>
 </head>
 <body>
 <div class="w">
@@ -760,6 +781,26 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-j],[data-t
 /* come back to the same place in a list */
 const POS={};let CUR=location.hash,LY=0;addEventListener('scroll',()=>{if(location.hash===CUR)LY=scrollY},{passive:true});
 route=()=>{const from=CUR;POS[from]=LY;CUR=location.hash;draw();const y=/^#i-/.test(from)&&/^#s-/.test(CUR)?POS[CUR]||0:0;scrollTo(0,y);LY=y};
+
+/* ---- Lesson page layout ---- */
+const LPIC={'live-01':[['images/br-interior-room.jpg','Room with Art Nouveau furniture at the Brussels 1900 exhibition','Brussels 1900 exhibition, Petit Palais, Paris']],'material-01':[['images/ab-cards.jpg','Daria Khadyshyan reading from a set of cards','']]};
+const LTOP={'live-01':['The jester’s riddle: labels written for children','Verbs curators love','Materials and media','Grammar of the wall label: the passive']};
+const pitem=item;
+item=id=>{const i=ITEMS.find(x=>x.id===id);if(!i||i.sec!=='lessons'||/Draft/.test(i.meta))return pitem(id);
+ const o={body:i.body,link:i.link,gallery:i.gallery,noPic:i.noPic,sub:i.sub};
+ let pics=LPIC[id]||(i.gallery&&i.gallery.length?i.gallery.map(([f,c])=>['images/'+f+'.jpg',c,c]):IMG[id]?[[IMG[id],i.imgAlt||'',i.imgCap||'']]:[]);
+ let b=[...i.body],li=(LTOP[id]||[]).map(x=>`<li><div>${x}</div></li>`),ht='What you’ll learn',go=i.link;
+ if(id==='goldin-series'){b=[b[0]].concat(b.slice(2));ht='Three lessons';go=ITEMS.find(x=>x.id==='lesson-01').link;
+  li=[...i.body[1].matchAll(/<a href="([^"]+)"[^>]*>[\s\S]*?<b[^>]*>([^<]+)<\/b>([\s\S]*?)<\/a>/g)].map(m=>{const d=(m[3].match(/<span>([^<]+)<\/span>\s*$/)||[])[1];return `<li><a href="${m[1]}"><b>${m[2]}</b>${d?`<br><span>${d}</span>`:''}</a></li>`})}
+ if(!pics.length){const k=b.findIndex(x=>/^<figure[\s\S]*<img/.test(x));if(k>=0){const m=b[k].match(/src="([^"]+)"/),t=(b[k].match(/alt="([^"]*)"/)||[])[1]||'',c=(b[k].match(/<figcaption>([\s\S]*?)<\/figcaption>/)||[])[1]||'';pics=[[m[1],t,c]];b.splice(k,1)}}
+ i.body=b;i.link=null;i.gallery=null;i.noPic=1;i.sub='';let h=pitem(id);Object.assign(i,o);
+ const u=(h.match(/<div class="learn">[\s\S]*?<\/div>/)||[''])[0];
+ if(u)li=[...u.matchAll(/<li>([\s\S]*?)<\/li>/g)].map(m=>`<li><div>${m[1].replace('they see','you see').replace('they are loyal','you are loyal')}</div></li>`);
+ h=h.replace(u,'');
+ const cta=i.lock?`<a class="start" href="${BOOSTY}" target="_blank" rel="noopener">Subscribe on Boosty <span>\u2197</span></a>`:go?`<a class="start" href="${go}" target="_blank" rel="noopener">Start the lesson \u2197</a>`:'';
+ const hero=`<section class="lhero${pics.length?'':' solo'}"><div><h1 class="big itm">${i.title}</h1><div class="itmtags">${tags(i)}</div>${i.sum?`<p class="lsum">${i.sum}</p>`:''}${cta}</div>${pics.length?`<div class="lpics${pics.length>1?' two':''}">${pics.map(p=>`<figure><img src="${p[0]}" alt="${p[1]}"${i.imgColor||id!=='live-01'?' style="filter:none"':''}>${p[2]?`<figcaption>${p[2]}</figcaption>`:''}</figure>`).join('')}</div>`:''}</section>`+(li.length?`<section class="ltop"><h2>${ht}</h2><ol>${li.join('')}</ol></section>`:'');
+ return h.replace(/<h1 class="big itm">[\s\S]*?<div class="itmtags">[\s\S]*?<\/div><\/div>/,()=>hero)};
+Object.assign(RU,{"Three lessons":"Три урока","The jester’s riddle: labels written for children":"Загадка шута: этикетки для детей","Verbs curators love":"Любимые глаголы кураторов","Materials and media":"Материалы и техники","Grammar of the wall label: the passive":"Грамматика музейной этикетки: пассивный залог","Brussels 1900 exhibition, Petit Palais, Paris":"Выставка «Брюссель 1900», Пти-Пале, Париж"});
 
 addEventListener('hashchange',()=>route());route();
 
