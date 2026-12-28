@@ -212,22 +212,49 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 </head>
 <body><style>.homebtn{position:fixed;top:10px;right:10px;z-index:60;font:500 18px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;color:#5a5e2e;background:rgba(255,255,255,.92);border:1px solid #5a5e2e;border-radius:999px;padding:8px 14px;text-decoration:none;box-shadow:0 1px 6px rgba(0,0,0,.08)}.homebtn:hover,.homebtn:active{background:#5a5e2e;color:#fff}@media print{.homebtn{display:none}}@media (max-width:700px){body{padding-top:40px}}</style><a class="homebtn" href="../">Home</a>
 
+<style id="frame">/* Opening card, the same in every lesson (29 Dec 2026) */
+.hero>.wrap{max-width:1280px}
+.label.onecard{max-width:none;padding:clamp(20px,3.4vw,48px)}
+.herorow{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(28px,3.4vw,48px);align-items:stretch}
+.herotext{display:flex;flex-direction:column}
+.label .herotext .who{font-size:clamp(42px,5.4vw,77px)}.herotext .who span{display:block}
+.herotext .what{text-wrap:balance}
+.herotext .bodytxt{font-size:22px;line-height:1.6;margin:0;border-left:3px solid var(--acc);padding-left:18px}
+.openq{margin-top:26px}hr+.openq{margin-top:2px}.openq .lab{margin:0 0 4px;font-size:18px;color:var(--soft)}
+.openq .q{margin:0;font-size:clamp(24px,2.3vw,30px);line-height:1.3;font-weight:600;color:var(--acc);text-wrap:balance}
+.openq .more{margin:8px 0 0;font-size:20px;line-height:1.55}
+.openq details{margin-top:12px;font-size:19px}.openq summary{cursor:pointer;color:var(--soft)}.openq details p{margin:6px 0 0;font-style:italic}
+.herotext .chips{margin-top:auto;padding-top:24px}
+.heropic{margin:0}.heropic img{display:block;width:100%;height:auto}
+.heropic figcaption{font-size:18px;color:var(--soft);margin-top:8px}
+.hero .objs{max-width:none;border-top:1px solid var(--ink);padding-top:24px;margin-top:28px}
+.hero .objs h2{font-size:clamp(30px,3.4vw,40px);margin:0 0 4px}
+.hero .objs>p{color:var(--soft);max-width:none;margin:0;font-size:20px}
+.hero .objs ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:18px 28px}
+.hero .objs li{margin:0;border-top:2px solid var(--acc);padding-top:12px;font-size:19px;line-height:1.45;color:var(--ink)}
+@media(max-width:1250px){.herotext .bodytxt{font-size:19px}.herotext .what{font-size:21px}.herotext .chip{font-size:16px;padding:4px 11px}.hero .objs ul{gap:18px 20px}.hero .objs li{font-size:18px}}
+@media(max-width:900px){.herorow{grid-template-columns:minmax(0,1fr);gap:0}.herotext{display:contents}.heropic{max-width:440px;margin-top:22px}.openq,hr+.openq{order:1;margin-top:22px}.herotext .chips{order:2;margin-top:0}.hero .objs ul{grid-template-columns:minmax(0,1fr);gap:0}.hero .objs li{border-top:1px solid var(--line);padding:12px 0}}
+</style>
 <header class="band hero"><div class="wrap">
- <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="../teachers/the-book-and-its-author-teachers-notes.pdf">Teacher’s notes (PDF)</a></p>
- <div class="label">
-  <div class="who">The book and its <span>author</span></div>
-  <div class="what">A reading and lexis lesson on Sally Rooney’s books leaving UK shops</div>
-  <p class="meta">Literature · B2–C1 · about 60 minutes · reading for gist and detail, then the language of publishing and public positions</p>
-  <hr>
-  <p class="bodytxt">Can we separate the art from the artist?</p>
-  <p style="margin-top:16px;color:var(--soft);font-size:19px">The politics stay in the background. The lesson is about what happens to a book, a publisher and a reader, and every discussion question can be answered from the art world.</p>
-  <div class="chips"><span class="chip a">Literature</span><span class="chip">Reading</span><span class="chip">Vocabulary</span><span class="chip">Discussion</span></div>
-  <p style="margin-top:18px;font-size:19px"><a href="https://claude.ai/artifact/XRu6EAkkXAZ1Wu5FTRPGQc" target="_blank" rel="noopener">Teacher’s plan: procedure, language analysis and answer key &#8599;</a></p>
- </div>
- <nav class="toc"><a href="#before">Before you read</a><a href="#text">The text</a><a href="#t1">Gist</a><a href="#t2">Detail</a><a href="#t3">Words</a><a href="#t4">Practice</a><a href="#t5">Discussion</a><a href="#t6">Homework</a></nav>
+ <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="../teachers/the-book-and-its-author-teachers-notes.pdf">Teacher’s notes (PDF)</a> &nbsp;·&nbsp; <a href="https://claude.ai/artifact/XRu6EAkkXAZ1Wu5FTRPGQc" target="_blank" rel="noopener">Teacher’s plan &#8599;</a></p>
+ <div class="label onecard">
+  <div class="herorow">
+  <div class="herotext">
+    <div class="who">The book and its <span>author</span></div>
+    <div class="what">A reading and lexis lesson on Sally Rooney’s books leaving UK shops</div>
+    <hr>
+    <p class="bodytxt">Can we separate the art from the artist?</p>
+    <div class="openq"><p class="lab">Look at the cover</p><p class="q">What does this cover tell you about the novel?</p><p class="more">What do you see in the tin? Would you pick this book up in a shop?</p><details><summary>Useful phrases</summary><p>It suggests that… · The two people look… · I’d pick it up because…</p></details></div>
+    <div class="chips"><span class="chip a">Literature</span><span class="chip">Reading</span><span class="chip">Vocabulary</span><span class="chip">Discussion</span></div>
+  </div>
+  <figure class="heropic"><img src="../images/rooney-normal-people.jpg" alt="Normal People by Sally Rooney, Faber"><figcaption><i>Normal People</i> by Sally Rooney, Faber</figcaption></figure>
+  </div>
+  <div class="objs" style="--n:3"><h2>Learning objectives</h2><p>By the end of the lesson, you can:</p><ul><li>read an adapted news text for gist and detail</li><li>use the language of publishing and public positions (royalties, withdraw from sale, take a stand, censorship)</li><li>discuss art and the artist, keeping politics in the background</li></ul></div>
+  </div>
+  <nav class="toc"><a href="#before">Before you read</a><a href="#text">The text</a><a href="#t1">Gist</a><a href="#t2">Detail</a><a href="#t3">Words</a><a href="#t4">Practice</a><a href="#t5">Discussion</a><a href="#t6">Homework</a></nav>
 </div></header>
 <hr class="rule">
-<section class="band" id="before"><div class="wrap room"><p class="tag">Warm-up · in pairs</p><h2>Before you read</h2>
+<section class="band" id="before"><div class="wrap room"><p class="tag">Warm-up · in pairs</p><h2>Before you read</h2><p>The politics stay in the background. The lesson is about what happens to a book, a publisher and a reader, and every discussion question can be answered from the art world.</p>
  <ol class="task"><li>Do you know Sally Rooney, her novels, or the series <i>Normal People</i>?</li><li>Where do you usually buy books: a big chain, an independent shop, online?</li><li>Can a book ever disappear from the shops? Why might that happen?</li></ol></div></section>
 <hr class="rule">
 <section class="band" id="text"><div class="wrap room readwrap"><div class="room"><p class="tag">Reading · click the underlined phrases</p><h2>Rooney novels to disappear from UK shelves</h2>
@@ -247,7 +274,6 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
  <div class="matchwrap"><div class="mcol" id="leftCol"><p class="eyebrow">Phrase</p></div><div class="mcol" id="rightCol"><p class="eyebrow">Meaning</p></div></div>
  <div class="matchfoot"><p class="status" id="matchStatus">0 / 11 matched</p><p class="status">Say each phrase aloud</p></div></div></section>
 <hr class="rule">
-<div class="wrap" style="padding-top:34px;padding-bottom:34px"><figure style="margin:0 auto;max-width:300px"><img src="../images/rooney-normal-people.jpg" alt="Normal People by Sally Rooney, Faber" style="display:block;width:100%;height:auto"><figcaption style="font-size:18px;color:var(--soft,#6e6068);margin-top:8px">Normal People by Sally Rooney, Faber</figcaption></figure></div>
 <section class="band" id="t4"><div class="wrap room"><p class="tag">Task 4 · practice</p><h2>Complete the sentences</h2><p>Use phrases from Task 3. Change the form if you need to.</p>
  <div id="gaps"></div><div class="dfoot"><p class="status" id="gapStatus">0 / 12</p><button class="btn solid" id="gapCheck">Check</button></div></div></section>
 <hr class="rule">

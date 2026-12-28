@@ -203,22 +203,44 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 </head>
 <body><style>.homebtn{position:fixed;top:10px;right:10px;z-index:60;font:500 18px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;color:#5a5e2e;background:rgba(255,255,255,.92);border:1px solid #5a5e2e;border-radius:999px;padding:8px 14px;text-decoration:none;box-shadow:0 1px 6px rgba(0,0,0,.08)}.homebtn:hover,.homebtn:active{background:#5a5e2e;color:#fff}@media print{.homebtn{display:none}}@media (max-width:700px){body{padding-top:40px}}</style><a class="homebtn" href="../">Home</a>
 
+<style id="frame">/* Opening card, the same in every lesson (29 Dec 2026) */
+.hero>.wrap{max-width:1280px}
+.label.onecard{max-width:none;padding:clamp(20px,3.4vw,48px)}
+.herorow{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(28px,3.4vw,48px);align-items:stretch}
+.herotext{display:flex;flex-direction:column}
+.label .herotext .who{font-size:clamp(42px,5.4vw,77px)}.herotext .who span{display:block}
+.herotext .what{text-wrap:balance}
+.herotext .bodytxt{font-size:22px;line-height:1.6;margin:0;border-left:3px solid var(--acc);padding-left:18px}
+.openq{margin-top:26px}hr+.openq{margin-top:2px}.openq .lab{margin:0 0 4px;font-size:18px;color:var(--soft)}
+.openq .q{margin:0;font-size:clamp(24px,2.3vw,30px);line-height:1.3;font-weight:600;color:var(--acc);text-wrap:balance}
+.openq .more{margin:8px 0 0;font-size:20px;line-height:1.55}
+.openq details{margin-top:12px;font-size:19px}.openq summary{cursor:pointer;color:var(--soft)}.openq details p{margin:6px 0 0;font-style:italic}
+.herotext .chips{margin-top:auto;padding-top:24px}
+.heropic{margin:0}.heropic img{display:block;width:100%;height:auto}
+.heropic figcaption{font-size:18px;color:var(--soft);margin-top:8px}
+.hero .objs{max-width:none;border-top:1px solid var(--ink);padding-top:24px;margin-top:28px}
+.hero .objs h2{font-size:clamp(30px,3.4vw,40px);margin:0 0 4px}
+.hero .objs>p{color:var(--soft);max-width:none;margin:0;font-size:20px}
+.hero .objs ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:18px 28px}
+.hero .objs li{margin:0;border-top:2px solid var(--acc);padding-top:12px;font-size:19px;line-height:1.45;color:var(--ink)}
+@media(max-width:1250px){.herotext .bodytxt{font-size:19px}.herotext .what{font-size:21px}.herotext .chip{font-size:16px;padding:4px 11px}.hero .objs ul{gap:18px 20px}.hero .objs li{font-size:18px}}
+@media(max-width:900px){.herorow{grid-template-columns:minmax(0,1fr);gap:0}.herotext{display:contents}.heropic{max-width:440px;margin-top:22px}.openq,hr+.openq{order:1;margin-top:22px}.herotext .chips{order:2;margin-top:0}.hero .objs ul{grid-template-columns:minmax(0,1fr);gap:0}.hero .objs li{border-top:1px solid var(--line);padding:12px 0}}
+</style>
 <header class="band hero"><div class="wrap">
   <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="../teachers/graphic-design-for-fashion-teachers-notes.pdf">Teacher’s notes (PDF)</a></p>
-  <div class="label">
+  <div class="label onecard">
+  <div class="herorow">
+  <div class="herotext">
     <div class="who">Graphic design for <span>fashion</span></div>
     <div class="what">A reading lesson on creativity, commerce and the studio</div>
-    <p class="meta">Design · B2–C1 · 45–60 minutes · from Jay Hess &amp; Simone Pasztorek, <i>Graphic Design for Fashion</i> (2010), Introduction</p>
     <hr>
     <p class="bodytxt">“Can creativity survive when it becomes a commodity?”</p>
-    <figure class="wfcover" style="max-width:340px;margin:28px 0 8px"><img src="../images/gdf-cover.jpg" alt="Graphic Design for Fashion, Jay Hess and Simone Pasztorek, Laurence King, 2010"><figcaption>Graphic Design for Fashion, Jay Hess and Simone Pasztorek, Laurence King, 2010</figcaption></figure>
-    <div class="axes">
-      <div><h5>01 · Warm-up</h5><p>Three questions about creativity and constraints.</p></div>
-      <div><h5>02 · Lexis</h5><p>Ten items and eight collocations.</p></div>
-      <div><h5>03 · Reading</h5><p>A glossary you open phrase by phrase, then gist and close reading.</p></div>
-      <div><h5>04 · Language in use</h5><p>Gap fill, word families, discussion, and a creative brief to write.</p></div>
-    </div>
+    <div class="openq"><p class="lab">Look at the cover</p><p class="q">Is this fashion, design or art?</p><p class="more">What do you notice first? Who do you think this book is for?</p><details><summary>Useful phrases</summary><p>The first thing I notice is… · It looks more like… than… · It must be aimed at…</p></details></div>
     <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Reading</span><span class="chip">Vocabulary</span><span class="chip">Writing</span></div>
+  </div>
+  <figure class="heropic"><img src="../images/gdf-cover.jpg" alt="Graphic Design for Fashion, Jay Hess and Simone Pasztorek, Laurence King, 2010"><figcaption>Jay Hess and Simone Pasztorek, <i>Graphic Design for Fashion</i>, Laurence King, 2010</figcaption></figure>
+  </div>
+  <div class="objs" style="--n:4"><h2>Learning objectives</h2><p>By the end of the lesson, you can:</p><ul><li>use collocations from the lesson to talk about creativity and commercial work</li><li>read two extracts on fashion and design and follow the argument</li><li>discuss whether commercial work limits creativity, giving reasons and examples</li><li>write a short creative brief and a 120-word response</li></ul></div>
   </div>
   <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#lexis">Lexis</a><a href="#collocations">Collocations</a><a href="#reading1">Reading</a><a href="#gist">Gist</a><a href="#close">True or false</a><a href="#gaps">Gap fill</a><a href="#forms">Word forms</a><a href="#discussion">Discussion</a><a href="#writing">Writing</a><a href="#recap">Recap</a></nav>
 </div></header>

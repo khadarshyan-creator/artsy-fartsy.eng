@@ -144,23 +144,6 @@ td.k{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}
 .k{}
 .ev{display:none;margin-top:6px}.ev.show{display:block}
 .tfrow{padding:18px 0;border-bottom:1px solid var(--line)}.tfrow .rw{margin-top:12px}.tfrow:last-child{border-bottom:0;padding-bottom:0}
-/* opening: one card with text, poster and objectives */
-.hero>.wrap{max-width:1280px}
-.label.onecard{max-width:none;padding:clamp(20px,3.4vw,48px)}
-.herorow{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(28px,3.4vw,48px);align-items:stretch}
-.herotext{display:flex;flex-direction:column}
-.herotext .who{font-size:clamp(42px,5.4vw,77px)}.herotext .who span{display:block}
-.herotext .what{text-wrap:balance}
-.herotext .chips{margin-top:auto;padding-top:24px}
-.heropic{margin:0}.heropic img{display:block;width:100%;height:auto}
-.heropic figcaption{font-size:18px;color:var(--soft);margin-top:8px}
-.hero .objs{max-width:none;border-top:1px solid var(--ink);padding-top:24px;margin-top:28px}
-.objs h2{font-size:clamp(30px,3.4vw,40px);margin:0 0 4px}
-.objs>p{color:var(--soft);max-width:none}
-.objs ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px}
-.objs li{border-top:2px solid var(--acc);padding-top:12px;font-size:19px;line-height:1.45;color:var(--ink)}
-@media(max-width:1250px){.herotext .bodytxt{font-size:19px}.herotext .what{font-size:21px}.herotext .chip{font-size:16px;padding:4px 11px}.objs ul{gap:18px 20px}.objs li{font-size:18px}}
-@media(max-width:900px){.herorow{grid-template-columns:minmax(0,1fr)}.heropic{max-width:440px}.objs ul{grid-template-columns:minmax(0,1fr);gap:0}.objs li{border-top:1px solid var(--line);padding:12px 0}}
 /* reading + glossary */
 .readwrap{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:36px;align-items:start}
 .read-body{display:flex;flex-direction:column;gap:18px}
@@ -209,6 +192,29 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 </head>
 <body><style>.homebtn{position:fixed;top:10px;right:10px;z-index:60;font:500 18px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;color:#5a5e2e;background:rgba(255,255,255,.92);border:1px solid #5a5e2e;border-radius:999px;padding:8px 14px;text-decoration:none;box-shadow:0 1px 6px rgba(0,0,0,.08)}.homebtn:hover,.homebtn:active{background:#5a5e2e;color:#fff}@media print{.homebtn{display:none}}@media (max-width:700px){body{padding-top:40px}}</style><a class="homebtn" href="../">Home</a>
 
+<style id="frame">/* Opening card, the same in every lesson (29 Dec 2026) */
+.hero>.wrap{max-width:1280px}
+.label.onecard{max-width:none;padding:clamp(20px,3.4vw,48px)}
+.herorow{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(28px,3.4vw,48px);align-items:stretch}
+.herotext{display:flex;flex-direction:column}
+.label .herotext .who{font-size:clamp(42px,5.4vw,77px)}.herotext .who span{display:block}
+.herotext .what{text-wrap:balance}
+.herotext .bodytxt{font-size:22px;line-height:1.6;margin:0;border-left:3px solid var(--acc);padding-left:18px}
+.openq{margin-top:26px}hr+.openq{margin-top:2px}.openq .lab{margin:0 0 4px;font-size:18px;color:var(--soft)}
+.openq .q{margin:0;font-size:clamp(24px,2.3vw,30px);line-height:1.3;font-weight:600;color:var(--acc);text-wrap:balance}
+.openq .more{margin:8px 0 0;font-size:20px;line-height:1.55}
+.openq details{margin-top:12px;font-size:19px}.openq summary{cursor:pointer;color:var(--soft)}.openq details p{margin:6px 0 0;font-style:italic}
+.herotext .chips{margin-top:auto;padding-top:24px}
+.heropic{margin:0}.heropic img{display:block;width:100%;height:auto}
+.heropic figcaption{font-size:18px;color:var(--soft);margin-top:8px}
+.hero .objs{max-width:none;border-top:1px solid var(--ink);padding-top:24px;margin-top:28px}
+.hero .objs h2{font-size:clamp(30px,3.4vw,40px);margin:0 0 4px}
+.hero .objs>p{color:var(--soft);max-width:none;margin:0;font-size:20px}
+.hero .objs ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:18px 28px}
+.hero .objs li{margin:0;border-top:2px solid var(--acc);padding-top:12px;font-size:19px;line-height:1.45;color:var(--ink)}
+@media(max-width:1250px){.herotext .bodytxt{font-size:19px}.herotext .what{font-size:21px}.herotext .chip{font-size:16px;padding:4px 11px}.hero .objs ul{gap:18px 20px}.hero .objs li{font-size:18px}}
+@media(max-width:900px){.herorow{grid-template-columns:minmax(0,1fr);gap:0}.herotext{display:contents}.heropic{max-width:440px;margin-top:22px}.openq,hr+.openq{order:1;margin-top:22px}.herotext .chips{order:2;margin-top:0}.hero .objs ul{grid-template-columns:minmax(0,1fr);gap:0}.hero .objs li{border-top:1px solid var(--line);padding:12px 0}}
+</style>
 <header class="band hero"><div class="wrap">
   <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="../teachers/paloma-wool-teachers-notes.pdf">Teacher’s notes (PDF)</a></p>
   <div class="label onecard">
@@ -218,11 +224,12 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
     <div class="what">A reading and speaking lesson about how far brand loyalty goes</div>
     <hr>
     <p class="bodytxt">“Serpentine queues gather outside the brick and mortar stores of Paloma Wool in LA, New York, Paris, London, and Barcelona alike.”</p>
+    <div class="openq"><p class="lab">Look at the poster</p><p class="q">What is this poster selling?</p><p class="more">Is it a concert, a shop or a person? What makes you think so?</p><details><summary>Useful phrases</summary><p>It could be… · The receipt suggests… · I can’t see any clothes, so…</p></details></div>
     <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Reading</span><span class="chip">Speaking</span><span class="chip">Vocabulary</span></div>
   </div>
   <figure class="heropic"><img src="../images/pw-berlin-tour.jpg" alt="Paloma Wool, Berlin tour poster: a grey profile portrait with blue lettering"><figcaption>Paloma Wool, Berlin tour poster. © Paloma Wool</figcaption></figure>
   </div>
-  <div class="objs"><h2>Learning objectives</h2><p>By the end of the lesson, you can:</p><ul><li>understand the main point of a magazine article and what the writer really thinks</li><li>use eight words from the text to talk about brands and taste</li><li>discuss how far brand loyalty goes, with reasons and examples</li></ul></div>
+  <div class="objs" style="--n:3"><h2>Learning objectives</h2><p>By the end of the lesson, you can:</p><ul><li>understand the main point of a magazine article and what the writer really thinks</li><li>use eight words from the text to talk about brands and taste</li><li>discuss how far brand loyalty goes, with reasons and examples</li></ul></div>
   </div>
   <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#gist">Gist</a><a href="#text">Text</a><a href="#close">Detail</a><a href="#meaning">Words</a><a href="#sound">Pronunciation</a><a href="#precision">Which word?</a><a href="#collocation">Collocation</a><a href="#discussion">Discussion</a><a href="#feedback">Feedback</a><a href="#writing">Homework</a><a href="#recap">Recap</a></nav>
 </div></header>

@@ -137,21 +137,44 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 
 
 <!-- 1 · COVER -->
+<style id="frame">/* Opening card, the same in every lesson (29 Dec 2026) */
+.hero>.wrap{max-width:1280px}
+.label.onecard{max-width:none;padding:clamp(20px,3.4vw,48px)}
+.herorow{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(28px,3.4vw,48px);align-items:stretch}
+.herotext{display:flex;flex-direction:column}
+.label .herotext .who{font-size:clamp(42px,5.4vw,77px)}.herotext .who span{display:block}
+.herotext .what{text-wrap:balance}
+.herotext .bodytxt{font-size:22px;line-height:1.6;margin:0;border-left:3px solid var(--acc);padding-left:18px}
+.openq{margin-top:26px}hr+.openq{margin-top:2px}.openq .lab{margin:0 0 4px;font-size:18px;color:var(--soft)}
+.openq .q{margin:0;font-size:clamp(24px,2.3vw,30px);line-height:1.3;font-weight:600;color:var(--acc);text-wrap:balance}
+.openq .more{margin:8px 0 0;font-size:20px;line-height:1.55}
+.openq details{margin-top:12px;font-size:19px}.openq summary{cursor:pointer;color:var(--soft)}.openq details p{margin:6px 0 0;font-style:italic}
+.herotext .chips{margin-top:auto;padding-top:24px}
+.heropic{margin:0}.heropic img{display:block;width:100%;height:auto}
+.heropic figcaption{font-size:18px;color:var(--soft);margin-top:8px}
+.hero .objs{max-width:none;border-top:1px solid var(--ink);padding-top:24px;margin-top:28px}
+.hero .objs h2{font-size:clamp(30px,3.4vw,40px);margin:0 0 4px}
+.hero .objs>p{color:var(--soft);max-width:none;margin:0;font-size:20px}
+.hero .objs ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:18px 28px}
+.hero .objs li{margin:0;border-top:2px solid var(--acc);padding-top:12px;font-size:19px;line-height:1.45;color:var(--ink)}
+@media(max-width:1250px){.herotext .bodytxt{font-size:19px}.herotext .what{font-size:21px}.herotext .chip{font-size:16px;padding:4px 11px}.hero .objs ul{gap:18px 20px}.hero .objs li{font-size:18px}}
+@media(max-width:900px){.herorow{grid-template-columns:minmax(0,1fr);gap:0}.herotext{display:contents}.heropic{max-width:440px;margin-top:22px}.openq,hr+.openq{order:1;margin-top:22px}.herotext .chips{order:2;margin-top:0}.hero .objs ul{grid-template-columns:minmax(0,1fr);gap:0}.hero .objs li{border-top:1px solid var(--line);padding:12px 0}}
+</style>
 <header class="band hero"><div class="wrap">
   <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="../teachers/poster-design-vocabulary-teachers-notes.pdf">Teacher’s notes (PDF)</a></p>
-  <div class="label">
+  <div class="label onecard">
+  <div class="herorow">
+  <div class="herotext">
     <div class="who">How to talk about a <span>poster</span></div>
     <div class="what">The vocabulary of composition, style and execution, and the twelve questions that turn a reaction into a critique</div>
-    <p class="meta">Design · B2 · built from the words you met on 17 and 24 October · 16 parts, all self-marking</p>
     <hr>
     <p class="bodytxt">“Nobody is asking whether you like it. They are asking what it is doing — and that is a vocabulary, not a taste.”</p>
-    <div class="axes">
-      <div><h5>01 · Name it</h5><p>Hierarchy, grid, negative space, focal point. The words for what your eye already does.</p></div>
-      <div><h5>02 · Place it</h5><p>Playful, kitschy, sophisticated, edgy. Four registers, and the terms beside them.</p></div>
-      <div><h5>03 · Judge it</h5><p>Hedge, evidence, and the difference between deliberately amateurish and poorly executed.</p></div>
-      <div><h5>04 · Say it</h5><p>Sixty seconds of structure, then a written critique with a model answer.</p></div>
-    </div>
+    <div class="openq"><p class="lab">Look at the poster</p><p class="q">What do you see first, and where do your eyes go next?</p><p class="more">Would this poster make you stop in the street? Why, or why not?</p><details><summary>Useful phrases</summary><p>My eye goes straight to… · Then I notice… · It would make me stop because…</p></details></div>
     <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Vocabulary</span><span class="chip">Speaking</span><span class="chip">Writing</span></div>
+  </div>
+  <figure class="heropic"><img src="../images/pd-palais-de-tokyo-2012.jpg" alt="Palais de Tokyo poster, “Palais de Tokyo 2012, bienvenue!”"><figcaption>Palais de Tokyo poster, “Palais de Tokyo 2012, bienvenue!”</figcaption></figure>
+  </div>
+  <div class="objs" style="--n:4"><h2>Learning objectives</h2><p>By the end of the lesson, you can:</p><ul><li>name what you see on a poster using the words for composition and register</li><li>hedge an opinion and move from taste to evidence</li><li>give a timed spoken critique of a poster</li><li>write 140–180 words comparing posters, using a model answer as a reference</li></ul></div>
   </div>
   <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#questions">12 questions</a><a href="#terms">Composition</a><a href="#registers">Register</a><a href="#collocations">Collocations</a><a href="#praise">Praise</a><a href="#hedge">Hedging</a><a href="#precision">Precision</a><a href="#verbs">Verbs</a><a href="#compare">Compare</a><a href="#speaking">Speaking</a><a href="#writing">Writing</a><a href="#recap">Recap</a></nav>
 </div></header>
@@ -323,7 +346,6 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 </div></section>
 
 <!-- 10 · UPGRADE THE CRITIQUE -->
-<div class="wrap" style="padding-top:34px;padding-bottom:34px"><figure style="margin:0 auto;max-width:440px"><img src="../images/pd-palais-de-tokyo-2012.jpg" alt="Palais de Tokyo poster, “Palais de Tokyo 2012, bienvenue!”" style="display:block;width:100%;height:auto"><figcaption style="font-size:18px;color:var(--soft,#6e6068);margin-top:8px">Palais de Tokyo poster, “Palais de Tokyo 2012, bienvenue!”</figcaption></figure></div>
 <hr class="rule"><section class="band" id="precision"><div class="wrap room">
   <p class="tag">07 — Precision · Four vague remarks · choose the one that means something</p>
   <h2 class="ftitle">From taste to evidence</h2>
