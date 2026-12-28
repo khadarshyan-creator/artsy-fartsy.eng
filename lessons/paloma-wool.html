@@ -214,7 +214,7 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
   </div>
   <div class="objs"><h2>Learning objectives</h2><p>By the end of the lesson, you can:</p><ul><li>read a profile of a fashion label for gist and close detail, using the glosses</li><li>use the new vocabulary and collocations about brands, taste and devotion accurately</li><li>tell near-synonyms apart and choose the precise word</li><li>talk about brand loyalty, and why people lose interest, with reasons and examples</li><li>write 140&ndash;180 words about a brand you are loyal to or have left</li></ul></div>
   </div>
-  <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#reading1">Reading</a><a href="#gist">Gist</a><a href="#close">True or false</a><a href="#lexisA">Lexis</a><a href="#collocation">Collocations</a><a href="#precision">Precision</a><a href="#transform">Transformation</a><a href="#discussion">Discussion</a><a href="#writing">Writing</a><a href="#recap">Recap</a></nav>
+  <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#gist">Gist</a><a href="#reading1">Reading</a><a href="#close">True or false</a><a href="#lexisA">Lexis</a><a href="#collocation">Collocations</a><a href="#precision">Precision</a><a href="#transform">Transformation</a><a href="#discussion">Discussion</a><a href="#writing">Writing</a><a href="#recap">Recap</a></nav>
 </div></header>
 <!-- 2 · WARM-UP -->
 <hr class="rule"><section class="band" id="warmup"><div class="wrap room">
@@ -236,9 +236,21 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
   </div>
   <p class="coda">This text is about a label whose customers do not just wear it. <b>They move into it</b> — and the writer is trying to work out why that happened to her too.</p>
 </div></section>
+<!-- 6 · GIST -->
+<hr class="rule"><section class="band" id="gist"><div class="wrap room">
+  <p class="tag">01 — Gist · 5 min · three questions · before you read</p>
+  <h2 class="ftitle">What is the writer actually saying?</h2>
+  <p class="gisttask">Look at the three questions first. Then read the <a href="#reading1">whole text</a> once, quickly, in about three minutes. Do not open the glossary yet. Come back and choose your answers.</p>
+  <div class="grid2 stack" id="d6"></div>
+  <p class="coda" id="gistNote" hidden>All three answers come from the same move: the writer stops describing the brand and starts describing its <b>effect on people</b> — including on herself.</p>
+  <div class="dfoot">
+    <p class="status" id="s6">0 / 3</p>
+    <p class="status">Questions 2 and 3 are about the writer, not the brand</p>
+  </div>
+</div></section>
 <!-- 3 · READING I -->
 <hr class="rule"><section class="band" id="reading1"><div class="wrap room">
-  <p class="tag">01 — Reading I · Paragraphs 1–2 · click the underlined words</p>
+  <p class="tag">02 — Reading I · Paragraphs 1–2 · click the underlined words</p>
   <h2 class="ftitle">The family line</h2>
   <div class="readwrap">
     <div class="read-body">
@@ -259,7 +271,7 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 </div></section>
 <!-- 4 · READING II -->
 <hr class="rule"><section class="band" id="reading2"><div class="wrap room">
-  <p class="tag">01 — Reading II · Paragraphs 3–4 · the brand becomes a world</p>
+  <p class="tag">02 — Reading II · Paragraphs 3–4 · the brand becomes a world</p>
   <h2 class="ftitle">The empire’s heirloom</h2>
   <div class="readwrap">
     <div class="read-body read-loose">
@@ -280,7 +292,7 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 </div></section>
 <!-- 5 · READING III -->
 <hr class="rule"><section class="band" id="reading3"><div class="wrap room">
-  <p class="tag">01 — Reading III · Paragraphs 5–6 · the argument arrives</p>
+  <p class="tag">02 — Reading III · Paragraphs 5–6 · the argument arrives</p>
   <h2 class="ftitle">Beyond the wardrobe</h2>
   <div class="readwrap">
     <div class="read-body">
@@ -295,18 +307,8 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
       <p class="glmeta" id="glC3">0 / 9 checked</p>
     </aside>
   </div>
+  <p class="gistback"><a href="#gist">Finished the first reading? Go back to the gist questions ↑</a></p>
   <p class="srcline">Paloma Wool / Paloma Lanna · brand profile · extract used for teaching</p>
-</div></section>
-<!-- 6 · GIST -->
-<hr class="rule"><section class="band" id="gist"><div class="wrap room">
-  <p class="tag">02 — Gist · Three questions · no looking back</p>
-  <h2 class="ftitle">What is the writer actually saying?</h2>
-  <div class="grid2 stack" id="d6"></div>
-  <p class="coda">All three answers come from the same move: the writer stops describing the brand and starts describing its <b>effect on people</b> — including on herself.</p>
-  <div class="dfoot">
-    <p class="status" id="s6">0 / 3</p>
-    <p class="status">Questions 2 and 3 are about the writer, not the brand</p>
-  </div>
 </div></section>
 <!-- 7 · TRUE / FALSE -->
 <hr class="rule"><section class="band" id="close"><div class="wrap room">
@@ -515,6 +517,12 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
     var el = document.getElementById('recapScore');
     if (el) el.textContent = 'Running score ' + stats.ok + ' / ' + stats.done;
   }
+  var gistBox = document.getElementById('d6');
+  gistBox.addEventListener('click', function(){
+    setTimeout(function(){
+      if (!gistBox.querySelector('button:not(:disabled)')) document.getElementById('gistNote').hidden = false;
+    }, 0);
+  });
   function setStatus(id, ok, total){
     var el = document.getElementById('s' + id);
     if (el) el.textContent = ok + ' / ' + total;
