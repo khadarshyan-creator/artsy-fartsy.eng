@@ -262,7 +262,8 @@ header .rt a.infob,html[lang=ru] header .rt a.infob{display:inline-block;padding
 html[lang=ru] header .rt a.infob{font-weight:600;font-size:clamp(23px,2.1vw,30px)}
 header .rt a.infob:hover,header .rt a.infob:focus-visible{background:var(--violet);color:#fff}
 @media (max-width:560px){header .rt a.infob,html[lang=ru] header .rt a.infob{padding:10px 18px 8px}}</style>
-<style>/* Price rows (28 Dec 2026) */
+<style>/* Contact block and price rows (28 Dec 2026) */
+.contact{background:var(--violet)}.contact .label,.contact .price .pr small{opacity:1!important}.contact li a{border-color:rgba(246,244,238,.4)}
 .contact{column-gap:clamp(32px,5vw,72px)}
 .contact .price{margin-top:40px}
 .contact .price .pr,html[lang=ru] .contact .price .pr{display:grid;grid-template-columns:minmax(0,1fr) auto 2.2em;align-items:baseline;gap:18px;padding:16px 0;border-bottom:1px solid rgba(246,244,238,.4);line-height:1.1}
@@ -550,7 +551,7 @@ function about(){
  <div class="tri">${col('Education',ED)}${col('Selected experience',EX)}</div>
  <p class="more">In more detail</p>
  ${ABOUT.map(b=>`<section class="ab"><div><h2>${b.h}</h2></div><div>${b.m?`<p class="m">${b.m}</p>`:''}${(b.p||[]).map(x=>`<p>${x}</p>`).join('')}${b.li?`<ul>${b.li.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${(b.p2||[]).map(x=>`<p style="margin-top:20px">${x}</p>`).join('')}</div></section>`).join('')}
- <section class="contact">${PAT()}<div><p class="label">Contact / social</p><h2 class="big">Up for a chat?</h2><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a><div class="price"><p class="pr"><span>Individual</span><small>60 min</small><b>€40</b></p><p class="pr"><span>Group</span><small>90 min</small><b>€20</b></p><p class="pr"><span>Speaking club</span><small>90 min</small><b>€15</b></p></div></div>
+ <section class="contact"><div><p class="label">Contact / social</p><h2 class="big">Up for a chat?</h2><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a><div class="price"><p class="pr"><span>Individual</span><small>60 min</small><b>€40</b></p><p class="pr"><span>Group</span><small>90 min</small><b>€20</b></p><p class="pr"><span>Speaking club</span><small>90 min</small><b>€15</b></p></div></div>
  <ul><li><a href="https://t.me/donnnakebab" target="_blank" rel="noopener">Telegram: @donnnakebab <span>\u2197</span></a></li><li><a href="https://www.instagram.com/iam_donnakebab/" target="_blank" rel="noopener">Instagram: @iam_donnakebab <span>\u2197</span></a></li></ul></section></div>`}
 function delf(){
  const now=new Date(),t0=new Date(DELF_START+'T00:00:00'),t1=new Date(DELF_TARGET+'T00:00:00');
