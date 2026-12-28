@@ -142,6 +142,8 @@ td.k{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}
 .prompt b{display:block;color:var(--acc);font-weight:600}
 .phrase.show{display:block}
 .k{}
+.ev{display:none;margin-top:6px}.ev.show{display:block}
+.tfrow{padding:18px 0;border-bottom:1px solid var(--line)}.tfrow .rw{margin-top:12px}.tfrow:last-child{border-bottom:0;padding-bottom:0}
 .reveal{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:8px 16px;min-height:44px;margin-top:6px}.reveal:hover{background:var(--ink);color:var(--bg)}
 .phrase{display:none;font-style:italic;margin-top:6px}
 .fru{font-weight:500;font-size:20px;line-height:1.4}
@@ -222,7 +224,6 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
     <div class="read-body read-loose">
       <p>And what of the empire’s <button class="gl" data-term="heirloom">heirloom</button> today? Serpentine queues gather outside the <button class="gl" data-term="brick and mortar">brick and mortar</button> stores of Paloma Wool in LA, New York, Paris, London, and Barcelona alike. The fitting rooms have been transformed from non-places into <button class="gl" data-term="IYKYK">IYKYK</button> <button class="gl" data-term="sanctuaries">sanctuaries</button>. No fashion-driven Instagram feed seems able to escape the washes of cerulean and turquoise fabric, or the mystical, campaign-y beach shots taken in <button class="gl" data-term="erratic">erratic</button> movement. It came as a surprise when Paloma Wool marketing <button class="gl" data-term="seeped into">seeped into</button> my own visual vocabulary years back—against my attempts to resist the <button class="gl" data-term="insidious">insidious</button> <button class="gl" data-term="conflation">conflation</button> between e-commerce and art—but in that experience I am hardly alone. Everything, online and offline, feels <button class="gl" data-term="faintly">faintly</button> Paloma Wool.</p>
       <p class="read-pull">“Everything, online and offline, feels faintly Paloma Wool.”</p>
-      <p class="read-note" >Note the honesty of the last sentence: the writer tried to resist and lost. <b>That admission carries the whole argument</b> — if it caught a sceptic, it catches anyone.</p>
     </div>
     <aside class="glpanel">
       <p class="eyebrow">Glossary</p>
@@ -245,7 +246,6 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
       <p>What leaves me fascinated is the <button class="gl" data-term="devotion">devotion</button> of Paloma Wool <button class="gl" data-term="acolytes">acolytes</button> who, beyond their wardrobes, have adapted the full range of their aesthetic sensibilities to the principles of the label’s <button class="gl" data-term="off-kilter">off-kilter</button> elegance. It <button class="gl" data-term="transcends">transcends</button> <button class="gl" data-term="sartorial allegiance">sartorial allegiance</button>—people seem <button class="gl" data-term="intent on inhabiting">intent on inhabiting</button> the Paloma Wool universe itself. I thought we were now <button class="gl" data-term="numb to">numb to</button> the appeal of <button class="gl" data-term="novelty">novelty</button>, with our fashion images degenerating into a mush of sameness, but Paloma Wool has taken the status quo <button class="gl" data-term="in stride">in stride</button>.</p>
       <p>In the hope of unveiling the alchemy behind this success, admittedly while wearing a white PW dress I myself had lined up for, I called Paloma Lanna over Zoom on a simmering 32°C morning.</p>
       <p class="read-pull">“People seem intent on inhabiting the Paloma Wool universe itself.”</p>
-      <p class="read-note" >Every word here comes back in the discussion — and the final sentence quietly tells you something the writer does not spell out. <b>She had queued for the dress herself.</b></p>
     </div>
     <aside class="glpanel">
       <p class="eyebrow">Glossary</p>
@@ -308,7 +308,7 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
       <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
     </div>
   </div>
-  <p class="coda" >Statement 4 is the one to argue about. She does not say the influence was irresistible — she says she <b>tried to resist it and failed</b>, and then admits she wore the dress to the interview.</p>
+  <p class="coda" id="tfNote" hidden>Statement 4 is the one to argue about. She does not say the influence was irresistible — she says she <b>tried to resist it and failed</b>, and then admits she wore the dress to the interview.</p>
   <div class="dfoot">
     <p class="status" id="s7">0 / 5</p>
     <p class="status">Justify every answer with the actual sentence</p>
@@ -654,7 +654,7 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
   /* ================= T / F ================= */
   (function(){
     var rows = Array.prototype.slice.call(document.querySelectorAll('.tfrow'));
-    var ok = 0;
+    var ok = 0, answered = 0;
     rows.forEach(function(row){
       var done = false;
       Array.prototype.forEach.call(row.querySelectorAll('.tf'), function(b){
@@ -671,6 +671,7 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
           if (hit) ok++;
           stats.done++; if (hit) stats.ok++; paint();
           document.getElementById('s7').textContent = ok + ' / 5';
+          if (++answered === rows.length) document.getElementById('tfNote').hidden = false;
         });
       });
       row.querySelector('.evbtn').addEventListener('click', function(){
