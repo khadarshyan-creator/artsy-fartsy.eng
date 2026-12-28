@@ -736,7 +736,6 @@ Object.assign(RU,{"Real students: the goal, the lessons and what came out of it.
 "The road to DELF B2, in real time":"Дорога к DELF B2 в реальном времени",
 "Lessons":"Уроки","Materials":"Материалы","About Daria":"О Дарье",
 "English lessons for creatives and curious professionals.":"Английский для творческих людей и любознательных профессионалов.",
-"Prepare for an interview, discuss art and design, or get ready to study in English.":"Чтобы пройти собеседование, говорить об искусстве и дизайне и учиться на английском.",
 "Explore the lesson library":"Посмотреть библиотеку уроков",
 "Case study":"Кейс","A UX designer moves to Berlin":"UX-дизайнер переезжает в Берлин",
 "The task":"Задача","English that worked straight away: for flats, contracts, doctors and new neighbours.":"Английский, который нужен сразу: для квартир, договоров, врачей и новых соседей.",
@@ -765,7 +764,7 @@ HD=()=>{const h=location.hash;const a=(u,t,c)=>`<a href="${u}" class="${c||''}${
  return `<nav class="nav">${h&&h!=='#'?a('#','Home','hm'):''}${a('#s-about','About Daria','ab-btn')}<span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span></nav>`};
 home=()=>`<section class="hero"><div class="hgrid"><h1 class="big hword"><span class="hw">English for the </span><img src="images/artsy-fartsy.webp" width="1500" height="895" alt="artsy-fartsy"></h1>
  <div class="hl"><p>${HERO_LINE}</p></div></div>
- <figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly acts"><p class="why">Prepare for an interview, discuss art and design, or get ready to study in English.</p><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a><span><a class="txl" href="#s-lessons">Explore the lesson library</a></span></div></section>
+ <figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly acts"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a><span><a class="txl" href="#s-lessons">Explore the lesson library</a></span></div></section>
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for professionals and young learners','#english')}${SOONROW('02','Back to school').replace('Coming soon','<span>The road to DELF B2, in real time</span><br><span>Coming soon</span>')}</div>`;
 const ACT={lessons:'Browse lessons',materials:'Find a topic',subjects:'See the list',work:'See formats and prices',students:'Read case studies',about:'Meet Daria'};
