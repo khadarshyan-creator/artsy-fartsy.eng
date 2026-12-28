@@ -11,41 +11,41 @@
 /* Poster design vocabulary — native site-style lesson. Wall-label hero, numbered rooms, inline self-marking drills. */
 :root{color-scheme:light;--bg:#f0ede7;--card:#faf9f6;--ink:#3b2a35;--soft:#6e6068;--line:#d6d3bf;--acc:#51477a;--ok:#2f7a4f;--wrong:#b3261e}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
-h2{font-size:clamp(34px,4.38vw,42px)}h3{font-size:26px}
+h2{font-size:clamp(34px,5vw,48px)}h3{font-size:26px}
 p{max-width:68ch;margin:0}a{color:var(--ink)}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
 .rule{border:0;border-top:1px solid var(--ink);margin:0}
 button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .room{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
-.tag{font-size:16px;color:var(--soft)}
-.eyebrow{font-size:16px;color:var(--soft)}.eyebrow.acc{color:var(--acc);font-weight:600}
-.lede{font-size:18px}
+.tag{font-size:18px;color:var(--soft)}
+.eyebrow{font-size:18px;color:var(--soft)}.eyebrow.acc{color:var(--acc);font-weight:600}
+.lede{font-size:22px}
 .hero{padding-top:clamp(36px,6vw,80px)}
-.back{margin:0 0 18px;font-size:17px}
+.back{margin:0 0 18px;font-size:19px}
 .label{background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(77,65,61,.35);padding:clamp(22px,4vw,48px);max-width:900px}
-.label .who{font-family:"Bebas Neue";font-size:clamp(37px,5.42vw,63px);line-height:.95}
+.label .who{font-family:"Bebas Neue";font-size:clamp(44px,7.4vw,86px);line-height:.95}
 .label .who span{color:var(--acc)}
 .label .what{font-size:clamp(19px,2.4vw,25px);font-weight:500;margin:10px 0 2px;max-width:60ch}
-.label .meta{color:var(--soft);font-size:16px}
+.label .meta{color:var(--soft);font-size:18px}
 .label hr{border:0;border-top:1px solid var(--ink);margin:20px 0}
-.bodytxt{font-size:19px;border-left:3px solid var(--acc);padding-left:16px}
+.bodytxt{font-size:22px;border-left:3px solid var(--acc);padding-left:16px}
 .axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin-top:22px}
 .axes div{border-top:1px solid var(--ink);padding-top:8px}
-.axes h5{margin:0 0 4px;font:600 16px Outfit}.axes p{font-size:16px;color:var(--soft)}
+.axes h5{margin:0 0 4px;font:600 18px Outfit}.axes p{font-size:18px;color:var(--soft)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:16px}
+.chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:18px}
 .chip.a{background:var(--ink);color:var(--bg)}
-.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:30px;font-size:17px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:30px;font-size:19px}
 .toc a{text-decoration:none;border-bottom:1px solid var(--line)}.toc a:hover{border-color:var(--acc)}
-.coda{color:var(--soft);font-size:17px}.coda b{color:var(--ink)}
+.coda{color:var(--soft);font-size:19px}.coda b{color:var(--ink)}
 .teach{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:68ch}
 .diagstrip,.axes2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
 .diagstrip div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
-.diagstrip h5{margin:0 0 4px;font:600 17px Outfit}.diagstrip p{font-size:17px;color:var(--soft)}
+.diagstrip h5{margin:0 0 4px;font:600 19px Outfit}.diagstrip p{font-size:19px;color:var(--soft)}
 .dfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
-.status{font-size:16px;color:var(--soft)}
+.status{font-size:18px;color:var(--soft)}
 .btn{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}
 .btn:hover,.btn.solid{background:var(--ink);color:var(--bg)}
 /* drills */
@@ -53,8 +53,8 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .item{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
 .item .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1;width:34px;flex:0 0 auto}
 .item .body{flex:1 1 320px}
-.lead{font-size:16px;color:var(--soft)}.sent{font-size:18px;font-weight:500}
-.note{display:none;margin-top:8px;font-size:17px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.note.show{display:block}
+.lead{font-size:18px;color:var(--soft)}.sent{font-size:21px;font-weight:500}
+.note{display:none;margin-top:8px;font-size:19px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.note.show{display:block}
 .slot,.rw{display:flex!important;flex-wrap:wrap;gap:8px;flex:1 1 280px!important;justify-content:flex-start;max-width:100%}
 .slot button,.rw button{max-width:100%;border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left}
 .slot button:hover:not(:disabled),.rw button:hover{background:var(--ink);color:var(--bg)}
@@ -68,7 +68,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .q12{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px;cursor:pointer}
 .q12>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
 .q12 .q{display:flex;gap:12px}.q12 .k{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
-.tgt{display:none;margin-top:8px;font-size:16px;color:var(--acc);font-weight:600}
+.tgt{display:none;margin-top:8px;font-size:18px;color:var(--acc);font-weight:600}
 .q12>div.on{background:var(--ink);color:var(--bg)}.q12>div.on .tgt{display:block;color:#cdca9b}.q12>div.on .k{color:#cdca9b}
 /* flashcards */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
@@ -76,21 +76,21 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .flip-in{display:block;padding:14px 16px}
 .flip-f,.flip-b{display:flex;flex-direction:column;gap:8px}.flip-b{display:none}
 .flip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.flip.on .flip-f{display:none}.flip.on .flip-b{display:flex}
-.fnum{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}.flip.on .fnum{color:#cdca9b}
+.fnum{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}.flip.on .fnum{color:#cdca9b}
 .fterm{font-family:"Bebas Neue";font-size:32px;line-height:1}
-.fdef{font-weight:500}.fex{font-size:16px;opacity:.85}
+.fdef{font-weight:500}.fex{font-size:18px;opacity:.85}
 /* registers */
 .reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
 .reg>div{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:8px}
 .reg h3{color:var(--acc)}.gloss{font-weight:500}
-.sig{font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
-.not{font-size:17px;color:var(--soft)}
-.say{border-top:1px solid var(--line);padding-top:8px;font-style:italic}.say b{display:block;font-style:normal;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:600}
+.sig{font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.not{font-size:19px;color:var(--soft)}
+.say{border-top:1px solid var(--line);padding-top:8px;font-style:italic}.say b{display:block;font-style:normal;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:600}
 /* matcher */
 .match{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
 .mcol{display:flex;flex-direction:column;gap:8px}
 .mcol .eyebrow{border-bottom:1px solid var(--ink);padding-bottom:7px}
-.tile{border:1px solid var(--line);background:var(--card);text-align:left;padding:9px 12px;min-height:50px;display:flex;align-items:center;font-size:17px}
+.tile{border:1px solid var(--line);background:var(--card);text-align:left;padding:9px 12px;min-height:50px;display:flex;align-items:center;font-size:19px}
 .tile:hover{border-color:var(--ink)}
 .tile.sel{border-color:var(--acc);color:var(--acc)}.tile.bad{border-color:var(--wrong)}
 .tile.done{background:#e3f1e8;border-color:transparent;color:var(--ok);cursor:default}
@@ -103,7 +103,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .mn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
 .mq{font-style:italic;color:var(--soft);margin-top:2px}
 .timerbox{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-self:start}
-.clock{font-family:"Bebas Neue";font-size:62px;line-height:1}.clock.run{color:var(--acc)}.clock.done{color:var(--ok)}
+.clock{font-family:"Bebas Neue";font-size:84px;line-height:1}.clock.run{color:var(--acc)}.clock.done{color:var(--ok)}
 .tbtns{display:flex;gap:8px;flex-wrap:wrap}
 .script{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:75ch}
 /* writing */
@@ -111,24 +111,24 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 @media(max-width:820px){.prod{grid-template-columns:1fr}}
 .task{margin-bottom:12px}
 .writebox textarea{width:100%;min-height:280px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
-.wc{font-size:16px;color:var(--soft);margin-top:6px}.wc.ok{color:var(--ok);font-weight:600}
+.wc{font-size:18px;color:var(--soft);margin-top:6px}.wc.ok{color:var(--ok);font-weight:600}
 .checks{display:flex;flex-direction:column;gap:8px}.checks h4{font-size:26px}
 .check{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);padding:10px 12px;min-height:44px}
 .box{flex:0 0 20px;height:20px;border:1.5px solid var(--ink);margin-top:2px;position:relative}
-.check.ticked .box{background:var(--acc);border-color:var(--acc)}.check.ticked .box::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:16px;line-height:17px;text-align:center}
+.check.ticked .box{background:var(--acc);border-color:var(--acc)}.check.ticked .box::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:18px;line-height:17px;text-align:center}
 .model{margin-top:10px}#modelText{display:none;margin-top:10px;background:var(--card);border-left:3px solid var(--acc);padding:14px 16px}#modelText.show{display:block}
-.marking{margin-top:10px;border-top:1px solid var(--ink);padding-top:10px;font-size:17px}.marking h5{margin:0 0 6px;font:600 17px Outfit}.marking p{margin-bottom:6px}
+.marking{margin-top:10px;border-top:1px solid var(--ink);padding-top:10px;font-size:19px}.marking h5{margin:0 0 6px;font:600 19px Outfit}.marking p{margin-bottom:6px}
 /* recap table */
-table{width:100%;border-collapse:collapse;font-size:17px}
-th{text-align:left;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);border-bottom:1px solid var(--ink);padding:8px 10px}
+table{width:100%;border-collapse:collapse;font-size:19px}
+th{text-align:left;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);border-bottom:1px solid var(--ink);padding:8px 10px}
 td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
-td.k{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}
+td.k{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}
 @media(max-width:700px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--ink);padding:10px 0}td{border:0;padding:3px 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 </style>
 </head>
-<body><style>.homebtn{position:fixed;top:10px;right:10px;z-index:60;font:500 16px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;color:#5a5e2e;background:rgba(255,255,255,.92);border:1px solid #5a5e2e;border-radius:999px;padding:8px 14px;text-decoration:none;box-shadow:0 1px 6px rgba(0,0,0,.08)}.homebtn:hover,.homebtn:active{background:#5a5e2e;color:#fff}@media print{.homebtn{display:none}}@media (max-width:700px){body{padding-top:34px}}</style><a class="homebtn" href="../">Home</a>
+<body><style>.homebtn{position:fixed;top:10px;right:10px;z-index:60;font:500 18px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;color:#5a5e2e;background:rgba(255,255,255,.92);border:1px solid #5a5e2e;border-radius:999px;padding:8px 14px;text-decoration:none;box-shadow:0 1px 6px rgba(0,0,0,.08)}.homebtn:hover,.homebtn:active{background:#5a5e2e;color:#fff}@media print{.homebtn{display:none}}@media (max-width:700px){body{padding-top:40px}}</style><a class="homebtn" href="../">Home</a>
 
 
 
@@ -206,7 +206,7 @@ td.k{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}
 </div></section>
 
 <!-- 5 · THE FOUR REGISTERS -->
-<div class="wrap" style="padding-top:34px;padding-bottom:34px"><figure style="margin:0 auto;max-width:400px"><img src="../images/pd-kruger-remember-me.jpg" alt="Poster: “Remember Me”, a red frame, a close-up eye and bold type" style="display:block;width:100%;height:auto"><figcaption style="font-size:16px;color:var(--soft,#6e6068);margin-top:8px">Poster: “Remember Me”, a red frame, a close-up eye and bold type</figcaption></figure></div>
+<div class="wrap" style="padding-top:34px;padding-bottom:34px"><figure style="margin:0 auto;max-width:400px"><img src="../images/pd-kruger-remember-me.jpg" alt="Poster: “Remember Me”, a red frame, a close-up eye and bold type" style="display:block;width:100%;height:auto"><figcaption style="font-size:18px;color:var(--soft,#6e6068);margin-top:8px">Poster: “Remember Me”, a red frame, a close-up eye and bold type</figcaption></figure></div>
 <hr class="rule"><section class="band" id="registers"><div class="wrap room">
   <p class="tag">03 — Register · Question 10 of the critique, expanded</p>
   <h2 class="ftitle">Playful · kitschy · sophisticated · edgy</h2>
@@ -288,7 +288,7 @@ td.k{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}
 </div></section>
 
 <!-- 8 · PRAISE SLANG -->
-<div class="wrap" style="padding-top:34px;padding-bottom:34px"><figure style="margin:0 auto;max-width:420px"><img src="../images/pd-parr-jeu-de-paume.jpg" alt="Poster for Martin Parr: Global Warning, Jeu de Paume, 2026" style="display:block;width:100%;height:auto"><figcaption style="font-size:16px;color:var(--soft,#6e6068);margin-top:8px">Poster for Martin Parr: Global Warning, Jeu de Paume, 2026</figcaption></figure></div>
+<div class="wrap" style="padding-top:34px;padding-bottom:34px"><figure style="margin:0 auto;max-width:420px"><img src="../images/pd-parr-jeu-de-paume.jpg" alt="Poster for Martin Parr: Global Warning, Jeu de Paume, 2026" style="display:block;width:100%;height:auto"><figcaption style="font-size:18px;color:var(--soft,#6e6068);margin-top:8px">Poster for Martin Parr: Global Warning, Jeu de Paume, 2026</figcaption></figure></div>
 <hr class="rule"><section class="band" id="praise"><div class="wrap room">
   <p class="tag">05 — Register of praise · Six words · where can you actually use them?</p>
   <h2 class="ftitle">Sick, slick, striking — same compliment, different room</h2>
@@ -319,7 +319,7 @@ td.k{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}
 </div></section>
 
 <!-- 10 · UPGRADE THE CRITIQUE -->
-<div class="wrap" style="padding-top:34px;padding-bottom:34px"><figure style="margin:0 auto;max-width:440px"><img src="../images/pd-palais-de-tokyo-2012.jpg" alt="Palais de Tokyo poster, “Palais de Tokyo 2012, bienvenue!”" style="display:block;width:100%;height:auto"><figcaption style="font-size:16px;color:var(--soft,#6e6068);margin-top:8px">Palais de Tokyo poster, “Palais de Tokyo 2012, bienvenue!”</figcaption></figure></div>
+<div class="wrap" style="padding-top:34px;padding-bottom:34px"><figure style="margin:0 auto;max-width:440px"><img src="../images/pd-palais-de-tokyo-2012.jpg" alt="Palais de Tokyo poster, “Palais de Tokyo 2012, bienvenue!”" style="display:block;width:100%;height:auto"><figcaption style="font-size:18px;color:var(--soft,#6e6068);margin-top:8px">Palais de Tokyo poster, “Palais de Tokyo 2012, bienvenue!”</figcaption></figure></div>
 <hr class="rule"><section class="band" id="precision"><div class="wrap room">
   <p class="tag">07 — Precision · Four vague remarks · choose the one that means something</p>
   <h2 class="ftitle">From taste to evidence</h2>
@@ -370,8 +370,8 @@ td.k{font-family:"Bebas Neue";font-size:22px;color:var(--acc)}
   <h2 class="ftitle">Two posters, one verdict</h2>
 
   <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:720px;margin:24px 0">
-    <figure style="margin:0"><img src="../images/pd-kruger-remember-me.jpg" alt="Poster: “Remember Me”, a red frame, a close-up eye and bold type" style="display:block;width:100%;height:auto"><figcaption style="font-size:16px;color:var(--soft,#6e6068);margin-top:8px">Poster: “Remember Me”, a red frame, a close-up eye and bold type</figcaption></figure>
-    <figure style="margin:0"><img src="../images/pd-parr-jeu-de-paume.jpg" alt="Poster for Martin Parr: Global Warning, Jeu de Paume, 2026" style="display:block;width:100%;height:auto"><figcaption style="font-size:16px;color:var(--soft,#6e6068);margin-top:8px">Poster for Martin Parr: Global Warning, Jeu de Paume, 2026</figcaption></figure>
+    <figure style="margin:0"><img src="../images/pd-kruger-remember-me.jpg" alt="Poster: “Remember Me”, a red frame, a close-up eye and bold type" style="display:block;width:100%;height:auto"><figcaption style="font-size:18px;color:var(--soft,#6e6068);margin-top:8px">Poster: “Remember Me”, a red frame, a close-up eye and bold type</figcaption></figure>
+    <figure style="margin:0"><img src="../images/pd-parr-jeu-de-paume.jpg" alt="Poster for Martin Parr: Global Warning, Jeu de Paume, 2026" style="display:block;width:100%;height:auto"><figcaption style="font-size:18px;color:var(--soft,#6e6068);margin-top:8px">Poster for Martin Parr: Global Warning, Jeu de Paume, 2026</figcaption></figure>
   </div>
 
   <p class="task"><b>Step 1 · Describe (2 minutes each).</b> For each poster, use the five moves: what catches you first, the register, one thing that works, one that doesn’t. Name at least <b>three composition terms</b> and <b>one register word</b> for each.</p>
