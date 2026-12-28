@@ -8,7 +8,7 @@
 <title>English for the Artsy-Fartsy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500&family=Oswald:wght@500;600&family=Jost:wght@300;400&family=Inter:wght@300;400&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500&family=Oswald:wght@500;600&family=Jost:wght@300;400&family=Inter:wght@300;400&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;700&family=Oswald:wght@500;600&family=Jost:wght@300;400&family=Inter:wght@300;400&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;700&family=Oswald:wght@500;600&family=Jost:wght@300;400&family=Inter:wght@300;400&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{--purple:#3b2a35;--vivid:#3b2a35;--rasp:#3b2a35;--bg:#f6f4ee;--ink:#3b2a35;--mute:#75666f;--line:#dcd9c8;--accent:#7162a9;--raspb:#c8175d;--olive:#5a5e2e;--olived:#5a5e2e;--violet:#7162a9;--violetd:#51477a;color-scheme:light}
 *{box-sizing:border-box}
@@ -263,7 +263,7 @@ html[lang=ru] header .rt a.infob{font-weight:600;font-size:clamp(23px,2.1vw,30px
 header .rt a.infob:hover,header .rt a.infob:focus-visible{background:var(--violet);color:#fff}
 @media (max-width:560px){header .rt a.infob,html[lang=ru] header .rt a.infob{padding:10px 18px 8px}}</style>
 <style>/* Contact block and price rows (28 Dec 2026) */
-.contact{background:var(--olive)}.contact .cta:not(.alt):not(.off):hover,.contact .cta:not(.alt):not(.off):active{background:var(--violet)}.contact .label,.contact .price .pr small{opacity:1!important}.contact li a{border-color:rgba(246,244,238,.4)}
+.contact{background:var(--raspb)}.contact .cta:not(.alt):not(.off){background:var(--olive);color:#fff}.contact .cta:not(.alt):not(.off):hover,.contact .cta:not(.alt):not(.off):active{background:#f6f4ee;color:var(--olive)}.contact li a:hover span{text-decoration-color:currentColor}.contact .label,.contact .price .pr small{opacity:1!important}.contact li a{border-color:rgba(246,244,238,.4)}
 .contact{column-gap:clamp(32px,5vw,72px)}
 .contact .price{margin-top:40px}
 .contact .price .pr,html[lang=ru] .contact .price .pr{display:grid;grid-template-columns:minmax(0,1fr) auto 2.2em;align-items:baseline;gap:18px;padding:16px 0;border-bottom:1px solid rgba(246,244,238,.4);line-height:1.1}
@@ -271,16 +271,22 @@ header .rt a.infob:hover,header .rt a.infob:focus-visible{background:var(--viole
 .contact .price .pr b{font-weight:inherit;text-align:right}</style>
 <style>html[lang] .fold .ft{line-height:1.12}.mq.mq img{height:clamp(50px,6vw,78px);margin:0 clamp(16px,2vw,28px) 0 0}
 /* Type scale (28 Dec 2026): headings keep their large sizes, all small text is larger */
-html[lang] body{font-size:clamp(20px,1.65vw,24px)}
+html[lang] body{font-size:clamp(20px,1.8vw,26px)}
 html[lang] .lead,html[lang] .hero .hl p,html[lang] .depts .row .d{font-size:clamp(22px,2.2vw,32px)}
 html[lang] .biorow .bio{font-size:clamp(23px,2.5vw,36px)}
-html[lang] .row .d,html[lang] .cell p,html[lang] .empty,html[lang] .tri li,html[lang] .ab li,html[lang] .ab p,html[lang] .contact li a{font-size:clamp(20px,1.8vw,26px)}
+html[lang] .row .d,html[lang] .cell p,html[lang] .empty,html[lang] .tri li,html[lang] .ab li,html[lang] .ab p,html[lang] .contact li a{font-size:clamp(21px,1.95vw,28px)}
 html[lang] .ab .m,html[lang] .more,html[lang] .label,html[lang] .contact .label,html[lang] .contact .price .pr small,html[lang] .back,html[lang] .cell>span,html[lang] .row .n,html[lang] .row>span:last-child,html[lang] .chk .st,html[lang] .fc,html[lang] .btn{font-size:clamp(19px,1.6vw,23px)}
 html[lang] .contact .cta{font-size:clamp(20px,1.7vw,24px)}
 html[lang] .cell h2{font-size:clamp(26px,2.5vw,36px)}
 html[lang] .body h2,html[lang] .ab h2,html[lang] .tri h2,html[lang] .pay h2{font-size:clamp(29px,3vw,44px)}
 html[lang] .lk,html[lang] .pic figcaption,html[lang] .gal figcaption,html[lang] .grow figcaption,html[lang] footer{font-size:clamp(17px,1.3vw,19px)}
 html[lang] .body table.pass,html[lang] .body table.pass th{font-size:clamp(16px,1.5vw,21px)}
+html[lang] body,html[lang] .lead,html[lang] .hero .hl p,html[lang] .row .d,html[lang] .depts .row .d,html[lang] .cell p,html[lang] .tri li,html[lang] .ab li,html[lang] .ab p,html[lang] .contact li a,html[lang] .ab .m,html[lang] .more,html[lang] .label,html[lang] .back,html[lang] .cell>span,html[lang] .btn,html[lang] .cta,html[lang] .contact .price .pr small,html[lang] .biorow .bio,html[lang] .body table.pass td,html[lang] header .rt a:not(.infob),html[lang] header .lg button{font-weight:500}
+html[lang] b,html[lang] strong,html[lang] .body th{font-weight:700}
+html[lang] .price .pr b{font-weight:inherit}
+html[lang] .contact li a{font-size:clamp(19px,1.65vw,24px);gap:12px}
+html[lang] .contact .cta:not(.alt):not(.off){font-weight:500}
+@media (max-width:560px){html[lang=ru] .contact .price .pr{font-size:23px;gap:12px}html[lang] .contact .price .pr small{white-space:nowrap;font-size:17px}html[lang] .contact .cta:not(.alt):not(.off){font-size:clamp(16px,4.6vw,20px);padding:18px 16px;white-space:nowrap}}
 </style>
 </head>
 <body>
