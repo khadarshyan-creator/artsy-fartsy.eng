@@ -257,6 +257,11 @@ h1.big.itm{color:var(--violet)}
 @media (max-width:1000px){.happly .cta{max-width:none;font-size:clamp(16px,4.7vw,21px);padding:22px 8px}}
 .list .label.sr{margin:22px 0 8px}
 </style>
+<style>/* Info button (28 Dec 2026) */
+header .rt a.infob,html[lang=ru] header .rt a.infob{display:inline-block;padding:11px 24px 9px;background:var(--raspb);color:#fff;font:400 clamp(28px,2.5vw,36px)/1 'Bebas Neue','Oswald','Arial Narrow',Impact,sans-serif;letter-spacing:.03em;text-transform:uppercase;text-decoration:none}
+html[lang=ru] header .rt a.infob{font-weight:600;font-size:clamp(23px,2.1vw,30px)}
+header .rt a.infob:hover,header .rt a.infob:focus-visible{background:var(--violet);color:#fff}
+@media (max-width:560px){header .rt a.infob,html[lang=ru] header .rt a.infob{padding:10px 18px 8px}}</style>
 </head>
 <body>
 <div class="w">
@@ -470,7 +475,7 @@ const tr=h=>LANG!=='ru'?h:h.replace(/>([^<>]+)</g,(m,t)=>{
  if(k.startsWith('\u2190 ')){pre='\u2190 ';k=k.slice(2)}
  if(k.endsWith(' \u2197')){suf=' \u2197';k=k.slice(0,-2)}
  const v=RU[k];return v?'>'+t.replace(pre+k+suf,()=>pre+v+suf)+'<':m});
-const HD=()=>`<span class="rt"><span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span>${(location.hash&&location.hash!=='#')?'<a href="#" style="margin-right:24px">Home</a>':''}<a href="#s-about">Info</a></span>`;
+const HD=()=>`<span class="rt"><span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span>${(location.hash&&location.hash!=='#')?'<a href="#" style="margin-right:24px">Home</a>':''}<a class="infob" href="#s-about">Info</a></span>`;
 document.addEventListener('click',e=>{const b=e.target.closest('.lg button');if(!b)return;LANG=b.dataset.l;try{localStorage.setItem('lang',LANG)}catch(x){}draw()});
 
 const DAY=86400000;
