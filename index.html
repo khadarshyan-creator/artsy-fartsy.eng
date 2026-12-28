@@ -341,7 +341,7 @@ html[lang] .acts .cta,html[lang] .fmt .cta{background:var(--raspb)!important;col
 @media(max-width:560px){.nav{flex-wrap:nowrap;gap:12px}.nav .logo{flex:0 1 auto;min-width:0}.nav .logo img{height:auto!important;width:100%;max-width:170px}.nav .lg{white-space:nowrap}html[lang] header .nav a.ab-btn{padding:11px 13px}}
 html[lang] .hero .hl p.why{color:var(--ink)}
 html[lang] header .nav a.hm{margin:0}
-html[lang] .fmt h2{font-size:clamp(25px,2.1vw,30px)}html[lang] .hero .hl p{font-size:clamp(21px,1.7vw,24px);line-height:1.4}.contact .chatp{display:block;width:min(88%,360px);height:auto;margin:0 auto;filter:none;border-bottom:0}.contact .chatc ul{border-top:1px solid rgba(246,244,238,.4)}@media(max-width:900px){.contact .chatp{width:min(76%,300px)}}.contact .plink{margin:26px 0 0}.contact .plink a{font-weight:500}
+html[lang] .fmt h2{font-size:clamp(25px,2.1vw,30px)}html[lang] .hero .hl p{font-size:clamp(21px,1.7vw,24px);line-height:1.4}.contact .chatp{display:block;width:min(100%,430px);height:auto;margin:0 auto;filter:none;border-bottom:0}.contact .chatc ul{border-top:1px solid rgba(246,244,238,.4)}@media(max-width:900px){.contact .chatp{width:min(94%,400px)}}.contact .plink{margin:26px 0 0}.contact .plink a{font-weight:500}
 </style>
 </head>
 <body>
@@ -626,7 +626,7 @@ function about(){
  <p class="more">In more detail</p>
  ${ABOUT.map(b=>`<section class="ab"><div><h2>${b.h}</h2></div><div>${b.m?`<p class="m">${b.m}</p>`:''}${(b.p||[]).map(x=>`<p>${x}</p>`).join('')}${b.li?`<ul>${b.li.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${(b.p2||[]).map(x=>`<p style="margin-top:20px">${x}</p>`).join('')}</div></section>`).join('')}
  <section class="contact"><div><p class="label">Contact</p><h2 class="big">Up for a chat?</h2><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a><div class="price"><p class="pr"><span>Individual</span><small>60 min</small><b>€40</b></p><p class="pr"><span>Group</span><small>90 min</small><b>€20</b></p><p class="pr"><span>Speaking club</span><small>90 min</small><b>€15</b></p></div></div>
- <div class="chatc"><img class="chatp" src="images/cut-hat_bw.webp" width="570" height="589" alt="Daria Khadyshyan smiling in a leopard-print bucket hat"><ul><li><a href="https://t.me/donnnakebab" target="_blank" rel="noopener">Telegram: @donnnakebab <span>\u2197</span></a></li><li><a href="https://www.instagram.com/iam_donnakebab/" target="_blank" rel="noopener">Instagram: @iam_donnakebab <span>\u2197</span></a></li></ul></div></section></div>`}
+ <div class="chatc"><img class="chatp" src="images/cut-staff_bw.webp" width="1020" height="914" alt="Daria Khadyshyan sitting with a tall sunflower and a stone head"><ul><li><a href="https://t.me/donnnakebab" target="_blank" rel="noopener">Telegram: @donnnakebab <span>\u2197</span></a></li><li><a href="https://www.instagram.com/iam_donnakebab/" target="_blank" rel="noopener">Instagram: @iam_donnakebab <span>\u2197</span></a></li></ul></div></section></div>`}
 function delf(){
  const now=new Date(),t0=new Date(DELF_START+'T00:00:00'),t1=new Date(DELF_TARGET+'T00:00:00');
  const left=Math.max(0,Math.ceil((t1-now)/DAY)),started=now>=t0,day=Math.min(100,left);
