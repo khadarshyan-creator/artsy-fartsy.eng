@@ -146,10 +146,21 @@ td.k{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}
 .tfrow{padding:18px 0;border-bottom:1px solid var(--line)}.tfrow .rw{margin-top:12px}.tfrow:last-child{border-bottom:0;padding-bottom:0}
 /* opening card + poster */
 .hero>.wrap{max-width:1280px}
-.herorow{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:36px;align-items:start}
-.heropic{margin:0}.heropic img{display:block;width:100%;height:auto}
-.heropic figcaption{font-size:18px;color:var(--soft);margin-top:8px}
-@media(max-width:900px){.herorow{grid-template-columns:minmax(0,1fr)}.heropic{max-width:440px}}
+.herorow{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:36px;align-items:stretch;margin-bottom:72px}
+.herorow .label{max-width:none;display:flex;flex-direction:column}
+.herorow .what{text-wrap:balance}
+.herorow .chips{margin-top:auto;padding-top:24px}
+.heropic{margin:0;position:relative}.heropic img{display:block;width:100%;height:auto}
+.heropic figcaption{position:absolute;top:100%;left:0;font-size:18px;color:var(--soft);margin-top:8px}
+.herorow .who{font-size:clamp(42px,5.5vw,79px)}.herorow .who span{display:block}
+.hero .objs{max-width:none;border-top:0;padding-top:0;margin-top:0}
+.objs h2{font-size:clamp(30px,3.4vw,40px);margin:0 0 4px}
+.objs>p{color:var(--soft);max-width:none}
+.objs ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 28px}
+.objs li{border-top:2px solid var(--acc);padding-top:12px;font-size:19px;line-height:1.45;color:var(--ink)}
+.hero .toc{margin-top:40px}
+@media(max-width:1250px){.herorow .label{padding:32px 34px}.herorow .bodytxt{font-size:19px}.herorow .what{font-size:21px}.herorow .chip{font-size:16px;padding:4px 11px}.objs ul{gap:18px 20px}.objs li{font-size:18px}}
+@media(max-width:900px){.herorow{grid-template-columns:minmax(0,1fr);margin-bottom:36px}.heropic{max-width:440px}.heropic figcaption{position:static}.objs ul{grid-template-columns:minmax(0,1fr);gap:0}.objs li{border-top:1px solid var(--line);padding:12px 0}}
 /* reading + glossary */
 .readwrap{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:36px;align-items:start}
 .read-body{display:flex;flex-direction:column;gap:18px}
@@ -196,11 +207,11 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
     <div class="what">A reading lesson on taste, devotion and the vocabulary of a brand</div>
     <hr>
     <p class="bodytxt">“It transcends sartorial allegiance — people seem intent on inhabiting the Paloma Wool universe itself.”</p>
-    <div class="objs"><h5>Learning objectives</h5><p style="margin:0 0 4px;font-size:18px;color:var(--soft)">By the end of the lesson, you can:</p><ul><li>read a profile of a fashion label for gist and close detail, using the glosses</li><li>use the new vocabulary and collocations about brands, taste and devotion accurately</li><li>tell near-synonyms apart and choose the precise word</li><li>talk about brand loyalty, and why people lose interest, with reasons and examples</li><li>write 140&ndash;180 words about a brand you are loyal to or have left</li></ul></div>
     <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Reading</span><span class="chip">Vocabulary</span><span class="chip">Writing</span></div>
   </div>
   <figure class="heropic"><img src="../images/pw-berlin-tour.jpg" alt="Paloma Wool, Berlin tour poster: a grey profile portrait with blue lettering"><figcaption>Paloma Wool, Berlin tour poster. © Paloma Wool</figcaption></figure>
   </div>
+  <div class="objs"><h2>Learning objectives</h2><p>By the end of the lesson, you can:</p><ul><li>read a profile of a fashion label for gist and close detail, using the glosses</li><li>use the new vocabulary and collocations about brands, taste and devotion accurately</li><li>tell near-synonyms apart and choose the precise word</li><li>talk about brand loyalty, and why people lose interest, with reasons and examples</li><li>write 140&ndash;180 words about a brand you are loyal to or have left</li></ul></div>
   <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#reading1">Reading</a><a href="#gist">Gist</a><a href="#close">True or false</a><a href="#lexisA">Lexis</a><a href="#collocation">Collocations</a><a href="#precision">Precision</a><a href="#transform">Transformation</a><a href="#discussion">Discussion</a><a href="#writing">Writing</a><a href="#recap">Recap</a></nav>
 </div></header>
 <!-- 2 · WARM-UP -->
