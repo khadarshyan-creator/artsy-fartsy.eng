@@ -162,12 +162,12 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 </style>
 <style id="lesson-open">/* Computer: one width and one text scale for the whole lesson */
 @media(min-width:1001px){
-body{zoom:var(--k,.8)}
-:root{--v:1px;--w:calc(1210px*var(--r,1.25));--z:1.25}
+body{zoom:var(--k,.95)}
+:root{--v:1px;--w:calc(min(1210px,var(--W,1210px))*var(--r,1.05));--z:1.2}
 .hero{box-sizing:border-box;padding:20px 0 28px!important}
 .hero>.wrap{width:var(--w);max-width:none!important;margin:0 auto}
 .band{padding-left:0!important;padding-right:0!important}
-:not(.hero)>.wrap:not(.wrap .wrap){zoom:var(--z,1.15);width:calc(var(--w)/var(--z,1.15));max-width:none!important;margin-left:auto;margin-right:auto}
+:not(.hero)>.wrap:not(.wrap .wrap){zoom:var(--z,1.2);width:calc(var(--w)/var(--z,1.2));max-width:none!important;margin-left:auto;margin-right:auto}
 .iggal figure{display:flex;flex-wrap:wrap;gap:8px;width:780px;max-width:100%;margin:0 auto}.iggal .igrow{display:contents}.iggal .igrow img{flex:none!important;width:auto;height:268px;margin:0}.iggal .igrow:nth-child(2) img:last-child,.iggal .igrow:nth-child(3) img{height:271.4px}.iggal figure::before{content:"";order:0;display:none}.iggal figcaption{flex:0 0 100%;margin:0}
 .wrap>figure[style*="max-width:620px"]{max-width:470px!important}
 .band .ftitle{font-size:46px!important}
@@ -197,7 +197,7 @@ body{zoom:var(--k,.8)}
 .hero .toc{margin-top:calc(var(--v)*20);font-size:max(16px,calc(var(--v)*20));gap:6px calc(var(--v)*18)}
 }
 </style>
-<script id="lesson-scale">(()=>{const f=()=>{const h=Math.min(innerWidth/1440,innerHeight/800,1.65),kh=Math.max(.66,h),k=Math.min(1.12,Math.max(.68,.8*h)),s=document.documentElement.style;s.setProperty("--kh",kh.toFixed(4));s.setProperty("--k",k.toFixed(4));s.setProperty("--r",(kh/k).toFixed(4));s.setProperty("--H",(innerHeight/kh).toFixed(1)+"px")};f();addEventListener("resize",f)})()</script>
+<script id="lesson-scale">(()=>{const S=[.25,.33,.5,.67,.75,.8,.9,1,1.1,1.25,1.5,1.75,2,2.5,3],get=()=>{try{return +localStorage.getItem("zb")||0}catch(e){return 0}},put=v=>{try{localStorage.setItem("zb",v)}catch(e){}};let b=get();const f=()=>{const W=innerWidth,Q=innerHeight;let z=outerWidth?outerWidth/W:1;if(z>1.05)z=Math.max(1,Math.min(z,(outerHeight-120)/Q));z=S.reduce((a,c)=>Math.abs(c-z)<Math.abs(a-z)?c:a);if(!b||z===1){b=z<.85?z:1;put(b)}const h=Math.min(W*z/1440,Q*z/800,1.65),kh=Math.min(Math.max(.66,h)/b,W*.95/1210),k=Math.min(1.12,Math.max(.76,.95*h))/b,s=document.documentElement.style;s.setProperty("--kh",kh.toFixed(4));s.setProperty("--k",k.toFixed(4));s.setProperty("--r",(kh/k).toFixed(4));s.setProperty("--H",(Q*Math.min(z/b,1)/kh).toFixed(1)+"px");s.setProperty("--W",(W*.94/kh).toFixed(1)+"px")};f();addEventListener("resize",f)})()</script>
 <header class="band hero"><div class="wrap">
   <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="../teachers/poster-design-vocabulary-teachers-notes.pdf">Teacher’s notes (PDF)</a></p>
   <div class="label onecard">
