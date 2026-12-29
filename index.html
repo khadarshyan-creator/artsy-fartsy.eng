@@ -439,7 +439,7 @@ body:has(.hword) .w{max-width:none;width:calc(var(--u)*1210);padding-left:0;padd
 html[lang] .hero:has(.hword) .hl p{margin:calc(var(--u)*26) 0 0;max-width:16em;font-size:max(20px,calc(var(--u)*27));line-height:1.5!important}
 html[lang] .hero:has(.hword) .hl p.goal{color:var(--ink);font-size:max(18px,calc(var(--u)*23));margin-top:calc(var(--u)*40)!important;max-width:18.6em}
 html[lang] .hero:has(.hword) .hl p.gloss{color:var(--violet);font-size:max(16px,calc(var(--u)*18));margin-top:calc(var(--u)*16)!important;max-width:none}
-html[lang=ru] .hero .hl p.gloss{display:none}
+html[lang=ru] .hero:has(.hword) .hl p.goal{max-width:none;padding-right:calc(var(--u)*18);font-size:max(16px,calc(var(--u)*22));margin-top:calc(var(--u)*30)!important;text-wrap:balance}
 .hero:has(.hword)>figure{grid-column:2;grid-row:3;margin:0}
 .hero:has(.hword)>figure img{display:block;width:100%;height:auto}
 .hero:has(.hword) .happly{grid-column:1;grid-row:3;align-self:end;display:flex;flex-direction:column;align-items:flex-start;gap:calc(var(--u)*26);margin:0;padding:0}
@@ -780,7 +780,7 @@ function doPrint(){
  try{window.print()}catch(e){}
 }
 /* ---- Layout update, 28 Dec 2026 ---- */
-Object.assign(RU,{"Go after that job or grant, present your oeuvre*, or get ready to study in English":"Чтобы откликаться на вакансии и гранты, рассказывать о своём творчестве или готовиться к учёбе на английском","Real students: the goal, the lessons and what came out of it.":"Реальные ученики: цель, уроки и что из этого вышло.","First lesson free":"Первый урок бесплатно","All formats and monthly passes":"Все форматы и абонементы","English for work and relocation":"Английский для работы и переезда",
+Object.assign(RU,{"Go after that job or grant, present your oeuvre*, or get ready to study in English":"Чтобы откликаться на вакансии и гранты, рассказывать о своей oeuvre* или готовиться к учёбе на английском","*oeuvre: everything an artist makes in a lifetime":"*oeuvre: всё, что художник создал за жизнь","Real students: the goal, the lessons and what came out of it.":"Реальные ученики: цель, уроки и что из этого вышло.","First lesson free":"Первый урок бесплатно","All formats and monthly passes":"Все форматы и абонементы","English for work and relocation":"Английский для работы и переезда",
 "The road to DELF B2, in real time":"Дорога к DELF B2 в реальном времени",
 "Lessons":"Уроки","Materials":"Материалы","About Daria":"О Дарье",
 "English lessons for creatives and curious professionals.":"Английский для творческих людей и любознательных профессионалов.",
