@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<title>Graphic design for fashion</title>
+<title>Graphic design for fashion: Acne Art Department</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -34,6 +34,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin-top:22px}
 .axes div{border-top:1px solid var(--ink);padding-top:8px}
 .axes h5{margin:0 0 4px;font:600 18px Outfit}.axes p{font-size:18px;color:var(--soft)}
+.objs{margin-top:22px;border-top:1px solid var(--ink);padding-top:8px;max-width:70ch}.objs h5{margin:0 0 4px;font:600 18px Outfit}.objs ul{margin:0;padding-left:20px;font-size:18px;color:var(--soft)}.objs li{margin:2px 0}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:18px}
 .chip.a{background:var(--ink);color:var(--bg)}
@@ -125,74 +126,65 @@ td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
 td.k{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}
 @media(max-width:700px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--ink);padding:10px 0}td{border:0;padding:3px 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
-.qcard{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.qnum{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}.qtext{font-weight:500;font-size:21px}
-.reveal{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}.reveal:hover{background:var(--ink);color:var(--bg)}
-.phrase{display:none;font-style:italic}.phrase.open{display:block}
-.closing{font-size:22px;font-weight:500}
-.fru{font-weight:500}
-.matchwrap{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}@media(max-width:560px){.matchwrap{grid-template-columns:1fr}}
-.tile.done{background:#e3f1e8;color:var(--ok);border-color:transparent;cursor:default}
-.tile.shake{border-color:var(--wrong)}
-.matchfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
-.readwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}@media(max-width:820px){.readwrap{grid-template-columns:1fr}}
-.read-body{display:grid;gap:14px;font-size:21px;line-height:1.7}.read-body p{max-width:none}
-.gl{border:0;border-bottom:2px solid var(--acc);background:rgba(139,135,83,.18);padding:0 2px;font:inherit;color:inherit;cursor:pointer}.gl.seen{background:transparent;border-bottom-color:var(--ok)}
-.glpanel{background:var(--card);border:1px solid var(--line);padding:18px 20px;position:sticky;top:16px;display:grid;gap:8px}
-.glpanel h3{color:var(--acc)}.glhint,.def{color:var(--soft);font-size:19px}.def{color:var(--ink);font-weight:500}.glmeta{font-size:18px;color:var(--soft)}
-.srcline{font-size:18px;color:var(--soft)}
-.quizwrap{display:grid;gap:22px}
-.stem{font-weight:600;font-size:21px;margin-bottom:10px}
-.opts{display:grid;gap:8px}
-.opt{display:flex;gap:12px;text-align:left;background:var(--card);border:1px solid var(--ink);border-radius:12px;padding:11px 14px;min-height:44px}
-.opt .k{font-family:"Bebas Neue";font-size:24px;color:var(--acc);line-height:1.2}
-.opt:hover{background:var(--ink);color:var(--bg)}.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}.opt.no{background:var(--wrong);border-color:var(--wrong);color:#fff}.opt.ok .k,.opt.no .k{color:#fff}
-.fb{display:none;margin-top:10px;font-size:19px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.fb.show{display:block}
-#tfWrap{border-top:1px solid var(--ink)}
-.tfrow{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
-.tfrow>div:first-child{flex:1 1 360px}.stmt{font-weight:500;font-size:21px}
-.ev{display:none;margin-top:8px;font-size:19px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.ev.show{display:block}
-.tfbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
-.tf,.evbtn{border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px}.evbtn{border-style:dashed;background:transparent}
-.tf:hover{background:var(--ink);color:var(--bg)}.tf.ok{background:var(--ok);border-color:var(--ok);color:#fff}.tf.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
-.bank{display:flex;flex-wrap:wrap;gap:8px}
-.word{border:1px solid var(--ink);background:var(--card);border-radius:999px;padding:8px 16px;min-height:44px}.word.sel{background:var(--acc);border-color:var(--acc);color:#fff}.word[data-used="1"]{opacity:.35;text-decoration:line-through}
-.gaps{display:grid;gap:4px;border-top:1px solid var(--ink)}
-.gitem{max-width:none;display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:21px;line-height:2.1}
-.gitem .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);width:32px}
-.gap{border:0;border-bottom:2px solid var(--ink);background:transparent;min-width:110px;padding:2px 8px;font:inherit}
-.gap.filled{background:rgba(139,135,83,.18)}.gap.ok{background:#e3f1e8;border-color:var(--ok);color:var(--ok)}.gap.bad{background:#f8e4e2;border-color:var(--wrong);color:var(--wrong)}.gap .fix{display:block;font-size:18px;color:var(--ok)}
-.wf{border-top:1px solid var(--ink)}.wfgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}.wfcover{margin:0}.wfcover img{display:block;width:100%;height:auto}.wfcover figcaption{font-size:18px;color:var(--soft,#6e6068);margin-top:8px;line-height:1.5}@media (max-width:760px){.wfgrid{grid-template-columns:1fr}.wfcover{max-width:300px}}
-.wfrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}
-.src{font-weight:600;width:130px}.arw{color:var(--acc)}
-.wfrow input{border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px;width:220px;max-width:100%}
-.wfrow input.ok{border-color:var(--ok);background:#e3f1e8}.wfrow input.bad{border-color:var(--wrong);background:#f8e4e2}
-.corr{display:none;color:var(--ok);font-weight:600}.corr.show{display:inline}
-.pcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin-top:8px}
-.pcols>div{background:var(--card);border:1px solid var(--line);padding:12px 14px}.pcols .p{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}.pcols p{font-size:19px}
-.stance{background:var(--card);border:1px solid var(--line);padding:20px 22px;display:grid;gap:12px}
-.st{font-size:clamp(20px,2.6vw,26px);font-weight:500}
-.seg{display:flex;gap:8px}.seg button{width:48px;height:48px;border:1px solid var(--ink);background:transparent;border-radius:50%;font-weight:600}.seg button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:14px}
+.grid2.stack{grid-template-columns:1fr}
+.gcell{background:var(--card);border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.gs{font-weight:500;font-size:21px;max-width:none}
+.gcell .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.gcell .chips button{border:1px solid var(--ink);background:var(--bg);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left;max-width:100%}
+.gcell .chips button:hover:not(:disabled){background:var(--ink);color:var(--bg)}
+.gcell .chips button.ok{background:var(--ok);border-color:var(--ok);color:#fff}.gcell .chips button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.gcell .chips button:disabled{cursor:default}
+.read-pull{font-family:"Bebas Neue";font-size:clamp(28px,4vw,40px);line-height:1.05;color:var(--acc);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0;max-width:none}
+.read-note{background:var(--card);border-left:3px solid var(--acc);padding:14px 18px;font-size:20px;max-width:none}
+.read-loose{gap:16px}
+.speak{border-left:3px solid var(--acc);padding-left:16px}.speak .b{font-size:21px}
+.prompt b{display:block;color:var(--acc);font-weight:600}
+.phrase.show{display:block}
+.k{}
+.ev{display:none;margin-top:6px}.ev.show{display:block}
+.tfrow{padding:18px 0;border-bottom:1px solid var(--line)}.tfrow .rw{margin-top:12px}.tfrow:last-child{border-bottom:0;padding-bottom:0}
+.iggal{padding-top:34px;padding-bottom:34px}.iggal figure{margin:0;display:grid;gap:10px}.igrow{display:flex;gap:10px}.igrow img{display:block;min-width:0;width:0;height:auto}
+.iggal figcaption{font-size:18px;color:var(--soft)}
+@media(max-width:1130px){.iggal{padding-left:5vw;padding-right:5vw}}
+/* reading + glossary */
+.readwrap{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:36px;align-items:start}
+.read-body{display:flex;flex-direction:column;gap:18px}
+.gl{display:inline;font:inherit;font-weight:500;color:var(--acc);background:none;border:0;border-bottom:2px dotted var(--acc);border-radius:0;padding:0;margin:0;line-height:inherit}
+.gl:hover{background:var(--acc);color:var(--bg)}
+.gl.seen{border-bottom-style:solid}
+.glpanel{position:sticky;top:64px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);padding:18px 20px}
+.glpanel h3{font-size:30px;margin:4px 0 8px}
+.glpanel .def{font-size:20px;line-height:1.5}
+.glhint{color:var(--soft);font-size:18px;line-height:1.5}
+.glmeta{color:var(--soft);font-size:18px;margin-top:12px}
+@media(max-width:820px){.readwrap{grid-template-columns:minmax(0,1fr);gap:20px}.glpanel{top:auto;bottom:0;padding:12px 16px;box-shadow:0 -10px 24px -16px rgba(59,42,53,.5)}.glpanel .eyebrow{display:none}.glpanel h3{font-size:26px;margin:0 0 4px}.glmeta{margin-top:6px}}
+.gl.key{border-bottom-style:solid;font-weight:600}.gl.seen{border-bottom-style:dotted}.gl.key.seen{border-bottom-style:solid}
+.lede{font-size:20px}.sub{font-size:30px;margin:18px 0 0}.srcline{font-size:18px;color:var(--soft)}
+.ipa{color:var(--soft);font-family:"Noto Sans","Segoe UI",Arial,sans-serif;font-size:18px}
+.say8{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px}
+.say8>div{background:var(--card);border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.w8{font-size:24px}.w8 b,.k2 b{font-weight:700;color:var(--acc)}
+.fb{margin:0;padding-left:24px;display:grid;gap:10px;max-width:70ch}
+.sayall summary{cursor:pointer;display:inline-block;border:1px solid var(--ink);border-radius:999px;padding:10px 20px;list-style:none}.sayall summary::-webkit-details-marker{display:none}.sayall summary:hover,.sayall[open] summary{background:var(--ink);color:var(--bg)}.sayall .lede{margin:16px 0}
+.rec td{vertical-align:top}.k2{font-size:22px;white-space:nowrap}
+.prompts{margin-top:4px}
+/* discussion */
+.stance{background:var(--card);border:1px solid var(--line);padding:22px 24px;margin-bottom:12px}
+.stance .st{font-size:24px;font-weight:500;line-height:1.4;max-width:none}
+.seg{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 10px}
+.seg button{width:52px;height:52px;border:1px solid var(--ink);border-radius:50%;background:transparent;color:var(--ink);font-size:20px}
+.seg button:hover,.seg button.on{background:var(--ink);color:var(--bg)}
 .slabel{color:var(--soft)}
-.prompts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
-.prompt{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);padding:14px 16px}.pn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
-.speaktask{border-left:3px solid var(--acc);padding-left:16px}.speaktask .body{font-size:21px}
-.chiprow{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chiprow span{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:18px}
-.chips:has(.chiprow){display:block}
-.langbank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
-.langbank>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}.langbank h4{font-size:24px;color:var(--acc);margin-bottom:6px}.langbank p{font-style:italic;color:var(--soft);font-size:19px}
-.prodwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}@media(max-width:820px){.prodwrap{grid-template-columns:1fr}}
-.brief{margin-bottom:12px}
-.lines{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--ink)}.lines li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.lines .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);width:30px}.lines small{display:block;color:var(--soft)}
-.checklist{display:flex;flex-direction:column;gap:8px}.checklist h4{font-size:26px}
-.writebox textarea{width:100%;min-height:240px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
-.recap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px}@media(max-width:820px){.recap{grid-template-columns:1fr}}
-.takes{list-style:none;margin:0 0 20px;padding:0;border-top:1px solid var(--ink)}.takes li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}.takes .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
-.lexis .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:2px 16px;margin-top:6px}.lexis .item{display:block;padding:4px 0;border-bottom:1px solid var(--line);font-size:19px;border-top:0}
-.recapfoot{font-size:18px;color:var(--soft);margin-top:14px}
-.scorebox,.homework{background:var(--card);border:1px solid var(--line);padding:18px 20px;margin-bottom:14px;display:grid;gap:6px}
-.scorebox .big{font-family:"Bebas Neue";font-size:64px;line-height:1;color:var(--acc)}.of{color:var(--soft);font-size:18px}
+.prompts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:0 36px;margin-bottom:20px}
+.prompt{display:flex;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.prompt .pn{flex:0 0 34px;font-family:"Bebas Neue";font-size:28px;line-height:1.1;color:var(--soft)}
+.prompt b{font-size:21px;margin-bottom:4px}
+.langbank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px;margin-top:20px}
+.langbank>div{background:var(--card);border:1px solid var(--line);padding:18px 20px}
+.langbank h4{font-size:26px;margin:0 0 8px}
+.reveal{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:8px 16px;min-height:44px;margin-top:6px}.reveal:hover{background:var(--ink);color:var(--bg)}
+.phrase{display:none;font-style:italic;margin-top:6px}
 .fru{font-weight:500;font-size:20px;line-height:1.4}
 
 </style>
@@ -210,6 +202,7 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 .herotext .chips{margin-top:24px}
 @media(max-width:900px){.herotext .openq{padding:20px 20px 22px}.herotext .openq .q{font-size:28px}.herotext .chips{margin-top:20px}}
 </style>
+<style>/* photos from the book, beside the tasks */.side{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:start}.side.rev{grid-template-columns:minmax(0,1.15fr) minmax(0,1.1fr)}.side>div{display:grid;gap:18px}.clg{margin:0;display:grid;gap:12px}.pile{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start}.pile img{display:block;width:100%;height:auto;border:4px solid #fff;box-shadow:0 10px 26px -10px rgba(59,42,53,.45);grid-row:1}.clg figcaption{font-size:16px;line-height:1.45;color:var(--soft)}.p1 img:nth-child(1){grid-column:1/8;margin-top:0}.p1 img:nth-child(2){grid-column:7/13;margin-top:22%;z-index:1}.p1 img:nth-child(3){grid-column:1/11;margin-top:62%;z-index:2}.p2 img:nth-child(1){grid-column:1/12}.p2 img:nth-child(2){grid-column:4/13;margin-top:44%;z-index:1}.p2 img:nth-child(3){grid-column:1/10;margin-top:112%;z-index:2}.p3 img:nth-child(1){grid-column:1/9}.p3 img:nth-child(2){grid-column:5/13;margin-top:46%;z-index:1}.p3 img:nth-child(3){grid-column:1/11;margin-top:112%;z-index:2}@media(max-width:640px){.side,.side.rev{grid-template-columns:minmax(0,1fr)}.clg{max-width:420px}}</style>
 </head>
 <body><style>.homebtn{position:fixed;top:10px;right:10px;z-index:60;font:500 18px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;color:#5a5e2e;background:rgba(255,255,255,.92);border:1px solid #5a5e2e;border-radius:999px;padding:8px 14px;text-decoration:none;box-shadow:0 1px 6px rgba(0,0,0,.08)}.homebtn:hover,.homebtn:active{background:#5a5e2e;color:#fff}@media print{.homebtn{display:none}}@media (max-width:700px){body{padding-top:40px}}</style><a class="homebtn" href="../">Home</a>
 
@@ -280,670 +273,615 @@ body{zoom:var(--k,.95)}
   <div class="label onecard">
   <div class="herorow">
   <div class="herotext">
-    <div class="who">Graphic design for <span>fashion</span></div>
+    <div class="who">Graphic design for fashion: <span>Acne Art Department</span></div>
     <hr>
-    <p class="bodytxt">“Can creativity survive when it becomes a commodity?”</p>
-    <div class="openq"><p class="lab">Look at the cover</p><p class="q">Is this fashion, design or art?</p><p class="more">What do you notice first? Who do you think this book is for?</p><details><summary>Useful phrases</summary><p>The first thing I notice is… · It looks more like… than… · It must be aimed at…</p></details></div>
-    <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Reading</span><span class="chip">Vocabulary</span><span class="chip">Writing</span></div>
+    <p class="bodytxt">“Branding is considered a promise, an experience and a memory.”</p>
+    <div class="openq"><p class="lab">Look at the magazine cover</p><p class="q">Is this fashion, design or art?</p><p class="more">What do you notice first? Who do you think this magazine is for?</p><details><summary>Useful phrases</summary><p>The first thing I notice is… · It looks more like… than… · It must be aimed at…</p></details></div>
+    <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Reading</span><span class="chip">Speaking</span><span class="chip">Vocabulary</span></div>
   </div>
-  <figure class="heropic"><img src="../images/gdf-cover-trim.jpg" alt="Graphic Design for Fashion, Jay Hess and Simone Pasztorek, Laurence King, 2010"><figcaption>Jay Hess and Simone Pasztorek, <i>Graphic Design for Fashion</i>, Laurence King, 2010</figcaption></figure>
+  <figure class="heropic"><img src="../images/ac-cover-green.jpg" alt="Acne Paper magazine cover: a man in profile with blue and red painted skin and a green ponytail" width="354" height="578"><figcaption><i>Acne Paper</i> cover. Design: Acne Art Department. From Jay Hess and Simone Pasztorek, <i>Graphic Design for Fashion</i>, Laurence King, 2010</figcaption></figure>
   </div>
   </div>
-  <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#lexis">Lexis</a><a href="#collocations">Collocations</a><a href="#reading1">Reading</a><a href="#gist">Gist</a><a href="#close">True or false</a><a href="#gaps">Gap fill</a><a href="#forms">Word forms</a><a href="#discussion">Discussion</a><a href="#writing">Writing</a><a href="#recap">Recap</a></nav>
+  <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#gist">Gist</a><a href="#text">Text</a><a href="#close">Detail</a><a href="#meaning">Words</a><a href="#sound">Pronunciation</a><a href="#precision">Which word?</a><a href="#collocation">Collocation</a><a href="#discussion">Discussion</a><a href="#feedback">Feedback</a><a href="#writing">Homework</a><a href="#recap">Recap</a></nav>
 </div></header>
-<!-- ============ 2 — WARM-UP ============ -->
 <hr class="rule"><section class="band" id="warmup"><div class="wrap room">
-  <p class="tag">01 — Warm-up · 5 min · speaking</p>
-  <h2 class="ftitle">Before we re-read</h2>
-  <div class="qgrid">
-    <article class="qcard">
-      <span class="qnum">01</span>
-      <p class="qtext">What does creativity mean to you — and when did you last feel it?</p>
-      <button class="reveal" data-target="ph1">Useful phrase</button>
-      <p class="phrase" id="ph1">“For me, creativity is less about lightning bolts and more about…”</p>
-    </article>
-    <article class="qcard">
-      <span class="qnum">02</span>
-      <p class="qtext">Does complete freedom make you more creative, or do limitations?</p>
-      <button class="reveal" data-target="ph2">Useful phrase</button>
-      <p class="phrase" id="ph2">“I’d argue that constraints actually sharpen the work, because…”</p>
-    </article>
-    <article class="qcard">
-      <span class="qnum">03</span>
-      <p class="qtext">Has a client ever made you <em>more</em> creative? Tell the story.</p>
-      <button class="reveal" data-target="ph3">Useful phrase</button>
-      <p class="phrase" id="ph3">“Oddly enough, yes — the brief forced me to…”</p>
-    </article>
+  <p class="tag">Stage 1 · Warm-up · 8 min · pairs</p>
+  <h2 class="ftitle">What is a brand, really?</h2>
+  <p class="lede">Read the paragraph once. Then tell your partner what the first sentence means, in simple words.</p>
+  <div class="stance"><p class="st" style="font-size:22px;font-weight:400;line-height:1.6">There is a simplicity to the most effective branding that <b>belies</b> its underlying complexity. More than an identifiable logo, branding is considered a promise, an experience and a memory. The message must communicate the ambition of the label and the personal and social benefits of association. The nature of fashion elevates <b>aspiration</b> above authenticity. Competition is fierce and growing: the consumer is <b>bombarded with</b> hundreds of branded messages every day. The challenge lies in controlling these very <b>intangible</b> elements with very tangible means.</p></div>
+  <p><b>belie</b> = give a false idea of something · <b>aspiration</b> = a strong wish to become or have something · <b>be bombarded with</b> = receive far too much of something · <b>intangible</b> = real, but impossible to touch or measure</p>
+  <p class="srcline">Introduction to the section on branding, <i>Graphic Design for Fashion</i>, Jay Hess and Simone Pasztorek, Laurence King, 2010.</p>
+<div class="side"><div>
+  <div class="drill" id="warm">
+    <div class="item"><span class="n">01</span><div class="body"><p class="sent">“A promise, an experience and a memory.” Choose a brand you know well and name all three.</p>
+      <button class="reveal" data-target="p1">Useful phrase</button>
+      <p class="note" id="p1">“The promise is…, the experience is…, and what I remember is…”</p></div></div>
+    <div class="item"><span class="n">02</span><div class="body"><p class="sent">“Aspiration above authenticity.” Do people dress as who they are, or as who they would like to be?</p>
+      <button class="reveal" data-target="p2">Useful phrase</button>
+      <p class="note" id="p2">“I’d say most of us dress for…, but…”</p></div></div>
+    <div class="item"><span class="n">03</span><div class="body"><p class="sent">Would you buy jeans from a brand named after a skin problem? Why, or why not?</p>
+      <button class="reveal" data-target="p3">Useful phrase</button>
+      <p class="note" id="p3">“It would put me off at first, but if everyone wore them…”</p></div></div>
   </div>
-  <p class="closing">In the text, creativity is not a moment. It is a series of decisions.</p>
+</div><figure class="clg p1"><div class="pile"><img src="../images/ac-abc.jpg" alt="A white plastic bag printed with a hand-drawn alphabet and numbers" width="448" height="585" loading="lazy" style="flex:0.766 1 0"><img src="../images/ac-bluebag.jpg" alt="A plastic bag with wide diagonal black and blue stripes" width="358" height="590" loading="lazy" style="flex:0.607 1 0"><img src="../images/ac-labels.jpg" alt="Leather and fabric jeans labels, metal buttons, a receipt and a brown envelope, all printed with the words Acne Jeans" width="808" height="1135" loading="lazy" style="flex:0.712 1 0"></div><figcaption>Shopping bags and jeans labels. Design: Acne Art Department. From <i>Graphic Design for Fashion</i>, Laurence King, 2010</figcaption></figure></div>
 </div></section>
-<!-- ============ 3 — FLASHCARDS ============ -->
-<hr class="rule"><section class="band" id="lexis"><div class="wrap room">
-  <p class="tag">02 — Lexis A · 10 cards · click to flip</p>
-  <h2 class="ftitle">Ten items. Flip each one, then say a sentence with it.</h2>
-  <div class="cards">
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">01</span><span class="fterm">visual identity</span></span>
-      <span class="flip-b"><span class="fnum">01</span><span class="fru">the look of a brand as a whole: logo, typeface, colours and imagery</span><span class="fex">“The brand’s visual identity is built on one typeface and three colours.”</span></span>
-    </span></button>
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">02</span><span class="fterm">printed matter</span></span>
-      <span class="flip-b"><span class="fnum">02</span><span class="fru">anything produced by printing: posters, books, catalogues, invitations</span><span class="fex">“Posters, catalogues, invitations: printed matter still matters.”</span></span>
-    </span></button>
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">03</span><span class="fterm">brand management</span></span>
-      <span class="flip-b"><span class="fnum">03</span><span class="fru">controlling how a brand is presented and perceived over time</span><span class="fex">“Design responsibility now reaches into brand management.”</span></span>
-    </span></button>
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">04</span><span class="fterm">art direction</span></span>
-      <span class="flip-b"><span class="fnum">04</span><span class="fru">deciding the visual style and imagery of a project, such as a campaign or lookbook</span><span class="fex">“Marc Ascoli was the art director behind the lookbook.”</span></span>
-    </span></button>
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">05</span><span class="fterm">a layout</span></span>
-      <span class="flip-b"><span class="fnum">05</span><span class="fru">the way text and images are arranged on a page</span><span class="fex">“The layout of the lookbook is deliberately asymmetric.”</span></span>
-    </span></button>
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">06</span><span class="fterm">typography</span></span>
-      <span class="flip-b"><span class="fnum">06</span><span class="fru">the art and technique of choosing and arranging type</span><span class="fex">“She experiments with typography the way others experiment with colour.”</span></span>
-    </span></button>
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">07</span><span class="fterm">a creative outlet</span></span>
-      <span class="flip-b"><span class="fnum">07</span><span class="fru">an activity that lets you express your creative ideas</span><span class="fex">“Self-initiated projects are a creative outlet for the studio.”</span></span>
-    </span></button>
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">08</span><span class="fterm">refinement</span></span>
-      <span class="flip-b"><span class="fnum">08</span><span class="fru">small improvements that make something better or more precise</span><span class="fex">“The idea was good; it needed another month of refinement.”</span></span>
-    </span></button>
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">09</span><span class="fterm">subjective / objective</span></span>
-      <span class="flip-b"><span class="fnum">09</span><span class="fru">based on personal feelings and taste / based on facts, not feelings</span><span class="fex">“Even the most objective approach requires subjective editing.”</span></span>
-    </span></button>
-    <button class="flip"><span class="flip-in">
-      <span class="flip-f"><span class="fnum">10</span><span class="fterm">self-initiated project</span></span>
-      <span class="flip-b"><span class="fnum">10</span><span class="fru">a project you start yourself, without a client or commission</span><span class="fex">“Nobody commissioned it — it was a self-initiated project.”</span></span>
-    </span></button>
-  </div>
+<hr class="rule"><section class="band" id="words"><div class="wrap room">
+  <p class="tag">Stage 2 · Before you read · 4 min · pairs</p>
+  <h2 class="ftitle">Four words you need first</h2>
+  <p class="lede">Read each sentence. What does the word in bold mean?</p>
+  <div class="grid2 stack" id="d5"></div>
+  <div class="dfoot"><p class="status" id="s5">0 / 4</p></div>
 </div></section>
-<!-- ============ 4 — MATCHER ============ -->
-<hr class="rule"><section class="band" id="collocations"><div class="wrap room">
-  <p class="tag">02 — Lexis B · 8 pairs · click a verb, then its partner</p>
-  <h2 class="ftitle">Build the collocation.</h2>
-  <div class="matchwrap">
-    <div class="mcol" id="leftCol">
-      <p class="eyebrow">Verb</p>
-      <button class="tile" data-pair="1">develop</button>
-      <button class="tile" data-pair="2">push</button>
-      <button class="tile" data-pair="3">give shape</button>
-      <button class="tile" data-pair="4">meet</button>
-      <button class="tile" data-pair="5">translate</button>
-      <button class="tile" data-pair="6">strike</button>
-      <button class="tile" data-pair="7">experiment with</button>
-      <button class="tile" data-pair="8">turn creativity into</button>
-    </div>
-    <div class="mcol" id="rightCol">
-      <p class="eyebrow">Partner</p>
-      <button class="tile" data-pair="6">a balance between creativity and profitability</button>
-      <button class="tile" data-pair="1">a visual identity</button>
-      <button class="tile" data-pair="8">a commodity</button>
-      <button class="tile" data-pair="3">to a concept</button>
-      <button class="tile" data-pair="5">a designer’s vision into visual language</button>
-      <button class="tile" data-pair="7">typography</button>
-      <button class="tile" data-pair="2">the boundaries of graphic design</button>
-      <button class="tile" data-pair="4">a client’s expectations</button>
-    </div>
-  </div>
-  <div class="matchfoot">
-    <p class="status" id="matchStatus">0 / 8 matched</p>
-    <p class="status">Say the full phrase out loud each time</p>
-  </div>
-</div></section>
-<!-- ============ 5 — READING I ============ -->
-<hr class="rule"><section class="band" id="reading1"><div class="wrap room">
-  <p class="tag">03 — Reading I · Paragraphs 1–2 · click the underlined phrases</p>
-  <h2 class="ftitle">The argument</h2>
-  <div class="readwrap">
-    <div class="read-body">
-      <p>The creative process can be distilled into a series of <button class="gl" data-term="binary decisions">binary decisions</button> – yes or no, on or off, good or bad. While a moment of inspiration can take an idea in a new direction, the same cycle of evaluation is required to <button class="gl" data-term="give shape to the concept">give shape to the concept</button>. The <button class="gl" data-term="refinement">refinement</button> of these options is ultimately extremely personal. Even the most objective approach still requires <button class="gl" data-term="subjective editing">subjective editing</button> of the possibilities. The personal nature of this practice creates immediate tension when creativity becomes <button class="gl" data-term="a commodity">a commodity</button>.</p>
-      <p>The graphic designer occupies this difficult position with growing confidence. With the advance in technology, visual communication has become more sophisticated and <button class="gl" data-term="pervasive">pervasive</button>. As the social impact of graphic design increases, its responsibility now reaches beyond traditional <button class="gl" data-term="printed matter">printed matter</button> into brand management and digital media. While <button class="gl" data-term="self-initiated projects">self-initiated projects</button> provide an additional creative outlet for the studio, the core business of graphic design remains the commercial service of clients. The strength of this partnership – between designer and client – is fundamental to the success of each project. How would the dynamic of the relationship change with an equally creative client?</p>
-    </div>
-    <aside class="glpanel">
-      <p class="eyebrow">Glossary</p>
-      <h3 id="glTerm">Click a phrase</h3>
-      <p class="glhint" id="glDef">Eight phrases in this section are underlined. Open each one, then explain it in your own words before you move on.</p>
-      <p class="glmeta" id="glCount">0 / 8 checked</p>
-    </aside>
-  </div>
-</div></section>
-<!-- ============ 6 — READING II ============ -->
-<hr class="rule"><section class="band" id="reading2"><div class="wrap room">
-  <p class="tag">03 — Reading II · Paragraphs 3–5 · click the underlined phrases</p>
-  <h2 class="ftitle">Fashion enters</h2>
-  <div class="readwrap">
-    <div class="read-body">
-      <p>There is an increased sense of creative potential when the graphic design studio is <button class="gl" data-term="commissioned">commissioned</button> by the fashion industry. Synonymous with visual and conceptual innovation, fashion is also grounded in commercial realities. The benefits of a more <button class="gl" data-term="integrated creative relationship">integrated creative relationship</button> with fashion were not fully realised until Peter Saville was commissioned for the Autumn/Winter 1986/87 lookbook for Yohji Yamamoto. His collaboration with art director Marc Ascoli and photographer Nick Knight became the <button class="gl" data-term="defining moment">defining moment</button> of modern fashion communication. Almost immediately, ‘graphics’ became as vital for fashion as it had been for the music industry.</p>
-      <p>The creative freedom involved in working with the fashion industry has made the relationship highly desirable for graphic designers. The cyclical fashion seasons provide consistent opportunity for <button class="gl" data-term="reinvention">reinvention</button> and rarely produce less than spectacular results. This freedom often directly influences the broader practice of the design studio: fashion can become a unique <button class="gl" data-term="playground for experimentation">playground for experimentation</button> within the commercial world.</p>
-      <p>More than a showcase, the book provides the context surrounding the work, and the result is a collective dialogue about the relationship and practice of the world’s leading graphic designers and fashion designers. Creative enthusiasm and a common visual language can be a <button class="gl" data-term="mutual benefit">mutual benefit</button> but there are no prerequisites, rules or guarantees for a <button class="gl" data-term="constructive">constructive</button> or innovative relationship. As with creativity in general, it is first and foremost a personal decision-making process.</p>
-    </div>
-    <aside class="glpanel">
-      <p class="eyebrow">Glossary</p>
-      <h3 id="glTerm2">Click a phrase</h3>
-      <p class="glhint" id="glDef2">Seven more here. These are the words you will need for the discussion at the end.</p>
-      <p class="glmeta" id="glCount2">0 / 7 checked</p>
-    </aside>
-  </div>
-  <p class="srcline">Hess &amp; Pasztorek, Graphic Design for Fashion, Laurence King, 2010</p>
-</div></section>
-<!-- ============ 7 — GIST ============ -->
 <hr class="rule"><section class="band" id="gist"><div class="wrap room">
-  <p class="tag">03 — Gist check · 2 questions · no looking back</p>
-  <h2 class="ftitle">Two questions, one reading.</h2>
-  <div class="quizwrap">
-  <div class="qblock" data-q="1">
-    <p class="stem">1. Which sentence best states the main argument of the extract?</p>
-    <div class="opts">
-      <button class="opt" data-ok="0"><span class="k">A</span><span>Fashion houses should stop commissioning outside studios.</span></button>
-      <button class="opt" data-ok="1"><span class="k">B</span><span>For a graphic design studio, fashion can become a creative playground inside the commercial world.</span></button>
-      <button class="opt" data-ok="0"><span class="k">C</span><span>Graphic design has replaced photography in fashion communication.</span></button>
-      <button class="opt" data-ok="0"><span class="k">D</span><span>Commercial work always destroys creativity.</span></button>
-    </div>
-    <p class="fb">The extract narrows to exactly this: creative freedom inside commercial realities. The last paragraph adds the caveat — there are no guarantees.</p>
-  </div>
-  <div class="qblock" data-q="2">
-    <p class="stem">2. According to the text, what changed after Peter Saville’s 1986/87 lookbook for Yohji Yamamoto?</p>
-    <div class="opts">
-      <button class="opt" data-ok="0"><span class="k">A</span><span>Fashion houses stopped commissioning photographers.</span></button>
-      <button class="opt" data-ok="1"><span class="k">B</span><span>Graphics became as vital for fashion as it had been for the music industry.</span></button>
-      <button class="opt" data-ok="0"><span class="k">C</span><span>Lookbooks were replaced by runway shows.</span></button>
-      <button class="opt" data-ok="0"><span class="k">D</span><span>Saville stopped working with Marc Ascoli.</span></button>
-    </div>
-    <p class="fb">The collaboration with Marc Ascoli and Nick Knight is described as “the defining moment of modern fashion communication”.</p>
-  </div>
-  </div>
+  <p class="tag">Stage 3 · Gist reading · 7 min · individual, then pairs</p>
+  <h2 class="ftitle">What is the text really saying?</h2>
+  <p class="lede">Acne Studios is a fashion brand from Stockholm. Acne Art Department is the design team that shares its name and its building. Read the <a href="#text">whole text</a> once, in about three minutes, without the glossary. Do not look back at it. Write the main argument in <b>one sentence</b> and compare with your partner. Then read the four summaries and choose. Be careful: all four use ideas from the text, but only one of them is right.</p>
+  <div class="grid2 stack" id="d6"></div>
 </div></section>
-<!-- ============ 8 — TRUE / FALSE ============ -->
+<hr class="rule"><section class="band" id="text"><div class="wrap room">
+  <p class="tag">Stage 4 · Reading for detail · 9 min · individual</p>
+  <h2 class="ftitle">Acne Art Department for Acne Studios</h2>
+  <p class="lede">Now read again, slowly. Click an underlined word if you need it. The eight words with a solid line are the ones to learn.</p>
+  <div class="readwrap">
+    <div class="read-body">
+      <p>Acne is the acronym for ‘Ambition to Create Novel Expression’, and while this is a statement of intention, it also refers to a less than desirable skin condition, a potentially <button class="gl key" data-term="insurmountable">insurmountable</button> obstacle for the <button class="gl" data-term="image-conscious">image-conscious</button> fashion industry. Through intelligent and innovative brand management, Acne Art Department have played a major role in <button class="gl key" data-term="overhauling">overhauling</button> this perception for the Acne Studios fashion brand. It has been so successful that a survey of university students in Stockholm found that the majority of them associate ‘Acne’ primarily with jeans, not skin problems.</p>
+      <p>Since the modest production of 100 pairs of <button class="gl" data-term="unisex">unisex</button> jeans for family and friends in 1998, Acne Studios have become <button class="gl key" data-term="synonymous">synonymous</button> with effortless style and sophistication. Their main challenge has always been to find a balance between artistic <button class="gl" data-term="inclinations">inclinations</button> and commercial realities. The visual language has provided a vital foundation for their <button class="gl key" data-term="exponential">exponential</button> global expansion. Acne Art Department have <button class="gl" data-term="implemented">implemented</button> a consistent communication programme, never <button class="gl key" data-term="losing sight of">losing sight of</button> the brand ideals while supporting each stage of the evolution. “There is never an opportunity for us to explain to each and every consumer about why things look a certain way. For them, it just does, and they have to like the result in order to want it,” says art director Daniel Carlsten. […]</p>
+      <p>“There is incredible freedom and enormous trust. We have been able to treat Acne Studios like it was our own brand, and we have done things that we would like to see as consumers. This enables very <button class="gl key" data-term="intuitive">intuitive</button> work,” says art director Jonas Jansson. […]</p>
+      <p>Art director Moses Voigt acknowledges the complexities of finding the balance with creative clients as they “often tend to use visuals, as opposed to a written <button class="gl" data-term="brief">brief</button>, which can be a good thing, because words may be interpreted in so many ways. Interpretations open up misunderstandings. Pictures are more direct and easier to discuss.” A shared visual language is a <button class="gl key" data-term="prerequisite">prerequisite</button> to ensure the best results. […]</p>
+      <p>“It is extremely inspiring working with talented, creative people, but sometimes someone needs to <button class="gl" data-term="take charge">take charge</button>.” Managing creative expectations without crushing motivation can also be challenging. “Stubbornness is in itself not a goal, it just makes you a pain in the arse. There are always many solutions to a problem. We try to find one that everyone involved is happy with,” says Jansson. […]</p>
+      <p>In modern society, fashion is more than the production of clothing. […] With an <button class="gl" data-term="acute">acute</button> self-awareness they <button class="gl key" data-term="blur the line">blur the line</button> between graphic designer, client and audience with great effect.</p>
+    </div>
+    <aside class="glpanel">
+      <p class="eyebrow">Glossary</p>
+      <h3 id="glT1">Click a word</h3>
+      <p class="glhint" id="glD1">Its meaning appears here.</p>
+    </aside>
+  </div>
+  <p class="srcline">Extract from “Acne Art Department for Acne Studios” in <a href="https://archive.org/details/graphicdesignfor0000hess"><i>Graphic Design for Fashion</i></a> by Jay Hess and Simone Pasztorek, Laurence King, 2010.</p>
+  <p><a href="#gist">Finished the first reading? Back to the summaries ↑</a></p>
+</div></section>
 <hr class="rule"><section class="band" id="close"><div class="wrap room">
-  <p class="tag">03 — Close reading · 5 statements · correct the false ones</p>
-  <h2 class="ftitle">True or false — and where is the line?</h2>
+  <p class="tag">Stage 5 · Checking detail · 8 min · individual, then pairs</p>
+  <h2 class="ftitle">True or false, and where is the line?</h2>
+  <p class="lede">The statements use different words from the text. Decide, then find the line that proves it. Compare with a partner before you click.</p>
+<div class="side"><div>
   <div id="tfWrap">
+    <div class="tfrow" data-ans="T">
+      <div>
+        <p class="stmt">1. The name looked like a problem that might be impossible to solve.</p>
+        <p class="ev"><b>“…a potentially insurmountable obstacle for the image-conscious fashion industry…”</b></p>
+      </div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+    </div>
     <div class="tfrow" data-ans="F">
       <div>
-        <p class="stmt">1. Inspiration alone is enough to finish a project.</p>
-        <p class="ev"><b>“the same cycle of evaluation is required to give shape to the concept”</b> — inspiration starts the process; evaluation and refinement finish it.</p>
+        <p class="stmt">2. The brand planned to sell to a wide public from the very beginning.</p>
+        <p class="ev"><b>“Since the modest production of 100 pairs of unisex jeans for family and friends in 1998…”</b></p>
       </div>
-      <div class="tfbtns"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+    </div>
+    <div class="tfrow" data-ans="F">
+      <div>
+        <p class="stmt">3. The brand gave up some of its original ideals in order to grow.</p>
+        <p class="ev"><b>“…never losing sight of the brand ideals while supporting each stage of the evolution…”</b></p>
+      </div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
     </div>
     <div class="tfrow" data-ans="T">
       <div>
-        <p class="stmt">2. Visual communication has become more sophisticated and more widespread.</p>
-        <p class="ev"><b>“With the advance in technology, visual communication has become more sophisticated and pervasive.”</b></p>
+        <p class="stmt">4. Carlsten accepts that most customers will never hear the reasons behind a design.</p>
+        <p class="ev"><b>“There is never an opportunity for us to explain to each and every consumer about why things look a certain way.”</b></p>
       </div>
-      <div class="tfbtns"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
     </div>
     <div class="tfrow" data-ans="F">
       <div>
-        <p class="stmt">3. A graphic designer’s responsibility now stops at traditional printed matter.</p>
-        <p class="ev"><b>“its responsibility now reaches beyond traditional printed matter into brand management and digital media”</b></p>
+        <p class="stmt">5. Voigt sees it as a problem when clients send pictures instead of a text.</p>
+        <p class="ev"><b>“Pictures are more direct and easier to discuss.”</b></p>
       </div>
-      <div class="tfbtns"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
-    </div>
-    <div class="tfrow" data-ans="F">
-      <div>
-        <p class="stmt">4. Fashion is purely visual and has nothing to do with business.</p>
-        <p class="ev"><b>“Synonymous with visual and conceptual innovation, fashion is also grounded in commercial realities.”</b></p>
-      </div>
-      <div class="tfbtns"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
-    </div>
-    <div class="tfrow" data-ans="F">
-      <div>
-        <p class="stmt">5. The author promises that a shared visual language guarantees an innovative collaboration.</p>
-        <p class="ev"><b>“there are no prerequisites, rules or guarantees for a constructive or innovative relationship”</b></p>
-      </div>
-      <div class="tfbtns"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
+      <div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div>
     </div>
   </div>
+  <div class="dfoot"><p class="status" id="s7">0 / 5</p></div>
+</div><figure class="clg p2"><div class="pile"><img src="../images/ac-hand.jpg" alt="A magazine page with the title House of Jeans and the black shape of a hand" width="688" height="410" loading="lazy" style="flex:1.678 1 0"><img src="../images/ac-shelf.jpg" alt="A yellow magazine page with the title Shelf Portraits, turned on its side" width="480" height="498" loading="lazy" style="flex:0.964 1 0"><img src="../images/ac-cover-hat.jpg" alt="Part of a magazine cover: a face half hidden by a large black and white hat" width="462" height="278" loading="lazy" style="flex:1.662 1 0"></div><figcaption>Pages and a cover from <i>Acne Paper</i>. Design: Acne Art Department. From <i>Graphic Design for Fashion</i>, Laurence King, 2010</figcaption></figure></div>
+  <h3 class="sub">Reading between the lines</h3>
+  <div class="grid2 stack" id="d8"></div>
+  <div class="dfoot"><p class="status" id="s8">0 / 2</p></div>
 </div></section>
-<!-- ============ 9 — GAP FILL ============ -->
-<hr class="rule"><section class="band" id="gaps"><div class="wrap room">
-  <p class="tag">04 — Language in use · 8 sentences · 2 words are not needed</p>
-  <h2 class="ftitle">Put the word back.</h2>
-  <div class="bank" id="bank">
-    <button class="word" data-w="defining moment">defining moment</button>
-    <button class="word" data-w="commercial realities">commercial realities</button>
-    <button class="word" data-w="pervasive">pervasive</button>
-    <button class="word" data-w="refinement">refinement</button>
-    <button class="word" data-w="subjective">subjective</button>
-    <button class="word" data-w="constructive">constructive</button>
-    <button class="word" data-w="mutual benefit">mutual benefit</button>
-    <button class="word" data-w="creative outlet">creative outlet</button>
-    <button class="word" data-w="core business">core business</button>
-    <button class="word" data-w="grounded in">grounded in</button>
-  </div>
-  <div class="gaps" id="gaps">
-    <p class="gitem"><span class="n">01</span>The introduction of AI has been a <button class="gap" data-a="defining moment">______</button> in the development of visual communication.</p>
-    <p class="gitem"><span class="n">02</span>Although the project was experimental, it still had to take the <button class="gap" data-a="commercial realities">______</button> of running a profitable business into account.</p>
-    <p class="gitem"><span class="n">03</span>Social media has become so <button class="gap" data-a="pervasive">______</button> that it is hard to imagine everyday life without it.</p>
-    <p class="gitem"><span class="n">04</span>The first version of the campaign was good, but it needed further <button class="gap" data-a="refinement">______</button> before it was ready to launch.</p>
-    <p class="gitem"><span class="n">05</span>Choosing which design is more beautiful is inevitably a <button class="gap" data-a="subjective">______</button> decision.</p>
-    <p class="gitem"><span class="n">06</span>A good partnership should be <button class="gap" data-a="constructive">______</button>: both sides should be able to learn from and support each other.</p>
-    <p class="gitem"><span class="n">07</span>The collaboration was of <button class="gap" data-a="mutual benefit">______</button>, because the artist gained exposure and the brand a stronger identity.</p>
-    <p class="gitem"><span class="n">08</span>Painting is not her profession, but it provides an important <button class="gap" data-a="creative outlet">______</button> outside her everyday work.</p>
-  </div>
-  <div class="matchfoot">
-    <p class="status" id="gapStatus">Click a word, then a gap</p>
-    <button class="btn solid" id="gapCheck">Check</button>
-  </div>
+<hr class="rule"><section class="band" id="meaning"><div class="wrap room">
+  <p class="tag">Stage 6 · Language: meaning · 4 min · pairs</p>
+  <h2 class="ftitle">Eight words worth keeping</h2>
+  <p class="lede">All eight come from the text. Use the context to choose the meaning.</p>
+  <div class="grid2" id="d9"></div>
+  <div class="dfoot"><p class="status" id="s9">0 / 8</p></div>
 </div></section>
-<!-- ============ 10 — WORD FORMS ============ -->
-<hr class="rule"><section class="band" id="forms"><div class="wrap room">
-  <p class="tag">04 — Word families · 8 items · type the noun</p>
-  <h2 class="ftitle">Give the noun. Watch the spelling.</h2>
-  <div class="wfgrid">
-  <div class="wf" id="wfWrap">
-    <div class="wfrow"><span class="src">subjective</span><span class="arw">→</span><input data-a="subjectivity" aria-label="noun of subjective"><span class="corr">subjectivity</span></div>
-    <div class="wfrow"><span class="src">objective</span><span class="arw">→</span><input data-a="objectivity" aria-label="noun of objective"><span class="corr">objectivity</span></div>
-    <div class="wfrow"><span class="src">refine</span><span class="arw">→</span><input data-a="refinement" aria-label="noun of refine"><span class="corr">refinement</span></div>
-    <div class="wfrow"><span class="src">innovate</span><span class="arw">→</span><input data-a="innovation" aria-label="noun of innovate"><span class="corr">innovation</span></div>
-    <div class="wfrow"><span class="src">commercial</span><span class="arw">→</span><input data-a="commercialisation|commercialization" aria-label="noun of commercial"><span class="corr">commercialisation</span></div>
-    <div class="wfrow"><span class="src">integrate</span><span class="arw">→</span><input data-a="integration" aria-label="noun of integrate"><span class="corr">integration</span></div>
-    <div class="wfrow"><span class="src">redefine</span><span class="arw">→</span><input data-a="redefinition" aria-label="noun of redefine"><span class="corr">redefinition</span></div>
-    <div class="wfrow"><span class="src">collaborate</span><span class="arw">→</span><input data-a="collaboration" aria-label="noun of collaborate"><span class="corr">collaboration</span></div>
-  </div>
-  </div>
-  <div class="patterns">
-    <p class="eyebrow">Patterns worth remembering</p>
-    <div class="pcols">
-      <div><span class="p">-ity</span><p>subjective → subjectivity · objective → objectivity</p></div>
-      <div><span class="p">-ment</span><p>refine → refinement</p></div>
-      <div><span class="p">-ion / -ation</span><p>innovate → innovation · integrate → integration · collaborate → collaboration</p></div>
-      <div><span class="p">-isation</span><p>commercial → commercialisation</p></div>
-      <div><span class="p">re- + -ition</span><p>redefine → redefinition</p></div>
-      <div><span class="p">stress</span><p>subJECtive → subjectTIVity: the stress moves</p></div>
-    </div>
-  </div>
-  <div class="matchfoot">
-    <p class="status" id="wfStatus">British spelling: -isation</p>
-    <button class="btn solid" id="wfCheck">Check</button>
-  </div>
+<hr class="rule"><section class="band" id="sound"><div class="wrap room">
+  <p class="tag">Stage 7 · Pronunciation break · 4 min · whole class</p>
+  <h2 class="ftitle">Say it before you use it</h2>
+  <p class="lede">Say <i>insurmountable</i>, <i>exponential</i>, <i>overhaul</i> and <i>prerequisite</i> to your partner. Then answer.</p>
+  <div class="grid2" id="d10"></div>
+  <div class="dfoot"><p class="status" id="s10">0 / 4</p></div>
+  <details class="sayall"><summary>Show all eight words</summary>
+  <p class="lede">Your teacher says each word twice. Repeat it, then say it in a short sentence. The syllable with the main stress is in bold.</p>
+  <div class="say8"><div><span class="w8">insur<b>mount</b>able</span><span class="ipa">/ˌɪnsəˈmaʊntəbl/</span></div><div><span class="w8">to over<b>haul</b></span><span class="ipa">/ˌəʊvəˈhɔːl/</span></div><div><span class="w8">syn<b>on</b>ymous with</span><span class="ipa">/sɪˈnɒnɪməs/</span></div><div><span class="w8">expo<b>nen</b>tial</span><span class="ipa">/ˌekspəˈnenʃl/</span></div><div><span class="w8">to lose <b>sight</b> of</span><span class="ipa">/ˌluːz ˈsaɪt əv/</span></div><div><span class="w8">in<b>tu</b>itive</span><span class="ipa">/ɪnˈtjuːɪtɪv/</span></div><div><span class="w8">a pre<b>req</b>uisite</span><span class="ipa">/ˌpriːˈrekwəzɪt/</span></div><div><span class="w8">to blur the <b>line</b></span><span class="ipa">/ˌblɜː ðə ˈlaɪn/</span></div></div></details>
 </div></section>
-<!-- ============ 11 — DISCUSSION ============ -->
+<hr class="rule"><section class="band" id="precision"><div class="wrap room">
+  <p class="tag">Stage 8 · Language: choosing the word · 5 min · pairs</p>
+  <h2 class="ftitle">Which word fits better?</h2>
+  <p class="lede">Both words exist, but only one fits. Choose, then explain to your partner why the other one is wrong.</p>
+  <div class="grid2" id="d11"></div>
+  <div class="dfoot"><p class="status" id="s11">0 / 8</p></div>
+</div></section>
+<hr class="rule"><section class="band" id="collocation"><div class="wrap room">
+  <p class="tag">Stage 9 · Language: collocation · 5 min · pairs</p>
+  <h2 class="ftitle">Build the sentence</h2>
+  <p class="lede">Click a beginning, then its ending. Notice the words that go together.</p>
+  <div class="match">
+    <div class="mcol" id="leftCol"><p class="eyebrow">Beginning</p></div>
+    <div class="mcol" id="rightCol"><p class="eyebrow">Ending</p></div>
+  </div>
+  <div class="dfoot"><p class="status" id="matchStatus">0 / 8 matched</p></div>
+</div></section>
 <hr class="rule"><section class="band" id="discussion"><div class="wrap room">
-  <p class="tag">05 — Discussion · 8 min · take a position</p>
-  <h2 class="ftitle">Art, commerce, and the space between.</h2>
+  <p class="tag">Stage 10 · Discussion · 25 min · pairs, then groups</p>
+  <h2 class="ftitle">Does good design explain itself?</h2>
+<div class="side rev"><figure class="clg p3"><div class="pile"><img src="../images/ac-type.jpg" alt="Overlapping magazine pages with very large black and coloured letters" width="989" height="1200" loading="lazy" style="flex:0.824 1 0"><img src="../images/ac-post.jpg" alt="Envelopes and cards in cream, brown and blue, stamped with a round Acne Jeans mark" width="975" height="1116" loading="lazy" style="flex:0.874 1 0"><img src="../images/ac-bags.jpg" alt="Two crumpled white plastic shopping bags, one covered in black text, one with a large letter A" width="960" height="638" loading="lazy" style="flex:1.505 1 0"></div><figcaption><i>Acne Paper</i> pages, post and shopping bags. Design: Acne Art Department. From <i>Graphic Design for Fashion</i>, Laurence King, 2010</figcaption></figure><div>
+  <p class="lede">Look at the photos here and at the magazine cover on the first page. What makes them look like one brand? Then read the statement. Where are you on the scale, and why? Compare with your partner.</p>
   <div class="stance">
-    <p class="st">“Commercial work makes designers <em>more</em> creative, not less.”</p>
+    <p class="st">“Good design never needs to be explained.”</p>
     <div class="seg" id="seg">
       <button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="5">5</button>
     </div>
-    <p class="slabel" id="slabel">Where do you stand?</p>
+    <p class="slabel" id="slabel">1 is “I disagree”, 5 is “I agree”.</p>
   </div>
+</div></div>
+  <p>Then discuss the four questions in groups. Ask each other for reasons and examples.</p>
   <div class="prompts">
-    <div class="prompt"><span class="pn">01</span><span>Can graphic design be considered a form of art, or is it primarily a commercial service?</span></div>
-    <div class="prompt"><span class="pn">02</span><span>Does a commercial brief limit creative freedom — or does it sharpen it?</span></div>
-    <div class="prompt"><span class="pn">03</span><span>Why do fashion brands invest so heavily in visual identity and art direction?</span></div>
-    <div class="prompt"><span class="pn">04</span><span>Does the commercialisation of creativity necessarily compromise artistic integrity?</span></div>
+    <div class="prompt"><span class="pn">1</span><div><b>Words or pictures</b>Voigt says that pictures are clearer than words. Do you agree? When have words or pictures failed you?</div></div>
+    <div class="prompt"><span class="pn">2</span><div><b>Stubbornness</b>When is it right to be stubborn about your work, and when does it just make you a pain?</div></div>
+    <div class="prompt"><span class="pn">3</span><div><b>Who decides?</b>Does a creative team need someone in charge, or can everyone decide together?</div></div>
+    <div class="prompt"><span class="pn">4</span><div><b>A contradiction</b>The opening pages of the same book say there are “no prerequisites” for a good relationship between designer and client. This chapter calls a shared visual language “a prerequisite”. Which is true?</div></div>
   </div>
-  <div class="speaktask">
-    <p class="eyebrow">One-minute answer</p>
-    <p class="body">Pick the prompt you disagree with most. Answer for sixty seconds: your position → one example from your own work → one concession → a closing line from the bank below.</p>
-  </div>
-  <div class="chips">
-    <p class="eyebrow">Reach for these</p>
-    <div class="chiprow">
-      <span>a commodity</span><span>commercial realities</span><span>creative freedom</span>
-      <span>art direction</span><span>visual identity</span><span>mutual benefit</span>
-      <span>to compromise</span><span>to push the boundaries</span><span>to strike a balance</span>
-    </div>
-  </div>
+  <h3 class="sub">Useful language</h3>
   <div class="langbank">
     <div>
       <h4>Conceding</h4>
-      <p>“There’s something in what you say, but…”<br>“I take your point — though…”<br>“To some extent, yes; however…”</p>
+      <p>“There’s something in what you say, but…”<br>“I take your point — though…”</p>
     </div>
     <div>
       <h4>Hedging</h4>
-      <p>“It seems to me that…”<br>“Arguably,…”<br>“I’d push back on the idea that…”</p>
+      <p>“It seems to me that…”<br>“I’d push back on the idea that…”</p>
     </div>
     <div>
       <h4>Concluding</h4>
       <p>“On balance, I’d say…”<br>“Which is why I’d argue that…”</p>
     </div>
   </div>
+  <div class="speak">
+    <p class="eyebrow">One-minute answer</p>
+    <p class="b">Choose one question. Speak for a minute: your position, one example from your life or work, one point against you, and a conclusion. Try to use two of the eight words. Your group listens for them and asks one question.</p>
+  </div>
 </div></section>
-<!-- ============ 12 — PRODUCTION ============ -->
+<hr class="rule"><section class="band" id="feedback"><div class="wrap room">
+  <p class="tag">Stage 11 · Feedback · 6 min · whole class</p>
+  <h2 class="ftitle">Feedback</h2>
+  <ol class="fb">
+    <li><b>Content.</b> Tell the class the most surprising thing your partner said.</li>
+    <li><b>Language.</b> Your teacher writes four or five sentences from the discussion on the board. Some are good, some need work. Decide which, and fix them in pairs.</li>
+    <li><b>Check yourself.</b> Click what you can do now.</li>
+  </ol>
+  <div class="checks">
+    <button class="check"><span class="box"></span><span class="t">I can say what the authors think of the design team, and how I know.</span></button>
+    <button class="check"><span class="box"></span><span class="t">I can use at least four of the eight words without looking.</span></button>
+    <button class="check"><span class="box"></span><span class="t">I can argue my point about design for a minute, with a reason and an example.</span></button>
+  </div>
+</div></section>
 <hr class="rule"><section class="band" id="writing"><div class="wrap room">
-  <p class="tag">05 — Production · 10 min · write, then read it aloud</p>
-  <h2 class="ftitle">You are the art director.</h2>
-  <div class="prodwrap">
+  <p class="tag">Homework · Writing · 140–180 words · 5 min to set up in class</p>
+  <h2 class="ftitle">You are the art director</h2>
+  <div class="prod">
     <div class="prodleft">
-      <p class="brief">A small Barcelona label is launching its <strong>first mainline collection</strong>. Write a five-line creative brief for the designer — <strong>80–120 words</strong>, using at least <strong>six target items</strong> from this lesson.</p>
-      <ul class="lines">
-        <li><span class="n">01</span><span>Brand &amp; audience<small>Who is it for, and what do they already own?</small></span></li>
-        <li><span class="n">02</span><span>Visual concept<small>One idea. Not three.</small></span></li>
-        <li><span class="n">03</span><span>Typography &amp; colour<small>Name a typeface logic, not a font.</small></span></li>
-        <li><span class="n">04</span><span>Deliverables<small>Lookbook, invitations, packaging.</small></span></li>
-        <li><span class="n">05</span><span>What success looks like<small>What would make the client say yes?</small></span></li>
-      </ul>
+      <p class="task">“Words may be interpreted in so many ways,” says Voigt. Prove that a written brief can be clear. A small fashion label is launching its first collection, and you are the art director. Write a creative brief of <b>140–180 words</b> for the graphic designer. Use <b>three or four</b> of the eight words, only where they fit. Cover these five points:</p>
+      <ol class="fb" style="margin-bottom:16px">
+        <li><b>Brand and audience.</b> Who is it for? What do they already own?</li>
+        <li><b>Visual concept.</b> One idea, not three.</li>
+        <li><b>Type and colour.</b> What should they feel like?</li>
+        <li><b>What you need.</b> A lookbook, an invitation, packaging?</li>
+        <li><b>Success.</b> What would make you say yes?</li>
+      </ol>
       <div class="writebox">
-        <textarea id="briefBox" placeholder="Write your brief here — five lines, 80–120 words." aria-label="Your creative brief"></textarea>
-        <p class="wc" id="wc">0 words · target 80–120</p>
+        <textarea id="prodBox" placeholder="Who is the label? What is the one idea? What do you need, and when?" aria-label="Your creative brief"></textarea>
+        <p class="wc" id="wc">0 words · target 140–180</p>
       </div>
     </div>
-    <div class="checklist">
-      <h4>Before you hand it over</h4>
-      <button class="check"><span class="box"></span><span class="t">I used <em>visual identity</em>.</span></button>
-      <button class="check"><span class="box"></span><span class="t">I used <em>art direction</em>.</span></button>
-      <button class="check"><span class="box"></span><span class="t">I used <em>a visual concept</em>.</span></button>
-      <button class="check"><span class="box"></span><span class="t">I used a collocation with <em>push</em> or <em>strike a balance</em>.</span></button>
-      <button class="check"><span class="box"></span><span class="t">I named at least one deliverable.</span></button>
-      <button class="check"><span class="box"></span><span class="t">I kept it to 80–120 words.</span></button>
-      <div class="model">
-        <button class="btn" id="modelBtn">Model answer</button>
-        <p id="modelText">Paloma is a Barcelona label for women who dress against the season. We need a <b>visual identity</b> that feels off-kilter rather than polished: <b>art direction</b> built on movement, hands and daylight, not on product. The <b>visual concept</b> is “a wardrobe caught mid-thought” — one idea, executed with restraint. Typography: a single grotesque, set large and slightly wrong. Deliverables: a 48-page lookbook, an invitation card, and packaging that survives being photographed on a phone. Success means the studio <b>pushes the boundaries</b> of our category while we <b>strike a balance</b> between creativity and the <b>commercial realities</b> of a first season.</p>
-      </div>
+    <div class="checks">
+      <h4>Before you hand it in</h4>
+      <button class="check"><span class="box"></span><span class="t">I covered all five points</span></button>
+      <button class="check"><span class="box"></span><span class="t">I chose one idea and explained it</span></button>
+      <button class="check"><span class="box"></span><span class="t">I said exactly what the designer has to make</span></button>
+      <button class="check"><span class="box"></span><span class="t">I used three or four words from the lesson</span></button>
+      <button class="check"><span class="box"></span><span class="t">I read it aloud and fixed the hard sentence</span></button>
+      <div class="model"><button class="btn" id="modelBtn">Model answer</button>
+        <p id="modelText">Nord Row is a small knitwear label. We are launching our first collection in March, and we need a 32-page lookbook, a printed invitation and a label for the clothes. Our customers buy few clothes and keep them for years. They do not trust big logos. There is one idea, and please do not <b>lose sight of</b> it: a jumper in its tenth winter. Show clothes that people have worn, repaired and loved. We want our name to become <b>synonymous with</b> things that last. Please use one typeface and two colours, and leave a lot of empty space. “Warm” can mean many things, so here is what we mean: daylight, wood and real skin, not candles and snow. We are sending six pictures that we love and three that we hate. The lookbook can <b>blur the line</b> between a catalogue and a family album. After the first draft, there are two weeks for changes. For us, success is simple: a customer puts the lookbook on a shelf, next to the real books.</p></div>
     </div>
   </div>
 </div></section>
-<!-- ============ 13 — RECAP ============ -->
 <hr class="rule"><section class="band" id="recap"><div class="wrap room">
-  <p class="tag">Recap · Take this away</p>
-  <h2 class="ftitle">Three things to keep.</h2>
-  <div class="recap">
-    <div class="recap-left">
-    <ul class="takes">
-      <li><span class="n">01</span><span>Creativity is decision-making, not lightning. The refinement of options is where the work actually happens — and it is always personal.</span></li>
-      <li><span class="n">02</span><span>The designer’s remit now runs past printed matter: brand management, digital media, art direction. That is responsibility, not decoration.</span></li>
-      <li><span class="n">03</span><span>Fashion is the commercial industry that behaves most like a playground — creative freedom inside commercial realities, with no guarantees attached.</span></li>
-    </ul>
-    <div class="lexis">
-      <p class="eyebrow">Lexis covered</p>
-      <div class="cols">
-        <p class="item">to give shape to a concept</p>
-        <p class="item">a binary decision</p>
-        <p class="item">refinement</p>
-        <p class="item">subjective / objective</p>
-        <p class="item">a commodity</p>
-        <p class="item">pervasive</p>
-        <p class="item">printed matter</p>
-        <p class="item">self-initiated project</p>
-        <p class="item">a creative outlet</p>
-        <p class="item">to commission a designer</p>
-        <p class="item">an integrated creative relationship</p>
-        <p class="item">a defining moment</p>
-        <p class="item">reinvention</p>
-        <p class="item">a playground for experimentation</p>
-        <p class="item">mutual benefit</p>
-        <p class="item">constructive</p>
-        <p class="item">commercial realities</p>
-        <p class="item">to be grounded in</p>
-      </div>
-    </div>
-    <p class="recapfoot">Revision 01 · Graphic Design for Fashion · Hess &amp; Pasztorek, 2010</p>
-    </div>
-    <div>
-      <div class="scorebox">
-        <p class="eyebrow">Your score</p>
-        <p class="big" id="scoreNum">0 / 24</p>
-        <p class="of" id="scoreNote">Answer the interactive frames to fill this in</p>
-      </div>
-      <div class="homework">
-        <p class="eyebrow">Homework · 120 words</p>
-        <p><em>Does working with commercial clients limit creative freedom?</em> Use at least eight items from this lesson, and concede one point to the other side.</p>
-        
-      </div>
-    </div>
-  </div>
+  <p class="tag">Recap · one page to keep</p>
+  <h2 class="ftitle">Your eight words</h2>
+  <table class="rec"><thead><tr><th>Word</th><th>Sound</th><th>Meaning</th><th>Goes with</th></tr></thead><tbody><tr><td class="k2">insur<b>mount</b>able</td><td class="ipa">/ˌɪnsəˈmaʊntəbl/</td><td>too big or too difficult to deal with</td><td>an insurmountable obstacle; seem insurmountable</td></tr><tr><td class="k2">to over<b>haul</b></td><td class="ipa">/ˌəʊvəˈhɔːl/</td><td>to change something completely in order to improve it</td><td>overhaul a system; overhaul the brand’s image</td></tr><tr><td class="k2">syn<b>on</b>ymous with</td><td class="ipa">/sɪˈnɒnɪməs/</td><td>so closely linked that one thing makes you think of the other</td><td>synonymous <b>with</b> luxury</td></tr><tr><td class="k2">expo<b>nen</b>tial</td><td class="ipa">/ˌekspəˈnenʃl/</td><td>faster and faster</td><td>exponential growth; grow exponentially</td></tr><tr><td class="k2">to lose <b>sight</b> of</td><td class="ipa">/ˌluːz ˈsaɪt əv/</td><td>to forget what really matters because you are busy with other things</td><td>lose sight <b>of</b> the goal; never lose sight of…</td></tr><tr><td class="k2">in<b>tu</b>itive</td><td class="ipa">/ɪnˈtjuːɪtɪv/</td><td>based on feeling rather than on careful thinking</td><td>an intuitive decision; intuitive work</td></tr><tr><td class="k2">a pre<b>req</b>uisite</td><td class="ipa">/ˌpriːˈrekwəzɪt/</td><td>something you must have before you can start or succeed</td><td>a prerequisite <b>for</b> success</td></tr><tr><td class="k2">to blur the <b>line</b></td><td class="ipa">/ˌblɜː ðə ˈlaɪn/</td><td>to make the difference between two things less clear</td><td>blur the line <b>between</b> art <b>and</b> advertising</td></tr></tbody></table>
 </div></section>
 
 <script>
+
 (function(){
-/* ---------- stats ---------- */
-  var stats = { correct: 0, attempted: 0 };
-  function record(ok){ stats.attempted++; if(ok) stats.correct++; }
-  function paintScore(){
-    var el = document.getElementById('scoreNum');
-    var note = document.getElementById('scoreNote');
-    if (!el) return;
-    el.textContent = stats.correct + ' / 24';
-    note.textContent = stats.attempted === 0
-      ? 'Answer the interactive frames to fill this in'
-      : stats.correct + ' correct out of ' + stats.attempted + ' attempted';
+  var stats = {ok:0, done:0};
+  function paint(){
+    var el = document.getElementById('recapScore');
+    if (el) el.textContent = 'Running score ' + stats.ok + ' / ' + stats.done;
+  }
+  function shuffle(a){
+    for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function setStatus(id, ok, total){
+    var el = document.getElementById('s' + id);
+    if (el) el.textContent = ok + ' / ' + total;
   }
 
-  /* ---------- warm-up phrases ---------- */
-  document.querySelectorAll('.reveal').forEach(function(b){
+  /* ---------- single-row choice drill ---------- */
+  function choice(id, items){
+    var host = document.getElementById('d' + id);
+    if (!host) return;
+    items.forEach(function(it, idx){
+      var d = document.createElement('div');
+      d.className = 'item';
+      var html = '<span class="n">' + (idx+1 < 10 ? '0' : '') + (idx+1) + '</span><div class="body">';
+      html += '<p class="sent">' + it.s + '</p><p class="note">' + (it.note || '') + '</p></div>';
+      d.innerHTML = html;
+      var slot = document.createElement('span');
+      slot.className = 'slot';
+      it.o.forEach(function(o){
+        var b = document.createElement('button');
+        b.type = 'button'; b.textContent = o.t; b.dataset.ok = o.ok ? '1' : '0';
+        slot.appendChild(b);
+      });
+      d.appendChild(slot);
+      host.appendChild(d);
+    });
+
+    var correct = 0;
+    host.addEventListener('click', function(e){
+      var b = e.target.closest('.slot button');
+      if (!b || b.disabled) return;
+      var slot = b.parentNode;
+      if (slot.dataset.done) return;
+      slot.dataset.done = '1';
+      var ok = b.dataset.ok === '1';
+      b.classList.add(ok ? 'ok' : 'no');
+      if (!ok){
+        Array.prototype.forEach.call(slot.querySelectorAll('button'), function(x){
+          if (x.dataset.ok === '1') x.classList.add('ok');
+        });
+      }
+      Array.prototype.forEach.call(slot.querySelectorAll('button'), function(x){ x.disabled = true; });
+      var body = slot.closest('.item');
+      if (body) body.querySelector('.note').classList.add('show');
+      if (ok) correct++;
+      stats.done++; if (ok) stats.ok++; paint();
+      setStatus(id, correct, items.length);
+    });
+  }
+
+  /* ---------- two-column grid choice ---------- */
+  function gridChoice(id, items){
+    var host = document.getElementById('d' + id);
+    if (!host) return;
+    items.forEach(function(it, idx){
+      var d = document.createElement('div');
+      d.className = 'gcell';
+      var html = '';
+      if (it.lead) html += '<p class="lead">' + it.lead + '</p>';
+      html += (it.s ? '<p class="gs">' + it.s + '</p>' : '') + '<div class="chips"></div><p class="note">' + (it.note || '') + '</p>';
+      d.innerHTML = html;
+      if (!it.note) d.querySelector('.note').remove();
+      var chips = d.querySelector('.chips');
+      shuffle(it.o.slice()).forEach(function(o){
+        var b = document.createElement('button');
+        b.type = 'button'; b.textContent = o.t; b.dataset.ok = o.ok ? '1' : '0';
+        chips.appendChild(b);
+      });
+      host.appendChild(d);
+    });
+
+    var correct = 0;
+    host.addEventListener('click', function(e){
+      var b = e.target.closest('.chips button');
+      if (!b || b.disabled) return;
+      var box = b.parentNode;
+      if (box.dataset.done) return;
+      box.dataset.done = '1';
+      var ok = b.dataset.ok === '1';
+      b.classList.add(ok ? 'ok' : 'no');
+      if (!ok){
+        Array.prototype.forEach.call(box.querySelectorAll('button'), function(x){
+          if (x.dataset.ok === '1') x.classList.add('ok');
+        });
+      }
+      Array.prototype.forEach.call(box.querySelectorAll('button'), function(x){ x.disabled = true; });
+      var cell = box.closest('.gcell');
+      var nt = cell && cell.querySelector('.note'); if (nt) nt.classList.add('show');
+      if (ok) correct++;
+      stats.done++; if (ok) stats.ok++; paint();
+      setStatus(id, correct, items.length);
+    });
+  }
+
+  /* ================= WARM-UP ================= */
+  Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function(b){
     b.addEventListener('click', function(){
       var p = document.getElementById(b.dataset.target);
-      p.classList.toggle('open');
-      b.textContent = p.classList.contains('open') ? 'Hide' : 'Useful phrase';
+      p.classList.toggle('show');
+      b.textContent = p.classList.contains('show') ? 'Hide' : 'Useful phrase';
     });
   });
 
-  /* ---------- flashcards ---------- */
-  document.querySelectorAll('.flip').forEach(function(c){
-    c.addEventListener('click', function(){ c.classList.toggle('on'); });
-  });
-
-  /* ---------- matcher ---------- */
-  var sel = null, matched = 0;
-  var left = document.getElementById('leftCol'), right = document.getElementById('rightCol');
-  [left, right].forEach(function(col){
-    Array.prototype.forEach.call(col.querySelectorAll('.tile'), function(t){
-      t.addEventListener('click', function(){
-        if (t.classList.contains('sel')) { t.classList.remove('sel'); sel = null; return; }
-        if (!sel) { if (!t.classList.contains('done')) { sel = t; t.classList.add('sel'); } return; }
-        if (sel.parentNode === t.parentNode) { sel.classList.remove('sel'); sel = t; t.classList.add('sel'); return; }
-        if (sel.dataset.pair === t.dataset.pair){
-          sel.classList.remove('sel'); sel.classList.add('done');
-          t.classList.add('done');
-          matched++;
-          sel = null;
-          document.getElementById('matchStatus').textContent = matched + ' / 8 matched';
-          if (matched === 8){ record(true); paintScore(); document.getElementById('matchStatus').textContent = '8 / 8 — complete'; }
-        } else {
-          var a = sel, b = t;
-          a.classList.add('shake'); b.classList.add('shake');
-          setTimeout(function(){ a.classList.remove('shake'); b.classList.remove('shake'); a.classList.remove('sel'); }, 340);
-          sel = null;
-        }
-      });
-    });
-  });
-
-  /* ---------- glossary ---------- */
+  /* ================= GLOSSARY ================= */
   var gloss = {
-    'binary decisions': 'Choices between two options only: yes or no, on or off, good or bad.',
-    'give shape to the concept': 'To turn a vague idea into something concrete and workable.',
-    'refinement': 'Improving something through many small changes.',
-    'subjective editing': 'Choosing on the basis of personal taste rather than objective criteria.',
-    'a commodity': 'A product that can be bought and sold like any other.',
-    'pervasive': 'Present and spread everywhere.',
-    'printed matter': 'Anything printed: posters, books, catalogues, invitations.',
-    'self-initiated projects': 'Work a studio starts itself, with no client.',
-    'commissioned': 'Officially asked — and paid — to do a project.',
-    'integrated creative relationship': 'A collaboration in which designer and client work as one team.',
-    'defining moment': 'An event that sets the direction for everything that follows.',
-    'reinvention': 'The act of becoming new or different again.',
-    'playground for experimentation': 'A safe space where you can try things freely.',
-    'mutual benefit': 'An advantage gained by both sides.',
-    'constructive': 'Producing useful, positive results.'
+    "insurmountable": "Too big or too difficult to deal with.",
+    "overhauling": "Changing something completely in order to improve it.",
+    "synonymous": "So closely linked that one thing makes you think of the other.",
+    "exponential": "Faster and faster.",
+    "losing sight of": "Forgetting what really matters.",
+    "intuitive": "Based on feeling rather than on careful thinking.",
+    "prerequisite": "Something you must have before you can start or succeed.",
+    "blur the line": "Make the difference between two things less clear.",
+    "image-conscious": "Worried about how you look to other people.",
+    "unisex": "For both men and women.",
+    "inclinations": "Things you naturally want to do.",
+    "implemented": "Put a plan into action.",
+    "brief": "Instructions that explain what a client wants.",
+    "take charge": "Take control and make the decisions.",
+    "acute": "Very strong and sharp."
   };
-  function wireGlossary(termId, defId, countId){
-    var panel = document.getElementById(termId).parentNode;
-    var scope = panel.parentNode;
-    var buttons = Array.prototype.slice.call(scope.querySelectorAll('.gl'));
-    var total = buttons.length;
-    var seen = 0;
-    document.getElementById(countId).textContent = '0 / ' + total + ' checked';
 
-    buttons.forEach(function(b){
+  function wireGlossary(termId, defId, countId){
+    var panel = document.getElementById(termId).parentElement;
+    var scope = panel.parentElement;
+    var btns = Array.prototype.slice.call(scope.querySelectorAll('.gl'));
+    var seen = 0;
+    btns.forEach(function(b){
       b.addEventListener('click', function(){
         document.getElementById(termId).textContent = b.textContent;
         var d = document.getElementById(defId);
         d.className = 'def';
         d.textContent = gloss[b.dataset.term] || '';
         if (!b.classList.contains('seen')){
-          b.classList.add('seen');
-          seen++;
-          document.getElementById(countId).textContent = seen + ' / ' + total + ' checked';
+          b.classList.add('seen'); seen++;
         }
       });
     });
   }
-  wireGlossary('glTerm', 'glDef', 'glCount');
-  wireGlossary('glTerm2', 'glDef2', 'glCount2');
+  wireGlossary('glT1', 'glD1', 'glC1');
 
-  /* ---------- multiple choice ---------- */
-  document.querySelectorAll('.qblock').forEach(function(q){
-    var done = false;
-    Array.prototype.forEach.call(q.querySelectorAll('.opt'), function(o){
-      o.addEventListener('click', function(){
-        if (done) return;
-        done = true;
-        var ok = o.dataset.ok === '1';
-        o.classList.add(ok ? 'ok' : 'no');
-        if (!ok){
-          Array.prototype.forEach.call(q.querySelectorAll('.opt'), function(x){
-            if (x.dataset.ok === '1') x.classList.add('ok');
-          });
-        }
-        q.querySelector('.fb').classList.add('show');
-        record(ok);
-        paintScore();
+  gridChoice(5, [
+    {s:"He’s so <b>image-conscious</b> that he checks every photo before it is posted.",
+     o:[{t:"worried about how he looks to others",ok:1}, {t:"good at taking pictures"}, {t:"interested in art history"}],
+     note:""},
+    {s:"She studied law, but her real <b>inclinations</b> were artistic.",
+     o:[{t:"things she naturally wanted to do",ok:1}, {t:"problems she couldn’t solve"}, {t:"subjects she failed at school"}],
+     note:""},
+    {s:"The <b>brief</b> said “young and fresh”, so we made three different versions.",
+     o:[{t:"instructions from the client",ok:1}, {t:"final version of the design"}, {t:"complaint from a customer"}],
+     note:""},
+    {s:"Nobody could agree, so the oldest sister <b>took charge</b>.",
+     o:[{t:"started making the decisions",ok:1}, {t:"asked for more money"}, {t:"left the room"}],
+     note:""}
+  ]);
+  gridChoice(6, [
+    {s:"Which summary is the most accurate?",
+     o:[{t:"A clear, consistent look can change what a name means. Creating it takes trust, a shared language and some leadership.",ok:1}, {t:"A shocking name can be a brand’s best tool. The design team used the shock to make sure that people remembered it."}, {t:"A design team works best when nobody controls it. Complete freedom matters more than agreement or leadership."}, {t:"A brand grows when its designers explain their ideas well. The customers understood the choices, so they came back."}],
+     note:"The other three go against the text. The name was an obstacle, not a tool. Freedom mattered, but “sometimes someone needs to take charge”. And customers never get an explanation: they just have to like the result."}
+  ]);
+  gridChoice(8, [
+    {s:"The proof of success is a survey of university students in Stockholm. Why might a careful reader want more evidence?",
+     o:[{t:"It covers one group of people in the brand’s home city.",ok:1}, {t:"It shows that students had never heard of the brand."}, {t:"It proves that the name was never a problem."}],
+     note:"Young people in Stockholm are probably the easiest group to convince. We don’t hear about anyone else."},
+    {s:"What is the authors’ attitude to Acne Art Department?",
+     o:[{t:"Admiring: they mention problems, but mostly as things the team handled well.",ok:1}, {t:"Balanced: they give equal space to praise and criticism."}, {t:"Sceptical: they doubt that design made any difference."}],
+     note:"Look at their own words: “intelligent and innovative”, “so successful”, “with great effect”. No critic is quoted."}
+  ]);
+  /* ================= T / F ================= */
+  (function(){
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.tfrow'));
+    var ok = 0, answered = 0;
+    rows.forEach(function(row){
+      var done = false;
+      Array.prototype.forEach.call(row.querySelectorAll('.tf'), function(b){
+        b.addEventListener('click', function(){
+          if (done) return;
+          done = true;
+          var hit = b.dataset.v === row.dataset.ans;
+          b.classList.add(hit ? 'ok' : 'no');
+          if (!hit){
+            Array.prototype.forEach.call(row.querySelectorAll('.tf'), function(x){
+              if (x.dataset.v === row.dataset.ans) x.classList.add('ok');
+            });
+          }
+          if (hit) ok++;
+          stats.done++; if (hit) stats.ok++; paint();
+          document.getElementById('s7').textContent = ok + ' / 5';
+        });
+      });
+      row.querySelector('.evbtn').addEventListener('click', function(){
+        var ev = row.querySelector('.ev');
+        ev.classList.toggle('show');
+        this.textContent = ev.classList.contains('show') ? 'Hide' : 'Show the line';
       });
     });
-  });
+  })();
 
-  /* ---------- true / false ---------- */
-  document.querySelectorAll('.tfrow').forEach(function(row){
-    var done = false;
-    Array.prototype.forEach.call(row.querySelectorAll('.tf'), function(b){
-      b.addEventListener('click', function(){
-        if (done) return;
-        done = true;
-        var ok = b.dataset.v === row.dataset.ans;
-        b.classList.add(ok ? 'ok' : 'no');
-        if (!ok){
-          Array.prototype.forEach.call(row.querySelectorAll('.tf'), function(x){
-            if (x.dataset.v === row.dataset.ans) x.classList.add('ok');
-          });
+  gridChoice(9, [
+    {s:"…a potentially <b>insurmountable</b> obstacle…",
+     o:[{t:"too difficult to deal with",ok:1}, {t:"easy to miss"}, {t:"expensive to remove"}],
+     note:""},
+    {s:"…played a major role in <b>overhauling</b> this perception…",
+     o:[{t:"completely changing",ok:1}, {t:"carefully protecting"}, {t:"slowly forgetting"}],
+     note:""},
+    {s:"…have become <b>synonymous</b> with effortless style…",
+     o:[{t:"closely linked in people’s minds",ok:1}, {t:"in competition"}, {t:"bored"}],
+     note:""},
+    {s:"…their <b>exponential</b> global expansion.",
+     o:[{t:"faster and faster",ok:1}, {t:"carefully planned"}, {t:"slow but steady"}],
+     note:""},
+    {s:"…never <b>losing sight of</b> the brand ideals…",
+     o:[{t:"forgetting",ok:1}, {t:"questioning"}, {t:"repeating"}],
+     note:""},
+    {s:"This enables very <b>intuitive</b> work.",
+     o:[{t:"based on feeling",ok:1}, {t:"based on research"}, {t:"done in a hurry"}],
+     note:""},
+    {s:"A shared visual language is a <b>prerequisite</b>…",
+     o:[{t:"thing you need before you can succeed",ok:1}, {t:"reward you get at the end"}, {t:"rule that people often break"}],
+     note:""},
+    {s:"…they <b>blur the line</b> between graphic designer, client and audience…",
+     o:[{t:"make the difference less clear",ok:1}, {t:"explain the difference carefully"}, {t:"create a conflict"}],
+     note:""}
+  ]);
+  gridChoice(10, [
+    {s:"Where is the main stress in <b>insurmountable</b>?",
+     o:[{t:"in-sur-MOUNT-a-ble",ok:1}, {t:"in-SUR-mount-a-ble"}, {t:"IN-sur-mount-a-ble"}],
+     note:"Find the word inside it: <i>mount</i>."},
+    {s:"Where is the main stress in <b>exponential</b>?",
+     o:[{t:"ex-po-NEN-tial",ok:1}, {t:"ex-PO-nen-tial"}, {t:"EX-po-nen-tial"}],
+     note:"The end sounds like the end of <i>essential</i>: /ʃl/."},
+    {s:"Where is the stress in the verb <b>to overhaul</b>?",
+     o:[{t:"o-ver-HAUL",ok:1}, {t:"O-ver-haul"}, {t:"o-VER-haul"}],
+     note:"The noun is different: an <b>O</b>verhaul."},
+    {s:"Where is the main stress in <b>prerequisite</b>?",
+     o:[{t:"pre-REQ-ui-site",ok:1}, {t:"PRE-req-ui-site"}, {t:"pre-req-ui-SITE"}],
+     note:"The end is weak: /zɪt/, not like the word <i>site</i>."}
+  ]);
+  /* ================= PARTNERSHIPS ================= */
+  (function(){
+    var pairs = [
+      ["With no money and no studio, they faced a seemingly <b>insurmountable</b>","<b>obstacle</b>, but they opened anyway."],
+      ["After years of complaints, the museum <b>overhauled its</b>","<b>image</b>: new logo, new website, new voice."],
+      ["In Italy, the name Olivetti is still <b>synonymous</b>","<b>with</b> beautiful typewriters."],
+      ["One viral video led to <b>exponential</b>","<b>growth</b>, and the tiny shop ran out of stock in a day."],
+      ["With so many details to check, it is easy to <b>lose sight</b>","<b>of the bigger picture</b>."],
+      ["She had no time for research, so she made an <b>intuitive</b>","<b>decision</b>, and it turned out to be right."],
+      ["Trust is a <b>prerequisite</b>","<b>for</b> this kind of teamwork: nobody shares a bad idea without it."],
+      ["Shops with galleries inside <b>blur the line</b>","<b>between</b> culture and shopping."]
+    ];
+    var left = document.getElementById('leftCol');
+    var right = document.getElementById('rightCol');
+    pairs.forEach(function(p){
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.innerHTML = '<span>' + p[0] + '</span>'; b.dataset.pair = p[0];
+      left.appendChild(b);
+    });
+    var order = shuffle([0,1,2,3,4,5,6,7]);
+    order.forEach(function(i){
+      var p = pairs[i];
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.innerHTML = '<span>' + p[1] + '</span>'; b.dataset.pair = p[0];
+      right.appendChild(b);
+    });
+
+    var sel = null, matched = 0;
+    Array.prototype.forEach.call(document.querySelectorAll('#leftCol .tile, #rightCol .tile'), function(t){
+      t.addEventListener('click', function(){
+        if (t.classList.contains('done')) return;
+        if (!sel){ sel = t; t.classList.add('sel'); return; }
+        if (sel === t){ t.classList.remove('sel'); sel = null; return; }
+        if (sel.parentNode === t.parentNode){
+          sel.classList.remove('sel'); sel = t; t.classList.add('sel');
+          return;
         }
-        record(ok);
-        paintScore();
+        if (sel.dataset.pair === t.dataset.pair){
+          [sel, t].forEach(function(x){
+            x.classList.add('done'); x.classList.remove('sel');
+            x.querySelector('span').append(' ✓');
+          });
+          matched++;
+          document.getElementById('matchStatus').textContent = matched + ' / 8 matched';
+          if (matched === 8){
+            document.getElementById('matchStatus').textContent = '8 / 8 matched';
+            stats.done += 8; stats.ok += 8; paint();
+          }
+          sel = null;
+        } else {
+          var a = sel;
+          [a, t].forEach(function(x){ x.classList.add('bad'); });
+          setTimeout(function(){
+            [a, t].forEach(function(x){ x.classList.remove('bad','sel'); });
+          }, 320);
+          sel = null;
+        }
       });
     });
-    row.querySelector('.evbtn').addEventListener('click', function(){
-      var ev = row.querySelector('.ev');
-      ev.classList.toggle('show');
-      this.textContent = ev.classList.contains('show') ? 'Hide' : 'Show the line';
-    });
-  });
+  })();
 
-  /* ---------- gap fill ---------- */
-  var selWord = null;
-  var bank = document.getElementById('bank');
+  /* ================= WHICH WORD ================= */
+  gridChoice(11, [
+    {s:"The deadline was tight, but not <b>( insurmountable / insufferable )</b>: we simply worked one weekend.",
+     o:[{t:"insurmountable",ok:1}, {t:"insufferable"}],
+     note:"A problem is <b>insurmountable</b> if you can’t deal with it. A person is <b>insufferable</b> if you can’t stand them."},
+    {s:"The new director <b>( overhauled / overlooked )</b> the whole website: nothing looks the same.",
+     o:[{t:"overhauled",ok:1}, {t:"overlooked"}],
+     note:"Everything changed, so she <b>overhauled</b> it. If you <b>overlook</b> something, you fail to notice it."},
+    {s:"For many people, Helvetica is <b>( synonymous / simultaneous )</b> with Swiss design.",
+     o:[{t:"synonymous",ok:1}, {t:"simultaneous"}],
+     note:"<b>Synonymous with</b> means closely linked. <b>Simultaneous</b> means at the same time."},
+    {s:"Growth was <b>( exponential / steady )</b>: ten orders in May, a hundred in June, a thousand in July.",
+     o:[{t:"exponential",ok:1}, {t:"steady"}],
+     note:"The numbers multiply every month, so the growth is <b>exponential</b>. <b>Steady</b> growth would go up by a similar amount each time."},
+    {s:"In all the arguments about colour, the team lost <b>( sight / touch )</b> of the main idea.",
+     o:[{t:"sight",ok:1}, {t:"touch"}],
+     note:"You lose <b>sight of</b> an aim. You lose <b>touch with</b> a person."},
+    {s:"I couldn’t explain why the layout worked. The choice was purely <b>( intuitive / intentional )</b>.",
+     o:[{t:"intuitive",ok:1}, {t:"intentional"}],
+     note:"It came from a feeling, so it was <b>intuitive</b>. <b>Intentional</b> means planned, done on purpose."},
+    {s:"Drawing well is no longer a <b>( prerequisite / priority )</b> for this course: beginners can apply.",
+     o:[{t:"prerequisite",ok:1}, {t:"priority"}],
+     note:"“Beginners can apply” is about what you need before you start: a <b>prerequisite</b>. A <b>priority</b> is what matters most."},
+    {s:"Is it a poster or a painting? She likes to <b>( blur / cross )</b> the line between art and advertising.",
+     o:[{t:"blur",ok:1}, {t:"cross"}],
+     note:"If you <b>blur</b> the line, nobody is sure where it is. If you <b>cross</b> the line, you behave in a way that isn’t acceptable."}
+  ]);
 
-  Array.prototype.forEach.call(bank.querySelectorAll('.word'), function(w){
-    w.addEventListener('click', function(){
-      if (w.dataset.used === '1') return;
-      if (selWord === w){ w.classList.remove('sel'); selWord = null; return; }
-      if (selWord) selWord.classList.remove('sel');
-      selWord = w; w.classList.add('sel');
-      document.getElementById('gapStatus').textContent = '“' + w.textContent + '” selected — now click a gap';
-    });
-  });
-
-  Array.prototype.forEach.call(document.querySelectorAll('.gap'), function(g){
-    g.addEventListener('click', function(){
-      if (g.dataset.val){
-        var old = bank.querySelector('.word[data-w="' + g.dataset.val + '"]');
-        if (old){ old.dataset.used = '0'; }
-        g.textContent = '______';
-        g.dataset.val = '';
-        g.className = 'gap';
-        return;
-      }
-      if (!selWord) return;
-      g.textContent = selWord.dataset.w;
-      g.dataset.val = selWord.dataset.w;
-      g.classList.add('filled');
-      selWord.dataset.used = '1';
-      selWord.classList.remove('sel');
-      selWord = null;
-      document.getElementById('gapStatus').textContent = 'Click a filled gap to take the word back';
-    });
-  });
-
-  document.getElementById('gapCheck').addEventListener('click', function(){
-    var right = 0, n = 0;
-    Array.prototype.forEach.call(document.querySelectorAll('.gap'), function(g){
-      if (!g.dataset.val) return;
-      n++;
-      var ok = g.dataset.val === g.dataset.a;
-      g.classList.remove('ok', 'bad');
-      g.classList.add(ok ? 'ok' : 'bad');
-      if (ok) right++;
-      else g.innerHTML = g.dataset.val + '<span class="fix">' + g.dataset.a + '</span>';
-    });
-    stats.attempted += 8;
-    stats.correct += right;
-    document.getElementById('gapStatus').textContent = right + ' / 8 correct';
-    paintScore();
-  });
-
-  /* ---------- word forms ---------- */
-  document.getElementById('wfCheck').addEventListener('click', function(){
-    var right = 0;
-    Array.prototype.forEach.call(document.querySelectorAll('#wfWrap .wfrow'), function(row){
-      var inp = row.querySelector('input');
-      var val = inp.value.trim().toLowerCase().replace(/\s+/g, ' ');
-      var answers = inp.dataset.a.split('|');
-      var ok = answers.indexOf(val) !== -1;
-      inp.classList.remove('ok', 'bad');
-      inp.classList.add(ok ? 'ok' : 'bad');
-      row.querySelector('.corr').classList.toggle('show', !ok);
-      if (ok) right++;
-    });
-    stats.attempted += 8;
-    stats.correct += right;
-    document.getElementById('wfStatus').textContent = right + ' / 8 correct';
-    paintScore();
-  });
-
-  /* ---------- stance ---------- */
-  var labels = ['', '1 · romantic — creativity comes first', '2 · mostly romantic', '3 · it depends on the brief', '4 · mostly pragmatic', '5 · pragmatic — the brief is the creativity'];
-  document.querySelectorAll('#seg button').forEach(function(b){
+  /* ================= STANCE + PRODUCTION ================= */
+  var labels = ["", "1 · Always explain", "2 · Usually explain", "3 · It depends who is looking", "4 · Rarely explain", "5 · Never explain"];
+  Array.prototype.forEach.call(document.querySelectorAll('#seg button'), function(b){
     b.addEventListener('click', function(){
-      document.querySelectorAll('#seg button').forEach(function(x){ x.classList.remove('on'); });
+      Array.prototype.forEach.call(document.querySelectorAll('#seg button'), function(x){ x.classList.remove('on'); });
       b.classList.add('on');
       document.getElementById('slabel').textContent = labels[b.dataset.v];
     });
   });
 
-  /* ---------- checklist ---------- */
-  document.querySelectorAll('.check').forEach(function(c){
+  var pb = document.getElementById('prodBox');
+  if (pb){
+    var wcEl = document.getElementById('wc');
+    pb.addEventListener('input', function(){
+      var w = pb.value.trim().split(/\s+/).filter(function(x){ return x.length; }).length;
+      wcEl.textContent = w + ' words · target 140–180';
+      wcEl.classList.toggle('ok', w >= 140 && w <= 180);
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.check'), function(c){
     c.addEventListener('click', function(){ c.classList.toggle('ticked'); });
   });
-
-  /* ---------- model ---------- */
   var mb = document.getElementById('modelBtn');
-  mb.addEventListener('click', function(){
-    var p = document.getElementById('modelText');
-    p.classList.toggle('show');
-    mb.textContent = p.classList.contains('show') ? 'Hide model answer' : 'Model answer';
-  });
-
-  /* ---------- brief word count ---------- */
-  var bb = document.getElementById('briefBox');
-  if (bb){
-    var wcEl = document.getElementById('wc');
-    bb.addEventListener('input', function(){
-      var words = bb.value.trim().split(/\s+/).filter(function(w){ return w.length; }).length;
-      wcEl.textContent = words + ' words · target 80–120';
-      wcEl.classList.toggle('ok', words >= 80 && words <= 120);
+  if (mb){
+    mb.addEventListener('click', function(){
+      var p = document.getElementById('modelText');
+      p.classList.toggle('show');
+      mb.textContent = p.classList.contains('show') ? 'Hide model answer' : 'Model answer';
     });
   }
 
-    paintScore();
+    paint();
 })();
 </script>
 </body>
