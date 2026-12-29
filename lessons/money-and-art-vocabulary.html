@@ -238,7 +238,7 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 @media(min-width:1001px){
 body{zoom:var(--k,.95)}
 :root{--v:1px;--w:calc(min(1210px,var(--W,1210px))*var(--r,1.05));--z:1.2}
-.hero{box-sizing:border-box;padding:20px 0 28px!important}
+.hero{box-sizing:border-box;padding:20px 0 26px!important;display:flex;flex-direction:column;justify-content:center}
 .hero>.wrap{width:var(--w);max-width:none!important;margin:0 auto}
 .band{padding-left:0!important;padding-right:0!important}
 :not(.hero)>.wrap:not(.wrap .wrap){zoom:var(--z,1.2);width:calc(var(--w)/var(--z,1.2));max-width:none!important;margin-left:auto;margin-right:auto}
@@ -258,17 +258,18 @@ body{zoom:var(--k,.95)}
 .hero .herotext .openq{margin-top:calc(var(--v)*24)}
 :root:has(#openq-panel) .hero .herotext .openq{padding:calc(var(--v)*22) calc(var(--v)*28) calc(var(--v)*24)}
 .hero .herotext .openq .lab{font-size:max(15px,calc(var(--v)*21))}
-.hero .herotext .openq .q{font-size:calc(var(--v)*36)}
+.hero .herotext .openq .q{font-size:40px}
 .hero .herotext .openq .more{font-size:max(17px,calc(var(--v)*23));margin-top:calc(var(--v)*8);line-height:1.45}
 .hero .herotext .openq details{font-size:max(16px,calc(var(--v)*21));margin-top:calc(var(--v)*8)}
+.hero .herotext .bodytxt,.hero .herotext .openq .more{text-wrap:balance}/*text-wrap:pretty*/
 .hero .herotext .chips{padding-top:calc(var(--v)*22);margin-top:auto;gap:calc(var(--v)*9)}
 .hero .herotext .chip{font-size:max(15px,calc(var(--v)*20));padding:calc(var(--v)*5) calc(var(--v)*15)}
 .hero .heropic{width:min-content}
-.hero .heropic img{height:calc(var(--v)*490);width:auto;max-width:calc(var(--v)*560);object-fit:contain;object-position:top right}
+.hero .heropic img{height:clamp(490px,calc(var(--H,860px)*var(--r,1.05) - 340px),620px);width:auto;max-width:560px;object-fit:contain;object-position:top right}
 .hero .heropic figcaption{font-size:max(14px,calc(var(--v)*18));line-height:1.4;margin-top:calc(var(--v)*8)}
 .hero .objs h2{font-size:calc(var(--v)*44)}
 .hero .objs>p,.hero .objs li{font-size:max(17px,calc(var(--v)*24))}
-.hero .toc{margin-top:calc(var(--v)*20);font-size:max(16px,calc(var(--v)*20));gap:6px calc(var(--v)*18)}
+.hero .toc{margin-top:calc(var(--v)*20);font-size:19px;gap:6px 15px}
 }
 </style>
 <script id="lesson-scale">(()=>{const S=[.25,.33,.5,.67,.75,.8,.9,1,1.1,1.25,1.5,1.75,2,2.5,3],get=()=>{try{return +localStorage.getItem("zb2")||0}catch(e){return 0}},put=v=>{try{localStorage.setItem("zb2",v)}catch(e){}};let b=get();const f=()=>{const W=innerWidth,Q=innerHeight;let z=outerWidth?outerWidth/W:1;if(z>1.05)z=Math.max(1,Math.min(z,(outerHeight-120)/Q));z=S.reduce((a,c)=>Math.abs(c-z)<Math.abs(a-z)?c:a);if(!b||z===1){b=z<.95?z:1;put(b)}const h=Math.min(W*z/1440,Q*z/800,1.65),kh=Math.min(.9*Math.max(.66,h)/b,W*.95/1210),k=.9*Math.min(1.12,Math.max(.76,.95*h))/b,s=document.documentElement.style;s.setProperty("--kh",kh.toFixed(4));s.setProperty("--k",k.toFixed(4));s.setProperty("--r",(kh/k).toFixed(4));s.setProperty("--H",(Q*Math.min(z/b,1)/kh).toFixed(1)+"px");s.setProperty("--W",(W*.94/kh).toFixed(1)+"px")};f();addEventListener("resize",f)})()</script>
