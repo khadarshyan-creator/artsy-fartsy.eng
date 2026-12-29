@@ -437,21 +437,27 @@ body:has(.hword) .w{max-width:none;width:calc(var(--u)*1210);padding-left:0;padd
 .hero h1.hword img{grid-column:2;grid-row:1/4;align-self:start;justify-self:end;position:relative;z-index:2;width:calc(var(--u)*500);max-width:none;height:auto;margin:calc(var(--u)*8) calc(var(--u)*-22) 0 0;top:auto;right:auto;left:auto;transform:none}
 .hero:has(.hword) .hl{grid-column:1;grid-row:2/4;align-self:start}
 html[lang] .hero:has(.hword) .hl p{margin:calc(var(--u)*26) 0 0;max-width:16em;font-size:max(20px,calc(var(--u)*27));line-height:1.5!important}
+html[lang] .hero:has(.hword) .hl p.goal{color:var(--ink);font-size:max(18px,calc(var(--u)*23));margin-top:calc(var(--u)*40)!important;max-width:17.5em}
 .hero:has(.hword)>figure{grid-column:2;grid-row:3;margin:0}
 .hero:has(.hword)>figure img{display:block;width:100%;height:auto}
 .hero:has(.hword) .happly{grid-column:1;grid-row:3;align-self:end;display:flex;flex-direction:column;align-items:flex-start;gap:calc(var(--u)*26);margin:0;padding:0}
 html[lang] .hero:has(.hword) .happly .cta{margin:0;font-size:max(19px,calc(var(--u)*25));padding:calc(var(--u)*27) calc(var(--u)*34);white-space:nowrap;font-weight:600}
 html[lang=ru] .hero:has(.hword) .happly .cta{font-size:max(17px,calc(var(--u)*22));padding:calc(var(--u)*27) calc(var(--u)*28)}
 }
+@media(max-width:1000px){.hl p.goal{display:none}}
 /* Phones and tablets: the next section starts only after the first screen, even behind a see-through browser bar */
 @media(max-width:1000px) and (orientation:portrait){
 .hero:has(.hword){min-height:calc(100vh - 92px);min-height:calc(100lvh - 92px);box-sizing:border-box;align-content:start;padding-bottom:110px!important}
 }
 @media(max-width:600px){
-.hgrid:has(.hword) .hl{grid-column:1/3;padding:0}
-html[lang] .hero:has(.hword) .hl p{margin:clamp(12px,3.6vw,30px) 0 0;max-width:24em;font-size:clamp(18px,4.5vw,32px);line-height:1.45!important}
-.hero h1.hword img{grid-column:1/3;grid-row:3;width:66vw;margin:clamp(14px,4.6vw,40px) -2.5vw -9vw auto}
-.hero:has(.hword) .happly{margin-top:clamp(26px,7vw,48px)}
+.hero:has(.hword){display:flex;flex-direction:column}
+.hgrid:has(.hword){display:contents}
+.hword .hw{order:0;position:relative;z-index:1}
+.hero h1.hword img{order:0;position:relative;z-index:2;align-self:flex-end;width:76vw;margin:-2.5vw -2.5vw -8vw auto}
+.hero:has(.hword)>figure{order:1}
+.hgrid:has(.hword) .hl{order:2;padding:0}
+html[lang] .hero:has(.hword) .hl p{margin:clamp(18px,5.4vw,30px) 0 0;max-width:24em;font-size:clamp(17px,4.5vw,26px);line-height:1.45!important}
+.hero:has(.hword) .happly{order:3;margin-top:clamp(20px,5.6vw,34px)}
 }
 </style>
 </head>
@@ -678,7 +684,7 @@ function list(s){const a=items(s);return a.length?`<div class="list">${a.map((i,
 const MQ=()=>{const s='<img src="images/crayon-artsy-fartsy.webp" width="1585" height="180" alt="">'.repeat(6);return `<div class="mq" aria-hidden="true"><div>${s}${s}</div></div>`};
 const PAT=()=>`<div class="pat" aria-hidden="true">${'ENGLISH \u2731\uFE0E ARTSY \u2731\uFE0E FARTSY \u2731\uFE0E '.repeat(60)}</div>`;
 function home(){
- return `<section class="hero"><div class="hgrid"><h1 class="big hword"><span class="hw">English for the </span><img src="images/artsy-fartsy.webp" width="1500" height="895" alt="artsy-fartsy"></h1><div class="hl"><p>${HERO_LINE}</p></div></div><figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div></section>
+ return `<section class="hero"><div class="hgrid"><h1 class="big hword"><span class="hw">English for the </span><img src="images/artsy-fartsy.webp" width="1500" height="895" alt="artsy-fartsy"></h1><div class="hl"><p>${HERO_LINE}</p><p class="goal">Go after that job or grant, present your oeuvre, or get ready to study in English</p></div></div><figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a></div></section>
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for professionals and young learners','#english')}${SOONROW('02','Back to school')}</div>`}
 const SHOW_LIVE=false; // set to true to bring back the "Live" section
@@ -772,7 +778,7 @@ function doPrint(){
  try{window.print()}catch(e){}
 }
 /* ---- Layout update, 28 Dec 2026 ---- */
-Object.assign(RU,{"Real students: the goal, the lessons and what came out of it.":"Реальные ученики: цель, уроки и что из этого вышло.","First lesson free":"Первый урок бесплатно","All formats and monthly passes":"Все форматы и абонементы","English for work and relocation":"Английский для работы и переезда",
+Object.assign(RU,{"Go after that job or grant, present your oeuvre, or get ready to study in English":"Чтобы откликаться на вакансии и гранты, рассказывать о своём творчестве или готовиться к учёбе на английском","Real students: the goal, the lessons and what came out of it.":"Реальные ученики: цель, уроки и что из этого вышло.","First lesson free":"Первый урок бесплатно","All formats and monthly passes":"Все форматы и абонементы","English for work and relocation":"Английский для работы и переезда",
 "The road to DELF B2, in real time":"Дорога к DELF B2 в реальном времени",
 "Lessons":"Уроки","Materials":"Материалы","About Daria":"О Дарье",
 "English lessons for creatives and curious professionals.":"Английский для творческих людей и любознательных профессионалов.",
@@ -803,7 +809,7 @@ const lrow=(n,i)=>`<a class="lr" href="${i.ext||'#i-'+i.id}"${i.ext?' target="_b
 HD=()=>{const h=location.hash;const a=(u,t,c)=>`<a href="${u}" class="${c||''}${h===u||(u==='#'&&!h)?' on':''}">${t}</a>`;
  return `<nav class="nav">${h&&h!=='#'?a('#','Home','hm'):''}${a('#s-about','About Daria','ab-btn')}<span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span></nav>`};
 home=()=>`<section class="hero"><div class="hgrid"><h1 class="big hword"><span class="hw">English for the </span><img src="images/artsy-fartsy.webp" width="1500" height="895" alt="artsy-fartsy"></h1>
- <div class="hl"><p>${HERO_LINE}</p></div></div>
+ <div class="hl"><p>${HERO_LINE}</p><p class="goal">Go after that job or grant, present your oeuvre, or get ready to study in English</p></div></div>
  <figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly acts"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free lesson <span>\u2197</span></a><span><a class="txl" href="#s-lessons">Explore the lesson library</a></span></div></section>
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for professionals and young learners','#english')}${SOONROW('02','Back to school').replace('Coming soon','<span>The road to DELF B2, in real time</span><br><span>Coming soon</span>')}</div>`;
