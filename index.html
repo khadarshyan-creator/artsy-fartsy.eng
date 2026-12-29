@@ -466,6 +466,15 @@ html[lang] .hero:has(.hword) .hl p{margin:clamp(18px,5.4vw,30px) 0 0;max-width:2
 html[lang] header .nav a.ab-btn{font-size:clamp(22px,1.75vw,30px);font-weight:600;padding:18px 28px;margin:-9px 0}
 }
 @media(min-width:1600px){html[lang] header .nav a.ab-btn{margin:-12px 0}}
+/* Russian site: text that is in English keeps the English fonts */
+html[lang=ru] main [lang=en]{font-family:'Outfit','Golos Text',system-ui,sans-serif!important}
+html[lang=ru] body main:not(#x) :is(h1,h2,h3,.t,.ft)[lang=en]{font-family:'Bebas Neue','Oswald','Arial Narrow',Impact,sans-serif!important;line-height:1.14!important}
+html[lang=ru] main h1[lang=en]{font-weight:400}
+html[lang=ru] .lhero h1.big.itm[lang=en]{font-size:clamp(42px,5.6vw,84px)}
+html[lang=ru] .lr h3[lang=en]{font-size:clamp(33px,3.7vw,52px)}
+html[lang=ru] .fold .lr h3[lang=en]{font-size:clamp(30px,3vw,42px)}
+html[lang=ru] .ltop li:has([lang=en]):before{font-family:'Bebas Neue',sans-serif}
+html[lang=ru] body main:not(#x):not(#y) .gh[lang=en]{font-family:'Oswald','Arial Narrow',sans-serif!important;font-weight:500;line-height:1.3!important}
 </style>
 </head>
 <body>
@@ -774,6 +783,7 @@ function draw(){const _f=document.querySelector('footer');if(_f)_f.textContent=L
  let OP=[];try{OP=JSON.parse(sessionStorage.getItem('open')||'[]')}catch(e){}
  document.querySelectorAll('details.fold').forEach(d=>{if(OP.includes(d.dataset.k))d.open=true;d.addEventListener('toggle',()=>{let o=[];try{o=JSON.parse(sessionStorage.getItem('open')||'[]')}catch(e){}o=o.filter(x=>x!==d.dataset.k);if(d.open)o.push(d.dataset.k);try{sessionStorage.setItem('open',JSON.stringify(o))}catch(e){}})});
  document.documentElement.lang=LANG;
+ if(LANG==='ru')document.querySelectorAll('main *').forEach(e=>{if(e.closest('.hero,svg')||![...e.childNodes].some(n=>n.nodeType===3&&/[A-Za-z]/.test(n.data)))return;const t=(e.closest('.tags')||e).textContent;if(!/[\u0400-\u04FF]/.test(t))e.lang='en'});
  document.body.classList.toggle('home',!h);
  
  document.getElementById('hd').innerHTML=tr(HD());
