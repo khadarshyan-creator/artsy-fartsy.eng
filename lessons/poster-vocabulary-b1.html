@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<title>How to talk about a poster (B1)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Poster design vocabulary — native site-style lesson. Wall-label hero, numbered rooms, inline self-marking drills. */
+:root{color-scheme:light;--bg:#f0ede7;--card:#faf9f6;--ink:#3b2a35;--soft:#6e6068;--line:#d6d3bf;--acc:#51477a;--ok:#2f7a4f;--wrong:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,48px)}h3{font-size:26px}
+p{max-width:68ch;margin:0}a{color:var(--ink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+.rule{border:0;border-top:1px solid var(--ink);margin:0}
+button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.room{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.tag{font-size:18px;color:var(--soft)}
+.eyebrow{font-size:18px;color:var(--soft)}.eyebrow.acc{color:var(--acc);font-weight:600}
+.lede{font-size:22px}
+.hero{padding-top:clamp(36px,6vw,80px)}
+.back{margin:0 0 18px;font-size:19px}
+.label{background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(77,65,61,.35);padding:clamp(22px,4vw,48px);max-width:900px}
+.label .who{font-family:"Bebas Neue";font-size:clamp(44px,7.4vw,86px);line-height:.95}
+.label .who span{color:var(--acc)}
+.label .what{font-size:clamp(19px,2.4vw,25px);font-weight:500;margin:10px 0 2px;max-width:60ch}
+.label .meta{color:var(--soft);font-size:18px}
+.label hr{border:0;border-top:1px solid var(--ink);margin:20px 0}
+.bodytxt{font-size:22px;border-left:3px solid var(--acc);padding-left:16px}
+.axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin-top:22px}
+.axes div{border-top:1px solid var(--ink);padding-top:8px}
+.axes h5{margin:0 0 4px;font:600 18px Outfit}.axes p{font-size:18px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:18px}
+.chip.a{background:var(--ink);color:var(--bg)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:30px;font-size:19px}
+.toc a{text-decoration:none;border-bottom:1px solid var(--line)}.toc a:hover{border-color:var(--acc)}
+.coda{color:var(--soft);font-size:19px}.coda b{color:var(--ink)}
+.teach{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:68ch}
+.diagstrip,.axes2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
+.diagstrip div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.diagstrip h5{margin:0 0 4px;font:600 19px Outfit}.diagstrip p{font-size:19px;color:var(--soft)}
+.dfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.status{font-size:18px;color:var(--soft)}
+.btn{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}
+.btn:hover,.btn.solid{background:var(--ink);color:var(--bg)}
+/* drills */
+.drill{border-top:1px solid var(--ink)}
+.item{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.item .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1;width:34px;flex:0 0 auto}
+.item .body{flex:1 1 320px}
+.lead{font-size:18px;color:var(--soft)}.sent{font-size:21px;font-weight:500}
+.note{display:none;margin-top:8px;font-size:19px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.note.show{display:block}
+.slot,.rw{display:flex!important;flex-wrap:wrap;gap:8px;flex:1 1 280px!important;justify-content:flex-start;max-width:100%}
+.slot button,.rw button{max-width:100%;border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left}
+.slot button:hover:not(:disabled),.rw button:hover{background:var(--ink);color:var(--bg)}
+.slot button.ok,.rw button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.slot button.no,.rw button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.slot button:disabled{cursor:default}
+.tbody{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.tbody .sent{flex:1 1 280px}
+.tin{width:180px;max-width:100%;border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px}
+.tin.ok{border-color:var(--ok);background:#e3f1e8}.tin.bad{border-color:var(--wrong);background:#f8e4e2}
+/* 12 questions */
+.q12{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px;cursor:pointer}
+.q12>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.q12 .q{display:flex;gap:12px}.q12 .k{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.tgt{display:none;margin-top:8px;font-size:18px;color:var(--acc);font-weight:600}
+.q12>div.on{background:var(--ink);color:var(--bg)}.q12>div.on .tgt{display:block;color:#cdca9b}.q12>div.on .k{color:#cdca9b}
+/* flashcards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.flip{border:1px solid var(--line);background:var(--card);padding:0;min-height:150px;text-align:left}
+.flip-in{display:block;padding:14px 16px}
+.flip-f,.flip-b{display:flex;flex-direction:column;gap:8px}.flip-b{display:none}
+.flip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.flip.on .flip-f{display:none}.flip.on .flip-b{display:flex}
+.fnum{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}.flip.on .fnum{color:#cdca9b}
+.fterm{font-family:"Bebas Neue";font-size:32px;line-height:1}
+.fdef{font-weight:500}.fex{font-size:18px;opacity:.85}
+/* registers */
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.reg>div{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.reg h3{color:var(--acc)}.gloss{font-weight:500}
+.sig{font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.not{font-size:19px;color:var(--soft)}
+.say{border-top:1px solid var(--line);padding-top:8px;font-style:italic}.say b{display:block;font-style:normal;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:600}
+/* matcher */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.mcol{display:flex;flex-direction:column;gap:8px}
+.mcol .eyebrow{border-bottom:1px solid var(--ink);padding-bottom:7px}
+.tile{border:1px solid var(--line);background:var(--card);text-align:left;padding:9px 12px;min-height:50px;display:flex;align-items:center;font-size:19px}
+.tile:hover{border-color:var(--ink)}
+.tile.sel{border-color:var(--acc);color:var(--acc)}.tile.bad{border-color:var(--wrong)}
+.tile.done{background:#e3f1e8;border-color:transparent;color:var(--ok);cursor:default}
+@media(max-width:560px){.match{grid-template-columns:1fr}}
+/* speaking */
+.critic{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.critic{grid-template-columns:1fr}}
+.moves{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.moves li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
+.mq{font-style:italic;color:var(--soft);margin-top:2px}
+.timerbox{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-self:start}
+.clock{font-family:"Bebas Neue";font-size:84px;line-height:1}.clock.run{color:var(--acc)}.clock.done{color:var(--ok)}
+.tbtns{display:flex;gap:8px;flex-wrap:wrap}
+.script{background:var(--card);border-left:3px solid var(--acc);padding:16px 20px;max-width:75ch}
+/* writing */
+.prod{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.task{margin-bottom:12px}
+.writebox textarea{width:100%;min-height:280px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
+.wc{font-size:18px;color:var(--soft);margin-top:6px}.wc.ok{color:var(--ok);font-weight:600}
+.checks{display:flex;flex-direction:column;gap:8px}.checks h4{font-size:26px}
+.check{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);padding:10px 12px;min-height:44px}
+.box{flex:0 0 20px;height:20px;border:1.5px solid var(--ink);margin-top:2px;position:relative}
+.check.ticked .box{background:var(--acc);border-color:var(--acc)}.check.ticked .box::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:18px;line-height:17px;text-align:center}
+.model{margin-top:10px}#modelText{display:none;margin-top:10px;background:var(--card);border-left:3px solid var(--acc);padding:14px 16px}#modelText.show{display:block}
+.marking{margin-top:10px;border-top:1px solid var(--ink);padding-top:10px;font-size:19px}.marking h5{margin:0 0 6px;font:600 19px Outfit}.marking p{margin-bottom:6px}
+/* recap table */
+table{width:100%;border-collapse:collapse;font-size:19px}
+th{text-align:left;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);border-bottom:1px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td.k{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}
+@media(max-width:700px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--ink);padding:10px 0}td{border:0;padding:3px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+</style>
+<style>/* Line spacing, 28 Dec 2026 */
+h1,h2,h3,h4,h5,h1 em,.ftitle,.wsub{line-height:1.16!important}.who,.who span{line-height:1.06!important}.read-pull{line-height:1.2!important}
+p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
+</style>
+<style id="openq-panel">/* the poster question stands out as the first task */
+.herotext .openq{background:#d3cbee;padding:24px 28px 26px}
+.herotext .openq .lab,.herotext .openq summary{color:var(--ink,#3b2a35)}
+.herotext .openq .lab{font-weight:500}
+.herotext .openq .q{font-size:clamp(28px,2.75vw,38px);line-height:1.2;color:#3b2a35}
+.herotext .openq .more{margin-top:10px}
+.herotext .openq summary{text-decoration:underline;text-underline-offset:4px}
+.herotext .chips{margin-top:24px}
+@media(max-width:900px){.herotext .openq{padding:20px 20px 22px}.herotext .openq .q{font-size:28px}.herotext .chips{margin-top:20px}}
+</style>
+<style id="layout-words">.lay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.lc{background:var(--card);border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;gap:10px}.lc svg{display:block;width:100%;max-width:230px;margin:0 auto;height:auto;overflow:visible}.lo{display:flex;flex-direction:column;gap:8px;align-items:flex-start}.lo button{border:1px solid var(--ink);background:var(--bg);border-radius:12px;padding:8px 14px;min-height:44px;text-align:left}.lo button:hover:not(:disabled){background:var(--ink);color:var(--bg)}.lo button.ok{background:var(--ok);border-color:var(--ok);color:#fff}.lo button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}.lc .note{margin-top:0}@media(max-width:900px){.lay{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.lay{grid-template-columns:minmax(0,1fr)}}.bh{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;margin-top:24px}.bhp{display:grid;grid-template-columns:1fr 1fr;gap:14px}.bhp figure,.lfl{margin:0}.bhp img{display:block;width:100%;height:auto}.bhp figcaption{font-size:15px;color:var(--soft);margin-top:8px}.bht>*{margin-bottom:14px}.bhv{margin-top:0}.bhv div{padding:7px 0;border-bottom:1px solid var(--line)}.bhv dt{display:inline;font-weight:600;color:#7162a9}.bhv dd{display:inline;margin:0}.bhv dt:after{content:": "}@media(max-width:900px){.bh{grid-template-columns:minmax(0,1fr)}}.lflow .teach{display:flow-root}.lfl.lft{float:left;margin:4px clamp(20px,3vw,40px) 18px 0}.lflow:has(.cards),.lflow:has(.match){margin:0}.band .lflow .cards{display:block}.lflow .flip{display:inline-block;vertical-align:top;width:calc(19.8% - 12px);margin:0 12px 12px 0}.lflow .lfl img{height:auto}@media(max-width:1000px){.lflow .flip{width:calc(29.5% - 12px)}}@media(max-width:640px){.lflow .flip{width:calc(50% - 12px)}.lfl.lft{float:none;margin:0 0 20px}}.jg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(48px,6vw,84px) clamp(36px,6vw,88px);margin:44px 0 64px}.jg figure{margin:0}.jz{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;perspective:1400px}.ji{display:block;position:relative;aspect-ratio:7/10;transform-style:preserve-3d;transition:transform .55s}.jf.on .ji{transform:rotateY(180deg)}.jfr,.ji img{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden}.ji img{object-fit:cover;transform:rotateY(180deg);visibility:hidden;transition:visibility 0s .55s}.jf.on .ji img{visibility:visible;transition-delay:0s}.jfr{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:12px;text-align:center;background:var(--card);border:1px solid var(--line);color:var(--ink)}.jz:hover .jfr{border-color:#7162a9}.jl{font-family:"Bebas Neue";font-size:clamp(56px,7vw,96px);line-height:1;color:#7162a9;margin-bottom:8px}.jp1{font-size:18px;line-height:1.3}.jg figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;font-size:15px;line-height:1.4;color:var(--soft);visibility:hidden}.jf.on figcaption{visibility:visible}.jbig{border:0;background:none;padding:0;min-height:44px;color:#5a5e2e;text-decoration:underline;font-size:15px}.jv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px;margin-top:8px}.lo.row{flex-direction:row;flex-wrap:wrap}.lo.row button{min-width:44px;padding:8px 12px;text-align:center}.jp{max-width:68ch;margin:12px 0 18px}#jd{border:0;padding:12px;background:var(--card);max-width:96vw;max-height:96vh}#jd::backdrop{background:rgba(30,20,28,.75)}#jd img{display:block;max-width:90vw;max-height:82vh}#jd .jc{min-height:44px;padding:0 14px;margin-bottom:8px;border:1px solid var(--ink);background:var(--bg);border-radius:12px}@media(max-width:900px){.jv{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.jg{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}.jv{grid-template-columns:minmax(0,1fr)}}.lflow{display:flow-root;margin:34px 0}.lflow>*{margin-bottom:16px}.lfl{float:right;width:36%;max-width:400px;margin:4px 0 18px clamp(20px,3vw,40px)}.lfl img{display:block;width:100%;height:auto}.lfl figcaption{font-size:15px;line-height:1.4;color:var(--soft);margin-top:8px}.lq{padding-left:1.3em}.lq li{margin-bottom:10px}.la summary{cursor:pointer;color:#5a5e2e;font-weight:600;min-height:44px}.la p{margin-bottom:10px}@media(max-width:640px){.lfl{float:none;width:100%;max-width:340px;margin:0 0 20px}}</style>
+<style id="headcol">/* Headings in the site colours: violet for stages, olive inside them */.band .ftitle{color:#7162a9}.band .sub,.langbank h4,.checks h4,.glpanel h3{color:#5a5e2e}</style>
+<style id="easy">.starts{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-width:68ch}.starts li{background:var(--card);border-left:3px solid #7162a9;padding:12px 18px;font-size:20px;line-height:1.45}.lflow .starts,.lflow .starts li{display:flow-root}.band .cards.c6{grid-template-columns:repeat(3,minmax(0,1fr))}.bank{display:flex;flex-wrap:wrap;gap:8px 10px}.bank span{border:1px solid #7162a9;color:#7162a9;border-radius:999px;padding:5px 14px;font-size:18px}.lflow .bank{display:block}.lflow .bank span{display:inline-block;margin:0 8px 8px 0}@media(max-width:640px){.band .cards.c6{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
+</head>
+<body><style>.homebtn{position:fixed;top:10px;right:10px;z-index:60;font:500 18px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;color:#5a5e2e;background:rgba(255,255,255,.92);border:1px solid #5a5e2e;border-radius:999px;padding:8px 14px;text-decoration:none;box-shadow:0 1px 6px rgba(0,0,0,.08)}.homebtn:hover,.homebtn:active{background:#5a5e2e;color:#fff}@media print{.homebtn{display:none}}@media (max-width:700px){body{padding-top:40px}}</style><a class="homebtn" href="../">Home</a>
+
+
+
+<!-- 1 · COVER -->
+<style id="frame">/* Opening card, the same in every lesson (29 Dec 2026) */
+.hero>.wrap{max-width:1280px}
+.label.onecard{max-width:none;padding:clamp(20px,3.4vw,48px)}
+.herorow{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(28px,3.4vw,48px);align-items:stretch}
+.herotext{display:flex;flex-direction:column}
+.label .herotext .who{font-size:clamp(42px,5.4vw,77px)}.herotext .who span{display:block}
+.herotext .what{text-wrap:balance}
+.herotext .bodytxt{font-size:22px;line-height:1.6;margin:0;border-left:3px solid var(--acc);padding-left:18px}
+.openq{margin-top:26px}hr+.openq{margin-top:2px}.openq .lab{margin:0 0 4px;font-size:18px;color:var(--soft)}
+.openq .q{margin:0;font-size:clamp(24px,2.3vw,30px);line-height:1.3;font-weight:600;color:var(--acc);text-wrap:balance}
+.openq .more{margin:8px 0 0;font-size:20px;line-height:1.55}
+.openq details{margin-top:12px;font-size:19px}.openq summary{cursor:pointer;color:var(--soft)}.openq details p{margin:6px 0 0;font-style:italic}
+.herotext .chips{margin-top:auto;padding-top:24px}
+.heropic{margin:0}.heropic img{display:block;width:100%;height:auto}
+.heropic figcaption{font-size:18px;color:var(--soft);margin-top:8px}
+.hero .objs{max-width:none;border-top:1px solid var(--ink);padding-top:24px;margin-top:28px}
+.hero .objs h2{font-size:clamp(30px,3.4vw,40px);margin:0 0 4px}
+.hero .objs>p{color:var(--soft);max-width:none;margin:0;font-size:20px}
+.hero .objs ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:18px 28px}
+.hero .objs li{margin:0;border-top:2px solid var(--acc);padding-top:12px;font-size:19px;line-height:1.45;color:var(--ink)}
+@media(max-width:1250px){.herotext .bodytxt{font-size:19px}.herotext .what{font-size:21px}.herotext .chip{font-size:16px;padding:4px 11px}.hero .objs ul{gap:18px 20px}.hero .objs li{font-size:18px}}
+@media(max-width:900px){.herorow{grid-template-columns:minmax(0,1fr);gap:0}.herotext{display:contents}.heropic{max-width:440px;margin-top:22px}.openq,hr+.openq{order:1;margin-top:22px}.herotext .chips{order:2;margin-top:0}.hero .objs ul{grid-template-columns:minmax(0,1fr);gap:0}.hero .objs li{border-top:1px solid var(--line);padding:12px 0}}
+</style>
+<style id="lesson-open">/* Computer: one width and one text scale for the whole lesson */
+@media(min-width:1001px){
+body{zoom:var(--k,.95)}
+:root{--v:1px;--w:calc(min(1210px,var(--W,1210px))*var(--r,1.05));--z:1.2}
+.hero{box-sizing:border-box;padding:20px 0 26px!important;min-height:calc(var(--H,860px)*var(--r,1.05));display:flex;flex-direction:column;justify-content:center}
+.hero>.wrap{width:var(--w);max-width:none!important;margin:0 auto}
+.band{padding-left:0!important;padding-right:0!important}
+:not(.hero)>.wrap:not(.wrap .wrap){zoom:var(--z,1.2);width:calc(var(--w)/var(--z,1.2));max-width:none!important;margin-left:auto;margin-right:auto}
+.iggal figure{display:flex;flex-wrap:wrap;gap:8px;width:780px;max-width:100%;margin:0 auto}.iggal .igrow{display:contents}.iggal .igrow img{flex:none!important;width:auto;height:268px;margin:0}.iggal .igrow:nth-child(2) img:last-child,.iggal .igrow:nth-child(3) img{height:271.4px}.iggal figure::before{content:"";order:0;display:none}.iggal figcaption{flex:0 0 100%;margin:0}
+.wrap>figure[style*="max-width:620px"]{max-width:470px!important}
+.band .ftitle{font-size:46px!important}
+.band .grid2:not(.stack){grid-template-columns:repeat(2,minmax(0,1fr))}
+.band .reg{grid-template-columns:repeat(2,minmax(0,1fr))}
+.band .cards{grid-template-columns:repeat(5,minmax(0,1fr))}
+.hero .back{margin:0 0 calc(var(--v)*14);font-size:max(16px,calc(var(--v)*20))}
+.hero .label.onecard{padding:calc(var(--v)*38) calc(var(--v)*42)}
+.hero .herorow{grid-template-columns:minmax(0,1fr) auto;gap:calc(var(--v)*48)}
+.hero .label .herotext .who,.hero .label.onecard .herotext .who{font-size:calc(var(--v)*76);line-height:1}
+.hero .label .herotext .what{font-size:max(18px,calc(var(--v)*25))}
+.hero .label hr{margin:calc(var(--v)*18) 0;width:100%}
+.hero .herotext .bodytxt{font-size:max(17px,calc(var(--v)*23));line-height:1.5;padding-left:calc(var(--v)*18)}
+.hero .herotext .openq{margin-top:calc(var(--v)*24)}
+:root:has(#openq-panel) .hero .herotext .openq{padding:calc(var(--v)*22) calc(var(--v)*28) calc(var(--v)*24)}
+.hero .herotext .openq .lab{font-size:max(15px,calc(var(--v)*21))}
+.hero .herotext .openq .q{font-size:40px}
+.hero .herotext .openq .more{font-size:max(17px,calc(var(--v)*23));margin-top:calc(var(--v)*8);line-height:1.45}
+.hero .herotext .openq details{font-size:max(16px,calc(var(--v)*21));margin-top:calc(var(--v)*8)}
+.hero .herotext .bodytxt,.hero .herotext .openq .more{text-wrap:balance}/*text-wrap:pretty*/
+.hero .herotext .chips{padding-top:calc(var(--v)*22);margin-top:auto;gap:calc(var(--v)*9)}
+.hero .herotext .chip{font-size:max(15px,calc(var(--v)*20));padding:calc(var(--v)*5) calc(var(--v)*15)}
+.hero .heropic{width:min-content}
+.hero .heropic img{height:clamp(490px,calc(var(--H,860px)*var(--r,1.05) - 340px),620px);width:auto;max-width:560px;object-fit:contain;object-position:top right}
+.hero .heropic figcaption{font-size:max(14px,calc(var(--v)*18));line-height:1.4;margin-top:calc(var(--v)*8)}
+.hero .objs h2{font-size:calc(var(--v)*44)}
+.hero .objs>p,.hero .objs li{font-size:max(17px,calc(var(--v)*24))}
+.hero .toc{margin-top:calc(var(--v)*20);font-size:19px;gap:6px 15px}
+}
+</style>
+<script id="lesson-scale">(()=>{const S=[.25,.33,.5,.67,.75,.8,.9,1,1.1,1.25,1.5,1.75,2,2.5,3],get=()=>{try{return +localStorage.getItem("zb2")||0}catch(e){return 0}},put=v=>{try{localStorage.setItem("zb2",v)}catch(e){}};let b=get();const f=()=>{const W=innerWidth,Q=innerHeight;let z=outerWidth?outerWidth/W:1;if(z>1.05)z=Math.max(1,Math.min(z,(outerHeight-120)/Q));z=S.reduce((a,c)=>Math.abs(c-z)<Math.abs(a-z)?c:a);if(!b||z===1){b=z<.95?z:1;put(b)}const h=Math.min(W*z/1440,Q*z/800,1.65),kh=Math.min(.9*Math.max(.66,h)/b,W*.95/1210),k=.9*Math.min(1.12,Math.max(.76,.95*h))/b,s=document.documentElement.style;s.setProperty("--kh",kh.toFixed(4));s.setProperty("--k",k.toFixed(4));s.setProperty("--r",(kh/k).toFixed(4));s.setProperty("--H",(Q*Math.min(z/b,1)/kh).toFixed(1)+"px");s.setProperty("--W",(W*.94/kh).toFixed(1)+"px")};f();addEventListener("resize",f)})()</script>
+<header class="band hero"><div class="wrap">
+  <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="poster-design-vocabulary.html">Too easy? Try the B2 version</a></p>
+  <div class="label onecard">
+  <div class="herorow">
+  <div class="herotext">
+    <div class="who">How to talk about a <span>poster</span></div>
+    <hr>
+    <p class="bodytxt">You don’t need perfect English to talk about a poster. You need a few good words and a few sentences to put them in.</p>
+    <div class="openq"><p class="lab">Look at the poster</p><p class="q">What do you see first, and where do your eyes go next?</p><p class="more">Would you stop to look at it in the street?</p><details><summary>Useful phrases</summary><p>First I see… · Then I see… · I’d stop because… · I wouldn’t stop because…</p></details></div>
+    <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">B1</span><span class="chip">Vocabulary</span><span class="chip">Speaking</span><span class="chip">90 minutes</span></div>
+  </div>
+  <figure class="heropic"><img src="../images/pd-montreux-1970.jpg" alt="Montreux Jazz Festival poster: a face with a small orange cornet on its forehead and a big white speech bubble"><figcaption>Roberto Cabra, Montreux Jazz Festival, 1970</figcaption></figure>
+  </div>
+  <div class="objs" style="--n:3"><h2>In this lesson</h2><p>By the end, you’ll be able to:</p><ul><li>name the main parts of a poster</li><li>say where things are on the page</li><li>compare two posters and say which you prefer, and why</li></ul></div>
+  </div>
+  <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#terms">Key words</a><a href="#collocations">Word partners</a><a href="#layout">Layout</a><a href="#bauhaus">Colour</a><a href="#jazz">Jazz posters</a><a href="#pronunciation">Pronunciation</a><a href="#speaking">Speaking</a><a href="#recap">Recap</a></nav>
+</div></header>
+
+<hr class="rule"><section class="band" id="warmup"><div class="wrap room">
+  <p class="tag">1 — Warm-up · 4 min · pairs</p>
+  <h2 class="ftitle">Posters around you</h2>
+  <p class="b">Finish the sentences. Then tell your partner. Short answers are fine.</p>
+<ul class="starts"><li>I often see posters in…</li><li>I like posters with… (big photos, bright colours, only a few words)</li><li>I don’t like posters with…</li></ul>
+</div></section>
+<hr class="rule"><section class="band" id="terms"><div class="wrap room">
+  <p class="tag">2 — Key words · 8 min · on your own, then in pairs</p>
+  <h2 class="ftitle">Six words for any poster</h2>
+  <p class="b"><b>1.</b> Read the word and guess what it means. Click the card to check.<br><b>2.</b> Say the example sentence aloud.</p>
+  <div class="cards c6" id="cards"></div>
+  <p class="b"><b>3.</b> Look at the poster at the top of the page again. Say two sentences with these words.</p>
+</div></section>
+<hr class="rule"><section class="band" id="collocations"><div class="wrap room">
+  <p class="tag">3 — Word partners · 7 min · pairs</p>
+  <h2 class="ftitle">What does a designer do?</h2>
+  <div class="lflow"><figure class="lfl lft"><img src="../images/pd-parr-jeu-de-paume.jpg" alt="Poster for Martin Parr: Global Warning, Jeu de Paume, 2026" width="800" height="1131"><figcaption>Poster for Martin Parr: Global Warning, Jeu de Paume, 2026</figcaption></figure><div class="match"><div class="mcol" id="leftCol"><p class="eyebrow">Verb</p></div><div class="mcol" id="rightCol"><p class="eyebrow">Partner</p></div></div>
+  <p class="coda">Learn them together, with the small words: draw the eye <b>to</b> something, play <b>with</b> something.</p></div>
+  <div class="dfoot"><p class="status" id="matchStatus">0 / 6 matched</p></div>
+  <p class="b">Now look at the Martin Parr poster. What did the designer do? Say two sentences: “The designer cropped…”, “The designer left…”</p>
+</div></section>
+<hr class="rule"><section class="band" id="layout"><div class="wrap room">
+  <p class="tag">4 — Layout · 19 min · pairs</p>
+  <h2 class="ftitle">Where are things on the page?</h2>
+  <p class="b"><b>Step 1 · Choose (8 minutes).</b> Look at the six small pages and finish each sentence. The pink marks are only there to help you.</p>
+  <div class="lay" id="lay"><div class="lc" data-i="0"><svg viewBox="0 0 160 120" role="img" aria-hidden="true"><rect x="30" y="4" width="100" height="112" fill="#faf9f6" stroke="#3b2a35"/><rect x="42" y="18" width="52" height="58" fill="#7162a9"/><rect x="72" y="50" width="46" height="50" fill="#5a5e2e" stroke="#faf9f6" stroke-width="2"/></svg><p class="sent">The two photos…</p><div class="lo"></div><p class="note"><b>overlap</b> (verb, noun): one thing partly covers another. “The photo <b>overlaps</b> the headline.”</p></div><div class="lc" data-i="1"><svg viewBox="0 0 160 120" role="img" aria-hidden="true"><rect x="30" y="4" width="100" height="112" fill="#faf9f6" stroke="#3b2a35"/><circle cx="80" cy="60" r="19" fill="#7162a9"/><rect x="40" y="16" width="80" height="3" fill="#b9b2bd"/><rect x="40" y="24" width="80" height="3" fill="#b9b2bd"/><rect x="40" y="32" width="80" height="3" fill="#b9b2bd"/><rect x="40" y="42" width="20" height="3" fill="#b9b2bd"/><rect x="100" y="42" width="20" height="3" fill="#b9b2bd"/><rect x="40" y="50" width="16" height="3" fill="#b9b2bd"/><rect x="104" y="50" width="16" height="3" fill="#b9b2bd"/><rect x="40" y="58" width="15" height="3" fill="#b9b2bd"/><rect x="105" y="58" width="15" height="3" fill="#b9b2bd"/><rect x="40" y="66" width="16" height="3" fill="#b9b2bd"/><rect x="104" y="66" width="16" height="3" fill="#b9b2bd"/><rect x="40" y="74" width="20" height="3" fill="#b9b2bd"/><rect x="100" y="74" width="20" height="3" fill="#b9b2bd"/><rect x="40" y="86" width="80" height="3" fill="#b9b2bd"/><rect x="40" y="94" width="80" height="3" fill="#b9b2bd"/><rect x="40" y="102" width="80" height="3" fill="#b9b2bd"/></svg><p class="sent">The text…</p><div class="lo"></div><p class="note"><b>wrap around</b>: go round the edges of something without covering it. “The text <b>wraps around</b> the photo.”</p></div><div class="lc" data-i="2"><svg viewBox="0 0 160 120" role="img" aria-hidden="true"><rect x="30" y="4" width="100" height="112" fill="#faf9f6" stroke="#3b2a35"/><rect x="38" y="12" width="84" height="96" fill="#7162a9"/><rect x="84" y="72" width="30" height="28" fill="#5a5e2e" stroke="#faf9f6" stroke-width="2"/></svg><p class="sent">The small photo is…</p><div class="lo"></div><p class="note"><b>inset</b> (adjective, noun): a small picture placed inside a bigger one, or inside the text. “The map is <b>inset in</b> the photo.”</p></div><div class="lc" data-i="3"><svg viewBox="0 0 160 120" role="img" aria-hidden="true"><rect x="30" y="4" width="100" height="112" fill="#faf9f6" stroke="#3b2a35"/><rect x="44" y="14" width="40" height="30" fill="#7162a9"/><rect x="44" y="54" width="66" height="3" fill="#b9b2bd"/><rect x="44" y="62" width="50" height="3" fill="#b9b2bd"/><rect x="44" y="70" width="60" height="3" fill="#b9b2bd"/><rect x="44" y="82" width="26" height="22" fill="#5a5e2e"/><path d="M44 8V112" stroke="#c8175d" stroke-width="1.5" stroke-dasharray="4 3"/></svg><p class="sent">Everything is…</p><div class="lo"></div><p class="note"><b>align</b>: put things on the same line. “The caption is <b>aligned with</b> the photo.” The opposite: “It’s slightly <b>out of line</b>.”</p></div><div class="lc" data-i="4"><svg viewBox="0 0 160 120" role="img" aria-hidden="true"><rect x="30" y="4" width="100" height="112" fill="#faf9f6" stroke="#3b2a35"/><rect x="30" y="4" width="100" height="66" fill="#7162a9"/><rect x="22" y="-4" width="116" height="74" fill="none" stroke="#c8175d" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="42" y="82" width="76" height="3" fill="#b9b2bd"/><rect x="42" y="90" width="76" height="3" fill="#b9b2bd"/><rect x="42" y="98" width="76" height="3" fill="#b9b2bd"/></svg><p class="sent">The image…</p><div class="lo"></div><p class="note"><b>bleed</b> (verb, noun): run past the edge of the paper, so there is no border. “The photo <b>bleeds off</b> the top.”</p></div><div class="lc" data-i="5"><svg viewBox="0 0 160 120" role="img" aria-hidden="true"><rect x="30" y="4" width="100" height="112" fill="#faf9f6" stroke="#3b2a35"/><rect x="30.5" y="4.5" width="30" height="111" fill="#c8175d" opacity=".28"/><rect x="68" y="16" width="52" height="34" fill="#7162a9"/><rect x="68" y="60" width="52" height="3" fill="#b9b2bd"/><rect x="68" y="68" width="52" height="3" fill="#b9b2bd"/><rect x="68" y="76" width="52" height="3" fill="#b9b2bd"/><rect x="68" y="84" width="52" height="3" fill="#b9b2bd"/><rect x="68" y="92" width="52" height="3" fill="#b9b2bd"/><rect x="68" y="100" width="52" height="3" fill="#b9b2bd"/></svg><p class="sent">There is a wide…</p><div class="lo"></div><p class="note"><b>margin</b>: the empty strip between the content and the edge. “<b>Leave</b> a wider <b>margin</b> at the bottom.”</p></div></div>
+  <div class="dfoot"><p class="status" id="layS">0 / 6</p></div>
+  <div class="lflow"><figure class="lfl"><img src="../images/pd-kruger-remember-me.jpg" alt="Poster “Remember Me”: a close-up of an eye in a red frame, on a photo of skin, with white type on red below it" width="1017" height="1474"><figcaption>Barbara Kruger, “Remember Me”</figcaption></figure>
+  <p class="b"><b>Step 2 · A real poster (5 minutes).</b> Complete the sentences. Then cover them and describe the poster to your partner.</p>
+  <p class="bank"><span>aligned with</span><span>border</span><span>focal point</span><span>inset</span></p>
+  <ol class="lq"><li>The small photo of the eye is … in the big photo.</li><li>The big photo doesn’t bleed off the page. There’s a red … all the way round.</li><li>The words are … the middle of the eye.</li><li>The eye is the … You see it first.</li></ol>
+  <details class="la"><summary>Check your answers</summary><p>1. inset · 2. border · 3. aligned with · 4. focal point</p></details>
+  <p class="b"><b>Step 3 · Draw what I say (6 minutes).</b> Student A imagines a poster and describes it. Student B draws it. Then change roles.</p>
+  <ul class="starts"><li>There’s a big… at the top / in the middle / at the bottom.</li><li>The title is aligned with…</li><li>The photo bleeds off…</li><li>There’s a lot of / not much negative space.</li></ul></div>
+</div></section>
+<hr class="rule"><section class="band" id="bauhaus"><div class="wrap room">
+  <p class="tag">5 — Colour · 10 min · pairs</p>
+  <h2 class="ftitle">What does colour change?</h2>
+  <div class="bh"><div class="bhp"><figure><img src="../images/pd-bauhaus-portrait.jpg" alt="Bauhaus poster with a close-up portrait of a man, in black and white" width="760" height="1225"><figcaption>A · In black and white</figcaption></figure><figure><img src="../images/pd-bauhaus-portrait-colour.jpg" alt="The same poster in colour: the title is printed in yellow, orange, black and blue" width="760" height="1225"><figcaption>B · In colour</figcaption></figure></div>
+  <div class="bht"><p class="b"><b>Step 1 · Look (1 minute).</b> It’s the same poster. What do you see first in A? And in B?</p>
+  <p class="eyebrow">Words you need</p>
+  <dl class="bhv"><div><dt>in colour / in black and white</dt><dd>not “on” or “with”</dd></div><div><dt>vivid</dt><dd>bright and strong (for colours)</dd></div><div><dt>shades of grey</dt><dd>light grey, dark grey…</dd></div><div><dt>stand out</dt><dd>be easy to notice</dd></div></dl>
+  <p class="b"><b>The same:</b> Both versions…<br><b>Different:</b> A is…, while B is…</p></div></div>
+  <p class="b" style="margin-top:30px"><b>Step 2 · Finish the sentences (4 minutes).</b></p>
+  <div class="lay" id="bhq"><div class="lc" data-i="0"><p class="sent">In the colour version, the title … more.</p><div class="lo"></div><p class="note"><b>stand out</b>: be easy to notice.</p></div><div class="lc" data-i="1"><p class="sent">In A, the letters are different … of grey.</p><div class="lo"></div><p class="note"><b>shades of</b> grey: light grey, dark grey, and everything in between.</p></div><div class="lc" data-i="2"><p class="sent">Poster A is … black and white.</p><div class="lo"></div><p class="note">We say <b>in</b> black and white, <b>in</b> colour.</p></div><div class="lc" data-i="3"><p class="sent">… versions use the same photo.</p><div class="lo"></div><p class="note"><b>both</b> + plural: two things, the same idea.</p></div><div class="lc" data-i="4"><p class="sent">A looks dark and serious, … B looks more fun.</p><div class="lo"></div><p class="note"><b>while</b> shows a difference. You can also say <b>but</b>.</p></div><div class="lc" data-i="5"><p class="sent">B is … than A.</p><div class="lo"></div><p class="note"><b>more</b> + adjective + <b>than</b>. Vivid colours are bright and strong.</p></div></div>
+  <div class="dfoot"><p class="status" id="bhS">0 / 6</p></div>
+  <p class="b" style="margin-top:24px"><b>Step 3 · Choose one (5 minutes).</b> You can print only one version. Which one? Write two sentences first, then tell your partner.</p>
+  <ul class="starts"><li>I’d choose… because the title / the face stands out more.</li><li>A looks…, while B looks…</li><li>I agree. / I’m not sure. I think…</li></ul>
+</div></section>
+<hr class="rule"><section class="band" id="jazz"><div class="wrap room">
+  <p class="tag">6 — Jazz posters · 17 min · pairs</p>
+  <h2 class="ftitle">What does jazz look like?</h2>
+  <p class="b"><b>Step 1 · Guess, then look (3 minutes).</b> All six posters are for jazz festivals. Before you turn a card over, guess: “I think it’ll be…”, “Maybe there’s a…” Then click it.</p>
+  <div class="jg"><figure class="jf"><button type="button" class="jz" aria-pressed="false" aria-label="Turn over poster A: Paris, 1984"><span class="ji"><span class="jfr"><span class="jl">A</span><span class="jp1">Paris</span><span class="jp1">1984</span></span><img src="../images/pd-jazz-paris-1984.jpg" alt="Red and blue poster; the word Jazz is painted in black ink on a white square in the middle" width="625" height="882"></span></button><figcaption><span><b>A</b> · Pierre Alechinsky</span><button type="button" class="jbig" aria-label="Enlarge poster A">Bigger</button></figcaption></figure><figure class="jf"><button type="button" class="jz" aria-pressed="false" aria-label="Turn over poster B: Willisau, 2014"><span class="ji"><span class="jfr"><span class="jl">B</span><span class="jp1">Willisau</span><span class="jp1">2014</span></span><img src="../images/pd-jazz-willisau-2014.jpg" alt="Thin red letters tangled with striped lines over blue, black and red shapes" width="620" height="886"></span></button><figcaption><span><b>B</b> · Annik Troxler</span><button type="button" class="jbig" aria-label="Enlarge poster B">Bigger</button></figcaption></figure><figure class="jf"><button type="button" class="jz" aria-pressed="false" aria-label="Turn over poster C: Jazzdor, Berlin, 2018"><span class="ji"><span class="jfr"><span class="jl">C</span><span class="jp1">Jazzdor, Berlin</span><span class="jp1">2018</span></span><img src="../images/pd-jazz-jazzdor-2018.jpg" alt="Red text repeated in rows, partly covered by blue circles" width="624" height="884"></span></button><figcaption><span><b>C</b> · Jazzdor, Berlin, 2018</span><button type="button" class="jbig" aria-label="Enlarge poster C">Bigger</button></figcaption></figure><figure class="jf"><button type="button" class="jz" aria-pressed="false" aria-label="Turn over poster D: Jazz Jamboree, Warsaw, 1969"><span class="ji"><span class="jfr"><span class="jl">D</span><span class="jp1">Jazz Jamboree, Warsaw</span><span class="jp1">1969</span></span><img src="../images/pd-jazz-jamboree-1969.jpg" alt="A trumpet made of coloured dots on a black background" width="900" height="1299"></span></button><figcaption><span><b>D</b> · Bronisław Zelek</span><button type="button" class="jbig" aria-label="Enlarge poster D">Bigger</button></figcaption></figure><figure class="jf"><button type="button" class="jz" aria-pressed="false" aria-label="Turn over poster E: Montreux, 2018"><span class="ji"><span class="jfr"><span class="jl">E</span><span class="jp1">Montreux</span><span class="jp1">2018</span></span><img src="../images/pd-jazz-montreux-2018.jpg" alt="White tangled tape and cassettes on dark blue" width="622" height="884"></span></button><figcaption><span><b>E</b> · Christian Marclay</span><button type="button" class="jbig" aria-label="Enlarge poster E">Bigger</button></figcaption></figure><figure class="jf"><button type="button" class="jz" aria-pressed="false" aria-label="Turn over poster F: Detroit, 2015"><span class="ji"><span class="jfr"><span class="jl">F</span><span class="jp1">Detroit</span><span class="jp1">2015</span></span><img src="../images/pd-jazz-detroit-2015.jpg" alt="Cut-out photos of musicians in blue and red on a cream background" width="838" height="1216"></span></button><figcaption><span><b>F</b> · Detroit, 2015</span><button type="button" class="jbig" aria-label="Enlarge poster F">Bigger</button></figcaption></figure></div>
+  <p class="eyebrow">Words you need</p>
+  <dl class="bhv jv"><div><dt>a brushstroke</dt><dd>the mark a brush leaves</dd></div><div><dt>tangled</dt><dd>twisted together, like old headphones</dd></div><div><dt>repeated</dt><dd>used again and again</dd></div><div><dt>a dot</dt><dd>a small round mark</dd></div><div><dt>remind me of</dt><dd>make me think of</dd></div><div><dt>a collage</dt><dd>a picture made of cut-out pieces</dd></div></dl>
+  <p class="b" style="margin-top:30px"><b>Step 2 · Which poster is it? (5 minutes)</b> Read and choose the letter. Turn the cards over again if you need to.</p>
+  <div class="lay" id="jq"><div class="lc" data-i="0"><p class="sent">The title looks like a few quick <b>brushstrokes</b>. The ink has splashed.</p><div class="lo row"></div><p class="note">The black title on white is the <b>focal point</b>.</p></div><div class="lc" data-i="1"><p class="sent">The letters and the lines are <b>tangled</b>, so it’s hard to read the title.</p><div class="lo row"></div><p class="note">There are only three colours, plus white.</p></div><div class="lc" data-i="2"><p class="sent">The same words are <b>repeated</b> again and again, and blue circles cover some of them.</p><div class="lo row"></div><p class="note">The circles <b>overlap</b> the text.</p></div><div class="lc" data-i="3"><p class="sent">Hundreds of coloured <b>dots</b> make one picture: a trumpet.</p><div class="lo row"></div><p class="note">The black background helps the dots <b>stand out</b>.</p></div><div class="lc" data-i="4"><p class="sent">There are old cassettes everywhere. It <b>reminds me of</b> music from another time.</p><div class="lo row"></div><p class="note"><b>remind</b> somebody <b>of</b> something: “It reminds <b>me of</b> my childhood.”</p></div><div class="lc" data-i="5"><p class="sent">It’s a <b>collage</b>: the musicians look cut out of photos.</p><div class="lo row"></div><p class="note">There’s a lot of <b>negative space</b> around the pictures.</p></div></div>
+  <div class="dfoot"><p class="status" id="jS">0 / 6</p></div>
+  <p class="b" style="margin-top:24px"><b>Step 3 · Compare (6 minutes).</b> Choose one pair: <b>A and C</b>, <b>B and E</b> or <b>D and F</b>. Turn over only those two. Write three sentences, then read them to your partner.</p>
+  <ul class="starts"><li>Both posters have… / use…</li><li>One is…, while the other is…</li><li>… reminds me of…, but … doesn’t.</li></ul>
+  <details class="la"><summary>See an example</summary><p>Both posters use red and blue. A looks quick and free, while C looks very organised. A reminds me of a painting, but C doesn’t.</p></details>
+  <p class="b"><b>Step 4 · Vote (3 minutes).</b> Which poster is the best for a jazz festival? Give one reason: “I’d choose… because…” Count the votes.</p>
+  <p class="b">Just for fun: <a href="https://graphicdesignarchives.org/category/poster/" target="_blank" rel="noopener">more posters in the West Michigan Graphic Design Archives ↗</a></p>
+  <dialog id="jd"><form method="dialog"><button class="jc">Close</button></form><img alt=""></dialog>
+</div></section>
+<hr class="rule"><section class="band" id="pronunciation"><div class="wrap room">
+  <p class="tag">7 — Pronunciation break · 6 min · whole class</p>
+  <h2 class="ftitle">Say it like a designer</h2>
+  <p class="b"><b>1.</b> Say each word aloud. Which part is the strongest?</p>
+  <div class="lay" id="pq"><div class="lc" data-i="0"><p class="sent">hierarchy</p><div class="lo"></div><p class="note">Four syllables, and the first one is the strongest.</p></div><div class="lc" data-i="1"><p class="sent">negative</p><div class="lo"></div><p class="note"><b>NEG</b>ative space.</p></div><div class="lc" data-i="2"><p class="sent">repeated</p><div class="lo"></div><p class="note">After <b>t</b>, the <b>-ed</b> ending is a full syllable.</p></div><div class="lc" data-i="3"><p class="sent">aligned</p><div class="lo"></div><p class="note">The <b>g</b> is silent.</p></div><div class="lc" data-i="4"><p class="sent">designer</p><div class="lo"></div><p class="note">The <b>g</b> is silent here too, and the <b>s</b> sounds like <b>z</b>.</p></div><div class="lc" data-i="5"><p class="sent">vivid</p><div class="lo"></div><p class="note">Two short sounds: <b>VIV</b>-id.</p></div></div>
+  <div class="dfoot"><p class="status" id="pqS">0 / 6</p></div>
+  <p class="b"><b>2.</b> Now say a sentence with each word. Clap on the strongest part.</p>
+</div></section>
+<hr class="rule"><section class="band" id="speaking"><div class="wrap room">
+  <p class="tag">8 — Speaking · 10 min · pairs</p>
+  <h2 class="ftitle">Thirty seconds about a poster</h2>
+  <p class="b">Choose any poster from this lesson.<br><b>First:</b> write a few words for each step (3 minutes). <b>Then:</b> talk for thirty seconds with your notes. <b>Last:</b> do it again without them. The second time is always easier.</p>
+  <div class="critic"><ul class="moves"><li><span class="mn">1</span><div><p class="mv"><b>Start with what you see.</b></p><p class="mq">“The first thing I see is…”</p></div></li><li><span class="mn">2</span><div><p class="mv"><b>Say where things are.</b></p><p class="mq">“The title is… / There’s a photo…”</p></div></li><li><span class="mn">3</span><div><p class="mv"><b>Say what you like.</b></p><p class="mq">“I like the way the designer…”</p></div></li><li><span class="mn">4</span><div><p class="mv"><b>Say what it reminds you of, or what you’d change.</b></p><p class="mq">“It reminds me of… / I’d make the title…”</p></div></li></ul>
+  <div class="timerbox"><p class="eyebrow">Timer</p><p class="clock" id="clock">30</p><div class="tbtns"><button class="btn solid" id="tStart">Start</button><button class="btn" id="tReset">Reset</button></div><p>Stuck? Say “How do you say…?” or “It’s a kind of…”, and keep going.</p></div></div>
+  <details class="la"><summary>See an example</summary><p>“The first thing I see is the eye. It’s the focal point. There’s a small photo inset in a big photo, and the words are under it. I like the way the designer uses red, because it stands out. It reminds me of a film poster. I’d make the words a bit bigger.”</p></details>
+</div></section>
+<hr class="rule"><section class="band" id="recap"><div class="wrap room">
+  <p class="tag">Recap and homework · 5 min</p>
+  <h2 class="ftitle">Your poster words</h2>
+  <table><thead><tr><th style="width:18%">Group</th><th style="width:46%">Words</th><th style="width:36%">In a sentence</th></tr></thead><tbody><tr><td class="k">Key words</td><td class="v">focal point · negative space · hierarchy · grid · crop · scale</td><td class="e">“The eye is the focal point.”</td></tr><tr><td class="k">Layout</td><td class="v">overlap · wrap around · inset in · aligned with · bleed off · margin · border</td><td class="e">“The title is aligned with the photo.”</td></tr><tr><td class="k">Colour</td><td class="v">in colour · in black and white · vivid · shades of grey · stand out</td><td class="e">“The title stands out.”</td></tr><tr><td class="k">Style</td><td class="v">brushstroke · tangled · repeated · dots · collage · remind me of</td><td class="e">“It reminds me of the 1980s.”</td></tr><tr><td class="k">Comparing</td><td class="v">both · while · but · more … than</td><td class="e">“A is dark, while B is vivid.”</td></tr><tr><td class="k">Your opinion</td><td class="v">I’d choose… because… · I like the way…</td><td class="e">“I’d choose A because it’s simple.”</td></tr></tbody></table>
+  <p class="teach"><b>Homework.</b> Take a photo of a poster you see this week. Write five sentences about it with at least five words from the table. Bring it to the next lesson and talk about it for thirty seconds.</p>
+</div></section>
+
+
+
+<script>
+
+(function(){
+  var stats = {ok:0, done:0};
+  function paint(){
+    var el = document.getElementById('recapScore');
+    if (el) el.textContent = 'Running score ' + stats.ok + ' / ' + stats.done;
+  }
+  function norm(s){
+    return s.toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/[.,!?;:]/g,'').replace(/\s+/g,' ').trim();
+  }
+  function setStatus(id, ok, total){
+    var el = document.getElementById('s' + id);
+    if (el) el.textContent = ok + ' / ' + total;
+  }
+
+  /* ================= FRAME 4 · flashcards ================= */
+  (function(){
+    var cards = [["focal point", "the place you look at first", "“The red circle is the focal point.”"], ["negative space", "the empty part of the page", "“There’s a lot of negative space around the title.”"], ["hierarchy", "the order: what you see first, second, third", "“The hierarchy is clear: first the title, then the date.”"], ["grid", "invisible lines that help you put things in order", "“The photos follow a grid.”"], ["crop", "cut off part of a picture", "“The photo is cropped, so you see only half of her face.”"], ["scale", "how big or small things are next to each other", "“The designer plays with scale: the shoe is bigger than the house.”"]];
+    var host = document.getElementById('cards');
+    cards.forEach(function(c, i){
+      var b = document.createElement('button');
+      b.className = 'flip';
+      b.innerHTML = '<span class="flip-in">' +
+        '<span class="flip-f"><span class="fnum">' + (i+1 < 10 ? '0' : '') + (i+1) + '</span><span class="fterm">' + c[0] + '</span></span>' +
+        '<span class="flip-b"><span class="fnum">' + (i+1 < 10 ? '0' : '') + (i+1) + '</span>' +
+        '<span class="fdef">' + c[1] + '</span><span class="fex">' + c[2] + '</span></span>' +
+        '</span>';
+      b.addEventListener('click', function(){ b.classList.toggle('on'); });
+      host.appendChild(b);
+    });
+  })();
+
+  /* ================= FRAME 7 · matcher ================= */
+  (function(){
+    var pairs = [["to draw the eye", "to the title"], ["to leave", "a lot of negative space"], ["to create", "a clear hierarchy"], ["to crop", "the photo"], ["to follow", "a grid"], ["to play", "with scale"]];
+    var left = document.getElementById('leftCol'), right = document.getElementById('rightCol');
+    pairs.forEach(function(p){
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.textContent = p[0];
+      b.dataset.pair = p[0];
+      left.appendChild(b);
+    });
+    var shuffled = pairs.slice().sort(function(a,b){ return (a[1].length % 3) - (b[1].length % 3); });
+    shuffled.forEach(function(p){
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.textContent = p[1];
+      b.dataset.pair = p[0];
+      right.appendChild(b);
+    });
+
+    var sel = null, matched = 0;
+    Array.prototype.forEach.call(document.querySelectorAll('#leftCol .tile, #rightCol .tile'), function(t){
+      t.addEventListener('click', function(){
+        if (t.dataset.done === '1') return;
+        if (!sel){ sel = t; t.classList.add('sel'); return; }
+        if (sel === t){
+          t.classList.remove('sel'); sel = null; return;
+        }
+        if (sel.parentNode === t.parentNode){
+          sel.classList.remove('sel'); sel = t;
+          t.style.borderColor = 'var(--accent)'; t.style.color = 'var(--accent)'; return;
+        }
+        if (sel.dataset.pair === t.dataset.pair){
+          [sel, t].forEach(function(x){
+            x.dataset.done = '1';
+            x.classList.add('done'); x.classList.remove('sel'); x.textContent = x.textContent + ' ✓';
+          });
+          matched++;
+          document.getElementById('matchStatus').textContent = matched + ' / 6 matched';
+          if (matched === 6){
+            document.getElementById('matchStatus').textContent = '6 / 6: all matched';
+             paint();
+          }
+          sel = null;
+        } else {
+          var a = sel;
+          [a, t].forEach(function(x){ x.classList.add('bad'); });
+          setTimeout(function(){
+            [a, t].forEach(function(x){ x.classList.remove('bad','sel'); });
+          }, 320);
+          sel = null;
+        }
+      });
+    });
+  })();
+
+  /* ================= TIMER ================= */
+  (function(){
+    var clock = document.getElementById('clock');
+    var start = document.getElementById('tStart');
+    var reset = document.getElementById('tReset');
+    var left = 30, timer = null;
+    function render(){
+      clock.textContent = left < 10 ? '0' + left : left;
+      clock.className = 'clock' + (timer ? ' run' : '') + (left === 0 ? ' done' : '');
+    }
+    function stop(){
+      clearInterval(timer); timer = null;
+      start.textContent = 'Start';
+      render();
+    }
+    start.addEventListener('click', function(){
+      if (timer){ stop(); return; }
+      if (left === 0) left = 30;
+      start.textContent = 'Pause';
+      timer = setInterval(function(){
+        left--;
+        if (left <= 0){ left = 0; stop(); }
+        render();
+      }, 1000);
+      render();
+    });
+    reset.addEventListener('click', function(){ stop(); left = 30; render(); });
+    render();
+  })();
+
+  /* ================= PRODUCTION ================= */
+  var pb = document.getElementById('prodBox');
+  if (pb){
+    var wcEl = document.getElementById('wc');
+    pb.addEventListener('input', function(){
+      var w = pb.value.trim().split(/\s+/).filter(function(x){ return x.length; }).length;
+      wcEl.textContent = w + ' words · target 140–180';
+      wcEl.classList.toggle('ok', w >= 140 && w <= 180);
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.check'), function(c){
+    c.addEventListener('click', function(){ c.classList.toggle('ticked'); });
+  });
+  var mb = document.getElementById('modelBtn');
+  if (mb){
+    mb.addEventListener('click', function(){
+      var p = document.getElementById('modelText');
+      p.classList.toggle('show');
+      mb.textContent = p.classList.contains('show') ? 'Hide model answer' : 'Model answer';
+    });
+  }
+
+    paint();
+})();
+
+</script>
+<script id="layout-quiz">(()=>{const quiz=(id,st,O,L)=>{let ok=0;document.querySelectorAll('#'+id+' .lc').forEach(c=>{const o=O[c.dataset.i],box=c.querySelector('.lo');
+(L?'ABCDEF'.split('').map(t=>[0,t]):o.map(t=>[Math.random(),t]).sort((a,b)=>a[0]-b[0])).forEach(([,t])=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.dataset.ok=t===o[0]?1:0;box.append(b)});
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;box.querySelectorAll('button').forEach(x=>{x.disabled=true;if(x.dataset.ok==='1')x.classList.add('ok')});if(b.dataset.ok==='1')ok++;else b.classList.add('no');c.querySelector('.note').classList.add('show');document.getElementById(st).textContent=ok+' / 6'})})};
+quiz('pq','pqS',[["HI-er-ar-chy", "hi-er-AR-chy", "hi-ER-ar-chy"], ["NEG-a-tive", "neg-A-tive", "neg-a-TIVE"], ["re-PEAT-ed", "RE-peat-ed", "re-peat-ED"], ["a-LINED", "a-LIG-ned", "AL-ig-ned"], ["de-SIGN-er", "DE-sign-er", "de-sig-NER"], ["VIV-id", "viv-ID", "VI-vide"]]);quiz('lay','layS',[["overlap", "are aligned", "bleed"], ["wraps around the photo", "overlaps the photo", "bleeds off the page"], ["inset in the big one", "aligned with the big one", "next to the big one"], ["aligned on the left", "wrapped on the left", "inset on the left"], ["bleeds off the page", "has a wide margin", "wraps around the text"], ["margin on the left", "overlap on the left", "bleed on the left"]]);quiz('bhq','bhS',[["stands out", "bleeds", "crops"], ["shades", "grids", "margins"], ["in", "on", "with"], ["Both", "Every", "Each"], ["while", "because", "so"], ["more vivid", "the most vivid", "vivid"]]);quiz('jq','jS',[["A"], ["B"], ["C"], ["D"], ["E"], ["F"]],1);const d=document.getElementById('jd');document.querySelectorAll('.jf').forEach(f=>{const b=f.querySelector('.jz');b.onclick=()=>b.setAttribute('aria-pressed',f.classList.toggle('on'));f.querySelector('.jbig').onclick=()=>{const i=f.querySelector('img'),t=d.querySelector('img');t.src=i.src;t.alt=i.alt;d.showModal()}});d.onclick=e=>{if(e.target===d)d.close()}})()</script>
+</body>
+</html>
