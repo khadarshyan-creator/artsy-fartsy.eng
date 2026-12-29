@@ -260,19 +260,19 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 </style>
 <style id="lesson-open">/* Computer: one width and one text scale for the whole lesson */
 @media(min-width:1001px){
-:root{--v:min(calc(100vw/1440),calc(100svh/800),2px);--w:min(calc(100vw - var(--v)*80),calc(var(--v)*1560))}
-.hero{box-sizing:border-box;min-height:100svh;padding:calc(var(--v)*20) 0 calc(var(--v)*22)!important;display:flex;flex-direction:column;justify-content:center}
+:root{--v:min(1px,calc(92vw/1210));--w:min(1210px,92vw);--z:1.25}
+.hero{box-sizing:border-box;padding:20px 0 28px!important}
 .hero>.wrap{width:var(--w);max-width:none!important;margin:0 auto}
 .band{padding-left:0!important;padding-right:0!important}
 :not(.hero)>.wrap:not(.wrap .wrap){zoom:var(--z,1.15);width:calc(var(--w)/var(--z,1.15));max-width:none!important;margin-left:auto;margin-right:auto}
-.band .ftitle{font-size:54px!important}
+.band .ftitle{font-size:46px!important}
 .band .grid2:not(.stack){grid-template-columns:repeat(2,minmax(0,1fr))}
 .band .reg{grid-template-columns:repeat(2,minmax(0,1fr))}
 .band .cards{grid-template-columns:repeat(5,minmax(0,1fr))}
 .hero .back{margin:0 0 calc(var(--v)*14);font-size:max(16px,calc(var(--v)*20))}
 .hero .label.onecard{padding:calc(var(--v)*38) calc(var(--v)*42)}
 .hero .herorow{grid-template-columns:minmax(0,1fr) auto;gap:calc(var(--v)*48)}
-.hero .label .herotext .who,.hero .label.onecard .herotext .who{font-size:calc(var(--v)*80);line-height:1}
+.hero .label .herotext .who,.hero .label.onecard .herotext .who{font-size:calc(var(--v)*76);line-height:1}
 .hero .label .herotext .what{font-size:max(18px,calc(var(--v)*25))}
 .hero .label hr{margin:calc(var(--v)*18) 0;width:100%}
 .hero .herotext .bodytxt{font-size:max(17px,calc(var(--v)*23));line-height:1.5;padding-left:calc(var(--v)*18)}
@@ -285,14 +285,13 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 .hero .herotext .chips{padding-top:calc(var(--v)*22);margin-top:auto;gap:calc(var(--v)*9)}
 .hero .herotext .chip{font-size:max(15px,calc(var(--v)*20));padding:calc(var(--v)*5) calc(var(--v)*15)}
 .hero .heropic{width:min-content}
-.hero .heropic img{width:calc(var(--v)*640);height:auto;max-width:none}
+.hero .heropic img{width:calc(var(--v)*540);height:auto;max-width:none}
 .hero .heropic figcaption{font-size:max(14px,calc(var(--v)*18));line-height:1.4;margin-top:calc(var(--v)*8)}
 .hero .objs h2{font-size:calc(var(--v)*44)}
-.hero .objs>p,.hero .objs li{font-size:max(17px,calc(var(--v)*22))}
+.hero .objs>p,.hero .objs li{font-size:max(17px,calc(var(--v)*24))}
 .hero .toc{margin-top:calc(var(--v)*20);font-size:max(16px,calc(var(--v)*20));gap:6px calc(var(--v)*18)}
 }
 </style>
-<script id="lesson-scale">(()=>{const f=()=>document.documentElement.style.setProperty('--z',Math.max(1,1.15*Math.min(innerWidth/1440,innerHeight/800,2)).toFixed(3));f();addEventListener('resize',f)})()</script>
 <header class="band hero"><div class="wrap">
   <p class="back"><a href="../#s-lessons">&larr; Lesson Library</a> &nbsp;·&nbsp; <a href="who-pays-for-art.html">Nan Goldin series: Who pays for art (reading)</a></p>
   <div class="label onecard">

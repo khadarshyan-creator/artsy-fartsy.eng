@@ -429,9 +429,9 @@ html[lang=ru] .contact .ctop h2{font-family:'Bebas Neue',sans-serif!important;fo
 </style>
 <style id="herofit">/* Computer home page: the whole first screen fits the window */
 @media(min-width:1001px){
-body:has(.hword){--u:min(calc(100vw/1440),calc(100svh/800),1.65px)}
+body:has(.hword){--u:min(1px,calc(92vw/1210),calc(100svh/800))}
 body:has(.hword) .w{max-width:none;width:calc(var(--u)*1210);padding-left:0;padding-right:0;box-sizing:border-box}
-.hero:has(.hword){display:grid;grid-template-columns:calc(var(--u)*490) calc(var(--u)*720);grid-template-rows:calc(var(--u)*124) calc(var(--u)*112) auto;align-content:center;position:relative;min-height:calc(100svh - 92px);padding:0 0 calc(var(--u)*24)!important;box-sizing:border-box}
+.hero:has(.hword){display:grid;grid-template-columns:calc(var(--u)*490) calc(var(--u)*720);grid-template-rows:calc(var(--u)*124) calc(var(--u)*112) auto;align-content:start;position:relative;min-height:calc(100svh - 92px);padding:0 0 calc(var(--u)*24)!important;box-sizing:border-box}
 .hero:has(.hword) .hgrid,.hero h1.hword{display:contents}
 .hero .hword .hw{grid-column:1/3;grid-row:1;font-size:calc(var(--u)*148);line-height:.95;white-space:nowrap;align-self:start}
 .hero h1.hword img{grid-column:2;grid-row:1/4;align-self:start;justify-self:end;position:relative;z-index:2;width:calc(var(--u)*500);max-width:none;height:auto;margin:calc(var(--u)*8) calc(var(--u)*-22) 0 0;top:auto;right:auto;left:auto;transform:none}
@@ -447,6 +447,13 @@ html[lang] .hero:has(.hword) .happly .cta{margin:0;font-size:max(19px,calc(var(-
 html[lang=ru] .hero:has(.hword) .happly .cta{font-size:max(17px,calc(var(--u)*22));padding:calc(var(--u)*27) calc(var(--u)*28)}
 }
 @media(max-width:1000px){.hl p.goal,.hl p.gloss{display:none}}
+/* Computer: every page has the same width */
+@media(min-width:1001px){
+body .w{max-width:none!important;width:min(1210px,92vw)!important;padding-left:0!important;padding-right:0!important;box-sizing:border-box}
+html[lang] header .nav a.ab-btn{font-size:24px}
+}
+/* tall monitors: the next section follows normally */
+@media(min-width:1001px) and (min-height:1050px){.hero:has(.hword){min-height:0;padding-bottom:0!important}}
 /* Phones and tablets: the next section starts only after the first screen, even behind a see-through browser bar */
 @media(max-width:1000px) and (orientation:portrait){
 .hero:has(.hword){min-height:calc(100vh - 92px);min-height:calc(100lvh - 92px);box-sizing:border-box;align-content:start;padding-bottom:110px!important}
@@ -463,9 +470,9 @@ html[lang] .hero:has(.hword) .hl p{margin:clamp(18px,5.4vw,30px) 0 0;max-width:2
 }
 /* Computer: bigger About Daria button, same header height */
 @media(min-width:1001px){
-html[lang] header .nav a.ab-btn{font-size:clamp(22px,1.75vw,30px);font-weight:600;padding:18px 28px;margin:-9px 0}
+html[lang] header .nav a.ab-btn{font-size:24px;font-weight:600;padding:18px 28px;margin:-9px 0}
 }
-@media(min-width:1600px){html[lang] header .nav a.ab-btn{margin:-12px 0}}
+
 /* Russian site: text that is in English keeps the English fonts */
 html[lang=ru] main [lang=en]{font-family:'Outfit','Golos Text',system-ui,sans-serif!important}
 html[lang=ru] body main:not(#x) :is(h1,h2,h3,.t,.ft)[lang=en]{font-family:'Bebas Neue','Oswald','Arial Narrow',Impact,sans-serif!important;line-height:1.14!important}
