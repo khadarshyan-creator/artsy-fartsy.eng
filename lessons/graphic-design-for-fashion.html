@@ -236,29 +236,41 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 @media(max-width:1250px){.herotext .bodytxt{font-size:19px}.herotext .what{font-size:21px}.herotext .chip{font-size:16px;padding:4px 11px}.hero .objs ul{gap:18px 20px}.hero .objs li{font-size:18px}}
 @media(max-width:900px){.herorow{grid-template-columns:minmax(0,1fr);gap:0}.herotext{display:contents}.heropic{max-width:440px;margin-top:22px}.openq,hr+.openq{order:1;margin-top:22px}.herotext .chips{order:2;margin-top:0}.hero .objs ul{grid-template-columns:minmax(0,1fr);gap:0}.hero .objs li{border-top:1px solid var(--line);padding:12px 0}}
 </style>
-<style id="lesson-open">/* Computer: the lesson opening fills the whole screen */
+<style id="lesson-open">/* Computer: one width and one text scale for the whole lesson */
 @media(min-width:1001px){
-.hero{--v:min(calc(100vw/1440),calc(100svh/800),2px);box-sizing:border-box;min-height:100svh;padding:calc(var(--v)*20) 0 calc(var(--v)*22)!important;display:flex;flex-direction:column;justify-content:center}
-.hero>.wrap{width:min(calc(100vw - var(--v)*80),calc(var(--v)*1560));max-width:none!important;margin:0 auto}
-.hero .back{margin:0 0 calc(var(--v)*14);font-size:max(16px,calc(var(--v)*19))}
+:root{--v:min(calc(100vw/1440),calc(100svh/800),2px);--w:min(calc(100vw - var(--v)*80),calc(var(--v)*1560))}
+.hero{box-sizing:border-box;min-height:100svh;padding:calc(var(--v)*20) 0 calc(var(--v)*22)!important;display:flex;flex-direction:column;justify-content:center}
+.hero>.wrap{width:var(--w);max-width:none!important;margin:0 auto}
+.band{padding-left:0!important;padding-right:0!important}
+:not(.hero)>.wrap:not(.wrap .wrap){zoom:var(--z,1.15);width:calc(var(--w)/var(--z,1.15));max-width:none!important;margin-left:auto;margin-right:auto}
+.band .ftitle{font-size:54px!important}
+.band .grid2:not(.stack){grid-template-columns:repeat(2,minmax(0,1fr))}
+.band .reg{grid-template-columns:repeat(2,minmax(0,1fr))}
+.band .cards{grid-template-columns:repeat(5,minmax(0,1fr))}
+.hero .back{margin:0 0 calc(var(--v)*14);font-size:max(16px,calc(var(--v)*20))}
 .hero .label.onecard{padding:calc(var(--v)*38) calc(var(--v)*42)}
 .hero .herorow{grid-template-columns:minmax(0,1fr) auto;gap:calc(var(--v)*48)}
-.hero .label .herotext .who,.hero .label.onecard .herotext .who{font-size:calc(var(--v)*88);line-height:.98}
-.hero .label hr{margin:calc(var(--v)*16) 0 calc(var(--v)*18);width:100%}
+.hero .label .herotext .who,.hero .label.onecard .herotext .who{font-size:calc(var(--v)*80);line-height:1}
+.hero .label .herotext .what{font-size:max(18px,calc(var(--v)*25))}
+.hero .label hr{margin:calc(var(--v)*18) 0;width:100%}
 .hero .herotext .bodytxt{font-size:max(17px,calc(var(--v)*23));line-height:1.5;padding-left:calc(var(--v)*18)}
-.hero .herotext .openq{margin-top:calc(var(--v)*22);padding:calc(var(--v)*20) calc(var(--v)*28) calc(var(--v)*22)}
-.hero .herotext .openq .lab{font-size:max(15px,calc(var(--v)*19))}
-.hero .herotext .openq .q{font-size:calc(var(--v)*42)}
-.hero .herotext .openq .more{font-size:max(17px,calc(var(--v)*22));margin-top:calc(var(--v)*8);line-height:1.45}
-.hero .herotext .openq details{font-size:max(16px,calc(var(--v)*20));margin-top:calc(var(--v)*8)}
+.hero .herotext .openq{margin-top:calc(var(--v)*24)}
+:root:has(#openq-panel) .hero .herotext .openq{padding:calc(var(--v)*22) calc(var(--v)*28) calc(var(--v)*24)}
+.hero .herotext .openq .lab{font-size:max(15px,calc(var(--v)*21))}
+.hero .herotext .openq .q{font-size:calc(var(--v)*36)}
+.hero .herotext .openq .more{font-size:max(17px,calc(var(--v)*23));margin-top:calc(var(--v)*8);line-height:1.45}
+.hero .herotext .openq details{font-size:max(16px,calc(var(--v)*21));margin-top:calc(var(--v)*8)}
 .hero .herotext .chips{padding-top:calc(var(--v)*22);margin-top:auto;gap:calc(var(--v)*9)}
-.hero .herotext .chip{font-size:max(15px,calc(var(--v)*19));padding:calc(var(--v)*5) calc(var(--v)*15)}
+.hero .herotext .chip{font-size:max(15px,calc(var(--v)*20));padding:calc(var(--v)*5) calc(var(--v)*15)}
 .hero .heropic{width:min-content}
-.hero .heropic img{height:calc(var(--v)*530);width:auto;max-width:none}
-.hero .heropic figcaption{font-size:max(14px,calc(var(--v)*17));line-height:1.4;margin-top:calc(var(--v)*8)}
-.hero .toc{margin-top:calc(var(--v)*20);font-size:max(16px,calc(var(--v)*19));gap:6px calc(var(--v)*18)}
+.hero .heropic img{height:calc(var(--v)*530);width:auto;max-width:calc(var(--v)*640);object-fit:contain;object-position:top right}
+.hero .heropic figcaption{font-size:max(14px,calc(var(--v)*18));line-height:1.4;margin-top:calc(var(--v)*8)}
+.hero .objs h2{font-size:calc(var(--v)*44)}
+.hero .objs>p,.hero .objs li{font-size:max(17px,calc(var(--v)*22))}
+.hero .toc{margin-top:calc(var(--v)*20);font-size:max(16px,calc(var(--v)*20));gap:6px calc(var(--v)*18)}
 }
 </style>
+<script id="lesson-scale">(()=>{const f=()=>document.documentElement.style.setProperty('--z',Math.max(1,1.15*Math.min(innerWidth/1440,innerHeight/800,2)).toFixed(3));f();addEventListener('resize',f)})()</script>
 <header class="band hero"><div class="wrap">
   <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="../teachers/graphic-design-for-fashion-teachers-notes.pdf">Teacher’s notes (PDF)</a></p>
   <div class="label onecard">
