@@ -238,8 +238,8 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 </style>
 <style id="lesson-open">/* Computer: one width and one text scale for the whole lesson */
 @media(min-width:1001px){
-body{zoom:var(--k,1)}
-:root{--v:min(1px,calc(92vw/1210));--w:min(1210px,92vw);--z:1.25}
+body{zoom:var(--k,.8)}
+:root{--v:1px;--w:calc(1210px*var(--r,1.25));--z:1.25}
 .hero{box-sizing:border-box;padding:20px 0 28px!important}
 .hero>.wrap{width:var(--w);max-width:none!important;margin:0 auto}
 .band{padding-left:0!important;padding-right:0!important}
@@ -273,7 +273,7 @@ body{zoom:var(--k,1)}
 .hero .toc{margin-top:calc(var(--v)*20);font-size:max(16px,calc(var(--v)*20));gap:6px calc(var(--v)*18)}
 }
 </style>
-<script id="lesson-scale">(()=>{const f=()=>document.documentElement.style.setProperty("--k",Math.max(1,Math.min(innerWidth/1440,innerHeight/800,4)).toFixed(3));f();addEventListener("resize",f)})()</script>
+<script id="lesson-scale">(()=>{const f=()=>{const h=Math.min(innerWidth/1440,innerHeight/800,1.65),kh=Math.max(.66,h),k=Math.min(1.12,Math.max(.68,.8*h)),s=document.documentElement.style;s.setProperty("--kh",kh.toFixed(4));s.setProperty("--k",k.toFixed(4));s.setProperty("--r",(kh/k).toFixed(4));s.setProperty("--H",(innerHeight/kh).toFixed(1)+"px")};f();addEventListener("resize",f)})()</script>
 <header class="band hero"><div class="wrap">
   <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="../teachers/graphic-design-for-fashion-teachers-notes.pdf">Teacher’s notes (PDF)</a></p>
   <div class="label onecard">

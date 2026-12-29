@@ -236,8 +236,8 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 <body><style>.homebtn{position:fixed;top:10px;right:10px;z-index:60;font:500 18px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;color:#5a5e2e;background:rgba(255,255,255,.92);border:1px solid #5a5e2e;border-radius:999px;padding:8px 14px;text-decoration:none;box-shadow:0 1px 6px rgba(0,0,0,.08)}.homebtn:hover,.homebtn:active{background:#5a5e2e;color:#fff}@media print{.homebtn{display:none}}@media (max-width:700px){body{padding-top:40px}}</style><a class="homebtn" href="../">Home</a>
 <style id="lesson-open">/* Computer: one width and one text scale for the whole lesson */
 @media(min-width:1001px){
-body{zoom:var(--k,1)}
-:root{--v:min(1px,calc(92vw/1210));--w:min(1210px,92vw);--z:1.25}
+body{zoom:var(--k,.8)}
+:root{--v:1px;--w:calc(1210px*var(--r,1.25));--z:1.25}
 .hero{box-sizing:border-box;padding:20px 0 28px!important}
 .hero>.wrap{width:var(--w);max-width:none!important;margin:0 auto}
 .band{padding-left:0!important;padding-right:0!important}
@@ -271,7 +271,7 @@ body{zoom:var(--k,1)}
 .hero .toc{margin-top:calc(var(--v)*20);font-size:max(16px,calc(var(--v)*20));gap:6px calc(var(--v)*18)}
 }
 </style>
-<script id="lesson-scale">(()=>{const f=()=>document.documentElement.style.setProperty("--k",Math.max(1,Math.min(innerWidth/1440,innerHeight/800,4)).toFixed(3));f();addEventListener("resize",f)})()</script>
+<script id="lesson-scale">(()=>{const f=()=>{const h=Math.min(innerWidth/1440,innerHeight/800,1.65),kh=Math.max(.66,h),k=Math.min(1.12,Math.max(.68,.8*h)),s=document.documentElement.style;s.setProperty("--kh",kh.toFixed(4));s.setProperty("--k",k.toFixed(4));s.setProperty("--r",(kh/k).toFixed(4));s.setProperty("--H",(innerHeight/kh).toFixed(1)+"px")};f();addEventListener("resize",f)})()</script>
 <header class="band hero"><div class="wrap">
 <p class="back"><a href="../#english">&larr; All things English</a></p>
 <div class="label"><div class="who">Money, guilt and <span>pressure</span></div>
