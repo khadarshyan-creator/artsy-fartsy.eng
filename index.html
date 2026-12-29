@@ -895,6 +895,7 @@ const osec=section;
 section=id=>{
  if(id==='about')return about();let h=osec(id);
  if(id==='materials')h=h.replace('<div class="gram">',`<div class="jump"><button data-j="0">Grammar</button><button data-j="1">Vocabulary</button><button data-j="2">Warm-ups</button></div><div class="gram">`);
+ if(id==='materials')h+='<figure class="gp"><img style="object-position:50% 80%" src="images/g-hands.jpg" alt="Black and white photograph of sculpted hands on a white shelf" loading="lazy"></figure>';
  if(id==='subjects')h+='<figure class="gp"><img style="object-position:50% 68%" src="images/g-books.jpg" alt="Black and white photograph of old phrasebooks and language textbooks at a flea market" loading="lazy"></figure>';
  if(id==='work'){
   h=h.replace(/<h2>Formats<\/h2><ul>[\s\S]*?<\/ul>/,'').replace('</h1>','</h1>');
