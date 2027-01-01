@@ -534,6 +534,13 @@ html[lang] .hero:has(.hword) .hl ul.goal{color:var(--ink);font-size:max(18px,cal
 html[lang=ru] .hero:has(.hword) .hl ul.goal{font-size:max(16px,calc(var(--u)*21));white-space:nowrap}
 @media(max-width:1000px){.hl ul.goal{display:none!important}}
 .mgoal{display:none}@media(max-width:1000px){.mgoal{display:block;width:100%;margin-top:8px;color:var(--ink);font-weight:500;font-size:clamp(16px,4.6vw,22px)}.mgoal .mgloss{color:var(--violet);font-size:clamp(14.5px,3.9vw,18px);line-height:1.4;margin:14px 0 0}html[lang=ru] .mgoal{font-size:clamp(13.5px,4.1vw,21px)}}@media(max-width:350px){.happly .two a{font-size:13px;padding:15px 3px}html[lang] .mgoal .mgloss{font-size:13px}}</style>
+<style id="even-gaps">/* Phone home: one 24px step between blocks, 12px between buttons, 64px before the next section */
+@media(max-width:600px){html[lang] .hero:has(.hword) .hl p{margin-top:20px}
+.hero:has(.hword) .happly.acts{margin-top:20px;gap:12px}
+.happly .two{gap:12px}
+.mgoal{margin-top:9px}.mgoal .goals{margin:0}
+.hero:has(.hword){padding-bottom:24px!important}}
+</style>
 </head>
 <body>
 <div class="w">
