@@ -285,7 +285,7 @@ body{zoom:var(--k,.95)}
 </style>
 <script id="lesson-scale">(()=>{const S=[.25,.33,.5,.67,.75,.8,.9,1,1.1,1.25,1.5,1.75,2,2.5,3],get=()=>{try{return +localStorage.getItem("zb2")||0}catch(e){return 0}},put=v=>{try{localStorage.setItem("zb2",v)}catch(e){}};let b=get();const f=()=>{const W=innerWidth,Q=innerHeight;let z=outerWidth?outerWidth/W:1;if(z>1.05)z=Math.max(1,Math.min(z,(outerHeight-120)/Q));z=S.reduce((a,c)=>Math.abs(c-z)<Math.abs(a-z)?c:a);if(!b||z===1){b=z<.95?z:1;put(b)}const h=Math.min(W*z/1440,Q*z/800,1.65),kh=Math.min(.9*Math.max(.66,h)/b,W*.95/1210),k=.9*Math.min(1.12,Math.max(.76,.95*h))/b,s=document.documentElement.style;s.setProperty("--kh",kh.toFixed(4));s.setProperty("--k",k.toFixed(4));s.setProperty("--r",(kh/k).toFixed(4));s.setProperty("--H",(Q*Math.min(z/b,1)/kh).toFixed(1)+"px");s.setProperty("--W",(W*.94/kh).toFixed(1)+"px")};f();addEventListener("resize",f)})()</script>
 <header class="band hero"><div class="wrap">
- <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="../teachers/the-book-and-its-author-teachers-notes.pdf">Teacher’s notes (PDF)</a> &nbsp;·&nbsp; <a href="https://claude.ai/artifact/XRu6EAkkXAZ1Wu5FTRPGQc" target="_blank" rel="noopener">Teacher’s plan &#8599;</a></p>
+ <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="mailto:khadarshyan@gmail.com?subject=Teacher%E2%80%99s%20notes%3A%20The%20book%20and%20its%20author">Are you a teacher? Write to me for the notes</a> &nbsp;·&nbsp; <a href="https://claude.ai/artifact/XRu6EAkkXAZ1Wu5FTRPGQc" target="_blank" rel="noopener">Teacher’s plan &#8599;</a></p>
  <div class="label onecard">
   <div class="herorow">
   <div class="herotext">
