@@ -869,7 +869,7 @@ Object.assign(RU,{"Go after that job or grant, present your oeuvre*, or get read
 "A graphic designer in Berlin":"Графический дизайнер в Берлине","Precise vocabulary for art, fashion and design":"Точная лексика для искусства, моды и дизайна",
 "In preparation: English for an artist, English for my nephews, teaching Art and Design at a bilingual school.":"Готовятся: английский для художницы, английский для моих племянников, Art and Design в билингвальной школе.",
 "Formats and prices":"Форматы и цены","Individual lesson":"Индивидуальный урок","Group lesson":"Групповой урок",
-"60 minutes":"60 минут","90 minutes":"90 минут","90 minutes also possible":"можно и 90 минут","Themed conversation":"Разговор на заданную тему","Apply":"Записаться",
+"60 minutes":"60 минут","90 minutes":"90 минут","60 min":"60 мин","(90 min on request)":"(90 мин по запросу)","Themed conversation":"Разговор на заданную тему","Apply":"Записаться",
 "What you’ll learn":"Чему вы научитесь","Start the lesson":"Начать урок","On this page":"На этой странице"});
 RU[HERO_LINE]=RU[HERO_LINE].replace('IT-специалистов','<span style="white-space:nowrap">IT-специалистов</span>');
 SECTIONS.find(s=>s.id==='subjects').t='Reading & Watching List';
@@ -900,7 +900,7 @@ section=id=>{
  if(id==='work'){
   h=h.replace(/<h2>Formats<\/h2><ul>[\s\S]*?<\/ul>/,'').replace('</h1>','</h1>');
   const c=(t,p,r,d,x)=>`<div class="fmt"><h2>${t}</h2><p class="pz">${p}</p><p><span>${d}</span><br><span>${x}</span></p><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply</a></div>`;
-  h=h.replace('<div class="body">',`<div class="fmts">${c('Individual lesson','€40','','60 minutes','90 minutes also possible')}${c('Group lesson','€20','','90 minutes','')}${c('Speaking club','€15','','90 minutes','Themed conversation')}</div><div class="body">`)}
+  h=h.replace('<div class="body">',`<div class="fmts">${c('Individual lesson','€40','','60 min','(90 min on request)')}${c('Group lesson','€20','','90 min','')}${c('Speaking club','€15','','90 min','Themed conversation')}</div><div class="body">`)}
  return h};
 const oabout=about;
 about=()=>oabout().replace(/<p class="label">Short biography<\/p>/,'<h1 class="big">About</h1>').replace(/(<div class="price">[\s\S]*?<\/p><\/div>)/,'$1<p class="plink"><a href="#s-work">All formats and monthly passes</a></p>');
