@@ -523,6 +523,12 @@ html[lang=ru] body main:not(#x):not(#y) .gh[lang=en]{font-family:'Oswald','Arial
 <script id="nopeek">(()=>{/* first screen ends cleanly: a section heading that would be cut by the window edge moves below it. Never items inside a list: that leaves a hole between them */
 let t;const go=()=>{const m=document.querySelector("main");if(!m)return;const E=[...m.querySelectorAll(".half,.gh,.ltop h2,.about>.tri,.about>.more,.body h2,main h2:not(.cell h2):not(.fmt h2):not(.tri h2):not(.contact h2)")].filter(e=>!e.closest(".lr,details.fold"));E.forEach(e=>{if(e.dataset.np){e.style.marginTop="";delete e.dataset.np}});if(innerWidth<1001||scrollY>4||document.querySelector(".hword"))return;const H=innerHeight,z=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--k"))||1;for(const e of E){if(e.parentElement.closest("details:not([open])"))continue;const r=e.getBoundingClientRect();if((r.top>H*.8&&r.top<H+24)){let mt=parseFloat(getComputedStyle(e).marginTop)||0;for(let i=0;i<4;i++){const d=H+30-e.getBoundingClientRect().top;if(d<=0)break;mt+=d/z;e.style.setProperty("margin-top",mt+"px","important")}e.dataset.np=1;break}}};
 const later=()=>{clearTimeout(t);t=setTimeout(go,60)};addEventListener("resize",later);addEventListener("load",later);if(document.fonts)document.fonts.ready.then(later);const w=()=>{const m=document.querySelector("main");m?new MutationObserver(later).observe(m,{childList:true}):setTimeout(w,50)};w();later()})()</script>
+<style id="two-buttons">.happly .two{display:grid;grid-template-columns:auto auto;gap:12px;width:max-content;max-width:100%}
+.happly .two a{box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap;font-size:17px;font-weight:600;line-height:1.3;padding:15px 18px;border:2px solid var(--olived);color:var(--olived);text-decoration:none}
+.happly .two a:hover,.happly .two a:focus-visible{background:var(--olived);color:#fff}
+@media(min-width:1001px){.hero:has(.hword) .happly{width:max-content;max-width:none;align-items:stretch;gap:12px}.happly .two{width:100%;gap:12px;grid-template-columns:1fr 1fr}.happly .two a{padding:12px 14px}html[lang] .hero:has(.hword) .happly .cta{padding-top:calc(var(--u)*23);padding-bottom:calc(var(--u)*23)}}
+@media(max-width:1000px){.happly .two{width:100%;grid-template-columns:1fr 1fr;gap:10px}.happly .two a{font-size:clamp(14.5px,4vw,19px);padding:16px 6px}}
+</style>
 </head>
 <body>
 <div class="w">
@@ -853,7 +859,7 @@ Object.assign(RU,{"Go after that job or grant, write and talk about your oeuvre*
 "The road to DELF B2, in real time":"Готовлюсь к DELF B2 и рассказываю, как идёт",
 "Lessons":"Уроки","Materials":"Материалы","About Daria":"Обо мне",
 "English lessons for creatives and curious professionals.":"Английский для творческих людей и любознательных профессионалов.",
-"Explore the lesson library":"Посмотреть библиотеку уроков",
+"Explore the lesson library":"Посмотреть библиотеку уроков","Explore lessons":"Смотреть уроки","Read student stories":"Истории учеников",
 "Case study":"Кейс","A UX designer moves to Berlin":"UX-дизайнер переезжает в Берлин",
 "The task":"Задача","English that worked straight away: for flats, contracts, doctors and new neighbours.":"Английский, который нужен сразу: для квартир, договоров, врачей и новых соседей.",
 "What we worked on":"Над чем работали","Housing and relocation vocabulary, health, museums and books, and IELTS-style speaking.":"Лексика жилья и переезда, здоровье, музеи и книги, говорение в формате IELTS.",
@@ -884,7 +890,7 @@ HD=()=>{const h=location.hash;const a=(u,t,c)=>`<a href="${u}" class="${c||''}${
  return `<nav class="nav">${h&&h!=='#'?a('#','Home','hm'):''}${a('#s-about','About Daria','ab-btn')}<span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span></nav>`};
 home=()=>`<section class="hero"><div class="hgrid"><h1 class="big hword"><span class="hw">English for the </span><img src="images/artsy-fartsy.webp" width="1500" height="895" alt="artsy-fartsy"></h1>
  <div class="hl"><p>${HERO_LINE}</p><p class="goal">Go after that job or grant, write and talk about your oeuvre*, discuss and critique art fluently, or get ready for art-related courses in English</p><p class="gloss">*oeuvre: all of an artist’s work, so far</p></div></div>
- <figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly acts"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free 30-minute lesson <span>\u2197</span></a><span><a class="txl" href="#s-lessons">Explore the lesson library</a></span></div></section>
+ <figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly acts"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free 30-minute lesson <span>\u2197</span></a><div class="two"><a href="#s-lessons">Explore lessons</a><a href="#s-students">Read student stories</a></div></div></section>
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for professionals and young learners','#english')}${SOONROW('02','Back to school').replace('Coming soon','<span>The road to DELF B2, in real time</span><br><span>Coming soon</span>')}</div>`;
 const ACT={lessons:'Browse lessons',materials:'Find a topic',subjects:'See the list',work:'See formats and prices',students:'Read case studies',about:'Meet Daria'};
