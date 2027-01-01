@@ -87,7 +87,7 @@ a.row:hover .t{color:var(--rasp);text-decoration:underline;text-decoration-thick
 .desk .row{grid-template-columns:3rem 1fr auto;align-items:center}
 .desk .row:first-child{border-top:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g3{grid-template-columns:repeat(3,1fr)}@media (min-width:901px){.grid.g3.two{grid-template-columns:repeat(2,1fr)}}
 .cell{display:flex;flex-direction:column;justify-content:space-between;min-height:240px;padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .cell h2{font-size:clamp(28px,2.8vw,40px);margin:0 0 12px}
 .cell p{margin:0;color:var(--mute);font-size:15px}
@@ -886,8 +886,8 @@ home=()=>`<section class="hero"><div class="hgrid"><h1 class="big hword"><span c
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for professionals and young learners','#english')}${SOONROW('02','Back to school').replace('Coming soon','<span>The road to DELF B2, in real time</span><br><span>Coming soon</span>')}</div>`;
 const ACT={lessons:'Browse lessons',materials:'Find a topic',subjects:'See the list',work:'See formats and prices',students:'Read case studies',about:'Meet Daria'};
-english=()=>{const g=ids=>`<div class="grid g3">${ids.map(id=>SECTIONS.find(s=>s.id===id)).map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.id==='students'?'Real students: the goal, the lessons and what came out of it.':s.d}</p></div><span>${ACT[s.id]} \u2197</span></a>`).join('')}</div>`;
- return `${back('#','Home')}<h1 class="big" style="color:var(--violet)">All things English</h1><p class="lead">${INTRO}</p><h2 class="half">Learn on your own</h2>${g(['lessons','materials','subjects'])}<h2 class="half">Let me teach you</h2>${g(['work','students','about'])}<figure class="gp"><img style="object-position:50% 30%" src="images/g-kilim.jpg" alt="Black and white film photograph of window shadows falling on a kilim rug" loading="lazy"></figure>`};
+english=()=>{const g=ids=>`<div class="grid g3${ids.length===2?' two':''}">${ids.map(id=>SECTIONS.find(s=>s.id===id)).map(s=>`<a class="cell" href="#s-${s.id}"><div><h2>${s.t}</h2><p>${s.id==='students'?'Real students: the goal, the lessons and what came out of it.':s.d}</p></div><span>${ACT[s.id]} \u2197</span></a>`).join('')}</div>`;
+ return `${back('#','Home')}<h1 class="big" style="color:var(--violet)">All things English</h1><p class="lead">${INTRO}</p><h2 class="half">Learn on your own</h2>${g(['lessons','materials'])}<h2 class="half">Let me teach you</h2>${g(['work','students','about'])}<figure class="gp"><img style="object-position:50% 30%" src="images/g-kilim.jpg" alt="Black and white film photograph of window shadows falling on a kilim rug" loading="lazy"></figure>`};
 LESSONS=()=>{let n=0;return '<div class="lessons">'+LGRP.map(([g,t],q)=>{const a=items('lessons').filter(i=>i.grp===g).sort((x,y)=>LORD.indexOf(x.id)-LORD.indexOf(y.id));return a.length?`<h2 class="gh">${t}</h2><div class="list">${a.map(i=>lrow(++n,i)).join('')}</div>${GP[g]?`<figure class="gp"><img style="object-position:50% ${GP[g][2]||30}%" src="${GP[g][0]}" alt="${GP[g][1]}" loading="lazy"></figure>`:''}`:''}).join('')+'</div>'};
 lst=a=>a.length?`<div class="list">${a.map((i,k)=>lrow(k+1,i)).join('')}</div>`:`<div class="empty">[Materials coming soon]</div>`;
 CASES=()=>{let n=0;return CGRP.map(([g,t])=>`<h2 class="gh" style="color:var(--violet)">${t}</h2><div class="list">${items('students').filter(i=>i.grp===g).map(i=>lrow(++n,i)).join('')}</div>`).join('')+'<p class="annc">In preparation: English for an artist, English for my nephews, teaching Art and Design at a bilingual school.</p>'};
