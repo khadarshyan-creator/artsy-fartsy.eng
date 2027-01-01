@@ -878,7 +878,7 @@ const CS={'case-01':['Interview English for two IT roles','',['B1+', 'Interview 
 ITEMS.forEach(i=>{if(CS[i.id]){i.title=CS[i.id][0];i.sub=CS[i.id][1]}if(i.id==='ancol-draft')i.title='Art Nouveau and colonialism'});
 const tags=i=>{const m=CS[i.id]?CS[i.id][2]:(i.meta||'').split(' / ').filter(Boolean);const lesson=i.sec==='lessons';return `<div class="tags">${m.map(x=>`<i>${x}</i>`).join('')}${lesson&&!/Draft/.test(i.meta)?(i.lock?'<i class="subs">Subscriber preview</i>':''):''}</div>`};
 /* lessons shown as Coming soon in the library: take an id out of this list to open the lesson again */
-const LATER=['live-01','goldin-series','lesson-05','material-01'];
+const LATER=['live-01','goldin-series','lesson-05'];
 const lrow=(n,i)=>LATER.includes(i.id)?`<div class="lr later"><span class="n">${pad(n,2)}</span><h3>${i.title}</h3><span></span>${i.sum?`<p>${i.sum}</p>`:''}${tags(i).replace('<div class="tags">','<div class="tags"><i>Coming soon</i>')}</div>`:`<a class="lr" href="${i.ext||'#i-'+i.id}"${i.ext?' target="_blank" rel="noopener"':''}><span class="n">${pad(n,2)}</span><h3>${i.title}</h3><span aria-hidden="true">↗</span>${i.sub?`<p class="sb">${i.sub}</p>`:''}${i.sum?`<p>${i.sum}</p>`:''}${tags(i)}</a>`;
 HD=()=>{const h=location.hash;const a=(u,t,c)=>`<a href="${u}" class="${c||''}${h===u||(u==='#'&&!h)?' on':''}">${t}</a>`;
  return `<nav class="nav">${h&&h!=='#'?a('#','Home','hm'):''}${a('#s-about','About Daria','ab-btn')}<span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span></nav>`};
