@@ -119,8 +119,7 @@ body{zoom:var(--k,.95)}
 .hero .toc{margin-top:calc(var(--v)*20);font-size:19px;gap:6px 15px}
 }
 </style>
-<style>.hero .heropic.tall img{width:318px;height:auto}@media(max-width:900px){.hero .heropic.tall{width:auto;max-width:270px}.hero .heropic.tall img{width:100%}}
-#talk .gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 32px}#talk .gal img{width:100%;height:400px;object-fit:contain;object-position:left bottom}@media(max-width:700px){#talk .gal{grid-template-columns:minmax(0,1fr)}#talk .gal img{height:auto}#talk .gal figure:first-child img{max-width:230px}}</style>
+<style>#talk .gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 32px}#talk .gal img{width:100%;height:400px;object-fit:contain;object-position:left bottom}@media(max-width:700px){#talk .gal{grid-template-columns:minmax(0,1fr)}#talk .gal img{height:auto}#talk .gal figure:first-child img{max-width:230px}}</style>
 <script id="lesson-scale">(()=>{const S=[.25,.33,.5,.67,.75,.8,.9,1,1.1,1.25,1.5,1.75,2,2.5,3],get=()=>{try{return +localStorage.getItem("zb2")||0}catch(e){return 0}},put=v=>{try{localStorage.setItem("zb2",v)}catch(e){}};let b=get();const f=()=>{const W=innerWidth,Q=innerHeight;let z=outerWidth?outerWidth/W:1;if(z>1.05)z=Math.max(1,Math.min(z,(outerHeight-120)/Q));z=S.reduce((a,c)=>Math.abs(c-z)<Math.abs(a-z)?c:a);if(!b||z===1){b=z<.95?z:1;put(b)}const h=Math.min(W*z/1440,Q*z/800,1.65),kh=Math.min(.9*Math.max(.66,h)/b,W*.95/1210),k=.9*Math.min(1.12,Math.max(.76,.95*h))/b,s=document.documentElement.style;s.setProperty("--kh",kh.toFixed(4));s.setProperty("--k",k.toFixed(4));s.setProperty("--r",(kh/k).toFixed(4));s.setProperty("--H",(Q*Math.min(z/b,1)/kh).toFixed(1)+"px");s.setProperty("--W",(W*.94/kh).toFixed(1)+"px")};f();addEventListener("resize",f)})()</script>
 <header class="band hero"><div class="wrap">
   <p style="margin:0 0 18px;font-size:20px"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="mailto:khadarshyan@gmail.com?subject=Teacher%E2%80%99s%20notes%3A%20Exhibition%20visit%3A%20Brussels%201900">Are you a teacher? Write to me for the notes</a></p>
@@ -129,10 +128,10 @@ body{zoom:var(--k,.95)}
   <div class="herotext">
     <div class="who">Exhibition visit: <span>Brussels 1900</span></div>
     <hr>
-    <div class="openq"><p class="lab">Look at the poster</p><p class="q">What do you think it is for?</p><p class="more">What can you see? Which French words can you guess?</p><details><summary>Useful phrases</summary><p>I can see a woman who is… · Maybe it is for… · This word looks like the English word…</p></details><details><summary>Check your guess</summary><p>It is for an art show in Brussels, the yearly salon of La Libre Esthétique, in 1895. It opened on 1 March and you could visit from 10 to 5. A ticket cost one franc, but only 50 centimes on Sundays.</p></details></div>
+    <div class="openq"><p class="lab">Look at the room</p><p class="q">Who do you think lived in a room like this?</p><p class="more">What can you see? When do you think the furniture was made?</p><details><summary>Useful phrases</summary><p>I can see… · Maybe the owner was… · It looks old, because…</p></details></div>
     <div class="chips"><span class="chip a">Art &amp; Design</span><span class="chip">Vocabulary</span><span class="chip">Grammar</span><span class="chip">Speaking</span></div>
   </div>
-  <figure class="heropic tall"><img src="../images/br-combaz-poster.jpg" alt="Art Nouveau poster in red, green and cream: a woman in a long dress picks fruit from a tree and holds a basket; below, red lettering in French"><figcaption>Gisbert Combaz, poster for La Libre Esthétique, 1895. Royal Library of Belgium (KBR), Brussels</figcaption></figure>
+  <figure class="heropic"><img src="../images/br-textile-room.jpg" alt="A dark green room with a colourful textile on the wall, a wooden desk and chair, a sofa, a small bronze sculpture and a landscape painting"><figcaption>A room in the exhibition Brussels 1900, Petit Palais, Paris</figcaption></figure>
   </div>
   </div>
   <nav class="toc" aria-label="Lesson parts">
