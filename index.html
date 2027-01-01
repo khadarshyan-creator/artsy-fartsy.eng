@@ -529,6 +529,10 @@ const later=()=>{clearTimeout(t);t=setTimeout(go,60)};addEventListener("resize",
 @media(min-width:1001px){.hero:has(.hword) .happly{width:max-content;max-width:none;align-items:stretch;gap:12px}.happly .two{width:100%;gap:12px;grid-template-columns:1fr 1fr}.happly .two a{padding:12px 14px}html[lang] .hero:has(.hword) .happly .cta{padding-top:calc(var(--u)*23);padding-bottom:calc(var(--u)*23)}}
 @media(max-width:1000px){.happly .two{width:100%;grid-template-columns:1fr 1fr;gap:10px}.happly .two a{font-size:clamp(14.5px,4vw,19px);padding:16px 6px}}
 </style>
+<style id="goals">.goals{list-style:none;padding:0;display:grid;gap:.42em}.goals li{position:relative;padding-left:1.15em;line-height:1.3;margin:0}.goals li:before{content:"";position:absolute;left:0;top:.48em;width:.42em;height:.42em;background:var(--raspb)}
+html[lang] .hero:has(.hword) .hl ul.goal{color:var(--ink);font-size:max(18px,calc(var(--u)*23));margin:calc(var(--u)*34) 0 0!important}
+html[lang=ru] .hero:has(.hword) .hl ul.goal{font-size:max(16px,calc(var(--u)*21));white-space:nowrap}
+@media(max-width:1000px){.hl ul.goal{display:none!important}}</style>
 </head>
 <body>
 <div class="w">
@@ -855,7 +859,7 @@ function doPrint(){
  try{window.print()}catch(e){}
 }
 /* ---- Layout update, 28 Dec 2026 ---- */
-Object.assign(RU,{"Go after that job or grant, write and talk about your oeuvre*, discuss and critique art fluently, or get ready for art-related courses in English":"Чтобы откликаться на вакансии и гранты, писать и рассказывать о своём oeuvre*, обсуждать и критиковать искусство или готовиться к учёбе в сфере искусства на английском","*oeuvre: all of an artist’s work, so far":"*oeuvre: все работы художника на сегодня","Real students: the goal, the lessons and what came out of it.":"Реальные ученики: цель, уроки и что из этого вышло.","First lesson free":"Первый урок бесплатно","All formats and monthly passes":"Все форматы и абонементы","English for work and relocation":"Английский для работы и переезда",
+Object.assign(RU,{"Go after that job or grant, write and talk about your oeuvre*, discuss and critique art fluently, or get ready for art-related courses in English":"Чтобы откликаться на вакансии и гранты, писать и рассказывать о своём oeuvre*, обсуждать и критиковать искусство или готовиться к учёбе в сфере искусства на английском","Go after that job or grant":"Откликайтесь на вакансии и гранты","Write and talk about your oeuvre*":"Пишите и говорите о своём oeuvre*","Discuss and critique art fluently":"Обсуждайте и критикуйте искусство","Get ready for art-related courses":"Готовьтесь к учёбе в сфере искусства","*oeuvre: all of an artist’s work, so far":"*oeuvre: все работы художника на сегодня","Real students: the goal, the lessons and what came out of it.":"Реальные ученики: цель, уроки и что из этого вышло.","First lesson free":"Первый урок бесплатно","All formats and monthly passes":"Все форматы и абонементы","English for work and relocation":"Английский для работы и переезда",
 "The road to DELF B2, in real time":"Готовлюсь к DELF B2 и рассказываю, как идёт","Study tactics for my students, tested on myself as I prepare for DELF B2 in French":"Тактики для моих студентов, опробованные на себе: готовлюсь к DELF B2 по французскому",
 "Lessons":"Уроки","Materials":"Материалы","About Daria":"Обо мне",
 "English lessons for creatives and curious professionals.":"Английский для творческих людей и любознательных профессионалов.",
@@ -889,7 +893,7 @@ const lrow=(n,i)=>LATER.includes(i.id)?`<div class="lr later"><span class="n">${
 HD=()=>{const h=location.hash;const a=(u,t,c)=>`<a href="${u}" class="${c||''}${h===u||(u==='#'&&!h)?' on':''}">${t}</a>`;
  return `<nav class="nav">${h&&h!=='#'?a('#','Home','hm'):''}${a('#s-about','About Daria','ab-btn')}<span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span></nav>`};
 home=()=>`<section class="hero"><div class="hgrid"><h1 class="big hword"><span class="hw">English for the </span><img src="images/artsy-fartsy.webp" width="1500" height="895" alt="artsy-fartsy"></h1>
- <div class="hl"><p>${HERO_LINE}</p><p class="goal">Go after that job or grant, write and talk about your oeuvre*, discuss and critique art fluently, or get ready for art-related courses in English</p><p class="gloss">*oeuvre: all of an artist’s work, so far</p></div></div>
+ <div class="hl"><p>${HERO_LINE}</p><ul class="goal goals"><li>Go after that job or grant</li><li>Write and talk about your oeuvre*</li><li>Discuss and critique art fluently</li><li>Get ready for art-related courses</li></ul><p class="gloss">*oeuvre: all of an artist’s work, so far</p></div></div>
  <figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly acts"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free 30-minute lesson <span>\u2197</span></a><div class="two"><a href="#s-lessons">Explore lessons</a><a href="#s-students">Read student stories</a></div></div></section>
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for professionals and young learners','#english')}${SOONROW('02','Back to school').replace('Coming soon','<span>Study tactics for my students, tested on myself as I prepare for DELF B2 in French</span><br><span>Coming soon</span>')}</div>`;
