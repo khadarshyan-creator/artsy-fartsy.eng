@@ -87,7 +87,7 @@ a.row:hover .t{color:var(--rasp);text-decoration:underline;text-decoration-thick
 .desk .row{grid-template-columns:3rem 1fr auto;align-items:center}
 .desk .row:first-child{border-top:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.grid.g3{grid-template-columns:repeat(3,1fr)}@media (min-width:901px){.grid.g3.two{grid-template-columns:repeat(2,1fr)}}.cell.later{cursor:default;pointer-events:none}.cell.later .sn{margin:0;font-weight:700}
+.grid.g3{grid-template-columns:repeat(3,1fr)}@media (min-width:901px){.grid.g3.two{grid-template-columns:repeat(2,1fr)}}.lr.later{cursor:default;pointer-events:none}.cell.later{cursor:default;pointer-events:none}.cell.later .sn{margin:0;font-weight:700}
 .cell{display:flex;flex-direction:column;justify-content:space-between;min-height:240px;padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .cell h2{font-size:clamp(28px,2.8vw,40px);margin:0 0 12px}
 .cell p{margin:0;color:var(--mute);font-size:15px}
@@ -877,7 +877,9 @@ SECTIONS.find(s=>s.id==='about').t='About Daria';
 const CS={'case-01':['Interview English for two IT roles','',['B1+', 'Interview English']],'case-02':['A data researcher moves to France','Interview preparation and fiction in the original',['B2+ to C1', 'Interview English &amp; book club']],'case-04':['A UX designer moves to Berlin','Work and everyday English for relocation',['English for work and relocation']],'case-05':['A graphic designer in Berlin','Precise vocabulary for art, fashion and design',['C1', 'Art, fashion and design']],'case-07':['A gallery owner writes about art','English for exhibitions, auctions and clients',['English for the art world']]};
 ITEMS.forEach(i=>{if(CS[i.id]){i.title=CS[i.id][0];i.sub=CS[i.id][1]}if(i.id==='ancol-draft')i.title='Art Nouveau and colonialism'});
 const tags=i=>{const m=CS[i.id]?CS[i.id][2]:(i.meta||'').split(' / ').filter(Boolean);const lesson=i.sec==='lessons';return `<div class="tags">${m.map(x=>`<i>${x}</i>`).join('')}${lesson&&!/Draft/.test(i.meta)?(i.lock?'<i class="subs">Subscriber preview</i>':''):''}</div>`};
-const lrow=(n,i)=>`<a class="lr" href="${i.ext||'#i-'+i.id}"${i.ext?' target="_blank" rel="noopener"':''}><span class="n">${pad(n,2)}</span><h3>${i.title}</h3><span aria-hidden="true">↗</span>${i.sub?`<p class="sb">${i.sub}</p>`:''}${i.sum?`<p>${i.sum}</p>`:''}${tags(i)}</a>`;
+/* lessons shown as Coming soon in the library: take an id out of this list to open the lesson again */
+const LATER=['live-01','goldin-series','lesson-05','material-01'];
+const lrow=(n,i)=>LATER.includes(i.id)?`<div class="lr later"><span class="n">${pad(n,2)}</span><h3>${i.title}</h3><span></span>${i.sum?`<p>${i.sum}</p>`:''}${tags(i).replace('<div class="tags">','<div class="tags"><i>Coming soon</i>')}</div>`:`<a class="lr" href="${i.ext||'#i-'+i.id}"${i.ext?' target="_blank" rel="noopener"':''}><span class="n">${pad(n,2)}</span><h3>${i.title}</h3><span aria-hidden="true">↗</span>${i.sub?`<p class="sb">${i.sub}</p>`:''}${i.sum?`<p>${i.sum}</p>`:''}${tags(i)}</a>`;
 HD=()=>{const h=location.hash;const a=(u,t,c)=>`<a href="${u}" class="${c||''}${h===u||(u==='#'&&!h)?' on':''}">${t}</a>`;
  return `<nav class="nav">${h&&h!=='#'?a('#','Home','hm'):''}${a('#s-about','About Daria','ab-btn')}<span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span></nav>`};
 home=()=>`<section class="hero"><div class="hgrid"><h1 class="big hword"><span class="hw">English for the </span><img src="images/artsy-fartsy.webp" width="1500" height="895" alt="artsy-fartsy"></h1>
