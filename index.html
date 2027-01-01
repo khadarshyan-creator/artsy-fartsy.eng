@@ -924,7 +924,7 @@ const POS={};let CUR=location.hash,LY=0;addEventListener('scroll',()=>{if(locati
 route=()=>{const from=CUR;POS[from]=LY;CUR=location.hash;draw();const y=/^#i-/.test(from)&&/^#s-/.test(CUR)?POS[CUR]||0:0;scrollTo(0,y);LY=y};
 
 /* ---- Lesson page layout ---- */
-const LPIC={'live-01':[['images/br-textile-room.jpg','Dark green room at the Brussels 1900 exhibition: a colourful textile on the wall, a desk, a chair and a sofa','Brussels 1900 exhibition, Petit Palais, Paris']]};
+const LPIC={'live-01':[['images/br-exhibition-painting.jpg','Symbolist painting: women in white dresses dance around a slim tree in a deep blue garden with golden leaves','Brussels 1900 exhibition, Petit Palais, Paris']]};
 const LTOP={'live-01':['The jester’s riddle: labels written for children','Verbs curators love','Materials and media','Grammar of the wall label: the passive']};
 const pitem=item;
 item=id=>{const i=ITEMS.find(x=>x.id===id);if(!i||i.sec!=='lessons'||/Draft/.test(i.meta))return pitem(id);
