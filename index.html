@@ -532,7 +532,8 @@ const later=()=>{clearTimeout(t);t=setTimeout(go,60)};addEventListener("resize",
 <style id="goals">html[lang] .hero:has(.hword) .hl p:first-child{color:var(--violet)}.goals{list-style:none;padding:0;display:grid;gap:.42em}.goals li{position:relative;padding-left:1.15em;line-height:1.3;margin:0}.goals li:before{content:"";position:absolute;left:0;top:.48em;width:.42em;height:.42em;background:var(--raspb)}
 html[lang] .hero:has(.hword) .hl ul.goal{color:var(--ink);font-size:max(18px,calc(var(--u)*23));margin:calc(var(--u)*34) 0 0!important}
 html[lang=ru] .hero:has(.hword) .hl ul.goal{font-size:max(16px,calc(var(--u)*21));white-space:nowrap}
-@media(max-width:1000px){.hl ul.goal{display:none!important}}</style>
+@media(max-width:1000px){.hl ul.goal{display:none!important}}
+.mgoal{display:none}@media(max-width:1000px){.mgoal{display:block;width:100%;margin-top:8px;color:var(--ink);font-weight:500;font-size:clamp(16px,4.6vw,22px)}.mgoal .mgloss{color:var(--violet);font-size:clamp(14.5px,3.9vw,18px);line-height:1.4;margin:14px 0 0}html[lang=ru] .mgoal{font-size:clamp(13.5px,4.1vw,21px)}}@media(max-width:350px){.happly .two a{font-size:13px;padding:15px 3px}html[lang] .mgoal .mgloss{font-size:13px}}</style>
 </head>
 <body>
 <div class="w">
@@ -894,7 +895,7 @@ HD=()=>{const h=location.hash;const a=(u,t,c)=>`<a href="${u}" class="${c||''}${
  return `<nav class="nav">${h&&h!=='#'?a('#','Home','hm'):''}${a('#s-about','About Daria','ab-btn')}<span class="lg"><button data-l="en"${LANG==='en'?' class="on"':''}>EN</button> / <button data-l="ru"${LANG==='ru'?' class="on"':''}>RU</button></span></nav>`};
 home=()=>`<section class="hero"><div class="hgrid"><h1 class="big hword"><span class="hw">English for the </span><img src="images/artsy-fartsy.webp" width="1500" height="895" alt="artsy-fartsy"></h1>
  <div class="hl"><p>${HERO_LINE}</p><ul class="goal goals"><li>Go after that job or grant</li><li>Write and talk about your oeuvre*</li><li>Discuss and critique art fluently</li><li>Get ready for art-related courses</li></ul><p class="gloss">*oeuvre: all of an artist’s work, so far</p></div></div>
- <figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly acts"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free 30-minute lesson <span>\u2197</span></a><div class="two"><a href="#s-lessons">Explore lessons</a><a href="#s-students">Read student stories</a></div></div></section>
+ <figure><img src="${PHOTO}" alt="Daria Khadyshyan in the Jardin du Luxembourg, Paris"></figure><div class="happly acts"><a class="cta" href="${FORM()}" target="_blank" rel="noopener">Apply for a free 30-minute lesson <span>\u2197</span></a><div class="two"><a href="#s-lessons">Explore lessons</a><a href="#s-students">Read student stories</a></div><div class="mgoal"><ul class="goals"><li>Go after that job or grant</li><li>Write and talk about your oeuvre*</li><li>Discuss and critique art fluently</li><li>Get ready for art-related courses</li></ul><p class="mgloss">*oeuvre: all of an artist’s work, so far</p></div></div></section>
  <h2 class="big" style="margin:clamp(40px,6vw,72px) 0 24px;color:var(--olived)">Language focus</h2>
  <div class="list depts">${row('01','All things English','Educational materials for ESL learners','#english')}${SOONROW('02','Back to school').replace('Coming soon','<span>Study tactics for my students, tested on myself as I prepare for DELF B2 in French</span><br><span>Coming soon</span>')}</div>`;
 const ACT={lessons:'Browse lessons',materials:'Find a topic',subjects:'See the list',work:'See formats and prices',students:'Read case studies',about:'Meet Daria'};
