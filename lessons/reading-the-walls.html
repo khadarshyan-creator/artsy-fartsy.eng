@@ -134,7 +134,7 @@ body{zoom:var(--k,.95)}
   </div>
   </div>
   <nav class="toc" aria-label="Lesson parts">
-    <a href="#about">The exhibition</a><a href="#plan">Lesson plan</a><a href="#warmup">1 Lead-in</a><a href="#story">2 Reading</a><a href="#jester2">3 Winter jester</a><a href="#verbs">4 Language focus</a><a href="#grammar">5 Passive</a><a href="#practice">6 Practice</a><a href="#talk">7 Speaking</a><a href="#feedback">8 Feedback</a><a href="#homework">Homework</a>
+    <a href="#about">The exhibition</a><a href="#warmup">1 Lead-in</a><a href="#story">2 Reading</a><a href="#jester2">3 Winter jester</a><a href="#verbs">4 Verbs</a><a href="#grammar">5 Passive</a><a href="#practice">6 Practice</a><a href="#talk">7 Speaking</a><a href="#feedback">8 Feedback</a><a href="#homework">Homework</a>
   </nav>
 </div></header>
 
@@ -205,70 +205,64 @@ footer{font-size:19px;color:var(--soft)}
 .plan td{border-bottom:1px solid var(--line);padding:10px 14px 10px 0;vertical-align:top}
 @media(max-width:600px){.plan th{display:none}.plan tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.plan td{display:block;border:0;padding:2px 0}.plan td:first-child{font-weight:600}.plan td:nth-child(3)::after{content:" min"}}
 </style>
+<style id="quiz-css">
+.quiz{display:grid;gap:14px;max-width:none}
+.qi{background:var(--card);border:1px solid var(--line);padding:16px 20px}.qi p{margin:0 0 10px;max-width:none}
+.qi .opts{display:flex;flex-wrap:wrap;gap:10px}
+.qi button{border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:8px 18px;min-height:44px;text-align:left}
+.qi button:hover{background:#d3cbee}.qi button.ok{background:var(--ink);color:#fff}.qi button.no{border-color:#b3261e;color:#b3261e;text-decoration:line-through}
+.qi .why{display:none;margin:10px 0 0;font-weight:500}.qi .why.on{display:block}
+.more4{background:var(--card);border:1px solid var(--line);padding:14px 20px;margin-top:10px}.more4 summary{cursor:pointer;font-weight:600}.more4 p{margin:10px 0 0;max-width:none}
+.score{font-weight:600}.walltext p{max-width:none;margin:0 0 12px}
+.invented{box-shadow:none;max-width:none;padding:24px 28px}.invented p{max-width:none;margin:0;line-height:2.3}.invented .lt{line-height:1.5;margin-bottom:12px}
+.invented input{font:inherit;font-size:19px;width:10.5em;max-width:100%;border:0;border-bottom:2px solid var(--ink);background:transparent;color:var(--ink);padding:2px 4px;margin:0 4px}
+.invented input.ok,.ex-list input.ok{border-color:var(--ok);color:var(--ok)}.invented input.no{border-color:#b3261e;color:#b3261e}
+</style>
 <section class="band" id="about"><div class="wrap room">
   <span class="tag">Petit Palais, Paris, December 2026 · Belgian Symbolism and Art Nouveau around 1900</span>
   <h2>About the exhibition</h2>
-  <p>Every word in this lesson comes from the English labels of the exhibition. We start with two short, friendly labels written for children, each one with a jester, then step up to the language curators use. Learn to read both, and you can talk about any show you visit.</p>
-  <div class="wordbox" style="margin-top:14px;max-width:none"><span class="wtag">One theme: the seasons</span>Two jesters ask two questions about two artworks. Both are about the seasons, in nature and in life. The seasons were one of the favourite subjects of Art Nouveau artists around 1900.<span style="display:block;margin-top:8px"><b>1.</b> Khnopff, <i>Caresses</i>: a riddle about morning, noon and evening. The parts of the day are the seasons of a human life: childhood, adulthood and old age.</span><span style="display:block;margin-top:4px"><b>2.</b> Hélène De Rudder-Du Méry, <i>The Four Seasons: Winter</i>: a silk embroidery of a quiet family scene.</span></div>
-    <figure class="quote" style="margin:22px 0 0;max-width:none"><p>"After Paris 1900, the Petit Palais is dedicating a <em>major exhibition</em> to Brussels, a European capital city that had a <em>flourishing artistic and intellectual culture</em> at the turn of the twentieth century."</p><p class="tag">Introduction to the exhibition, Petit Palais</p></figure>
+  <p>This lesson is built around the English labels of the exhibition. We start with two short, friendly labels written for children, each one with a jester. Then we move on to the language curators use. Learn to read both, and you can talk about any show you visit.</p>
+  <p><b>By the end of the lesson</b> you can describe an artwork for one minute, using two of the curators’ verbs and one passive sentence.</p>
+  <figure class="quote" style="margin:22px 0 0;max-width:none"><p>"After Paris 1900, the Petit Palais is dedicating a <em>major exhibition</em> to Brussels, a European capital city that had a <em>flourishing artistic and intellectual culture</em> at the turn of the twentieth century."</p><p class="tag">Introduction to the exhibition, Petit Palais</p></figure>
     <div class="wordbox" style="margin-top:14px;max-width:none"><span class="wtag">Two phrases in focus</span><b>a major exhibition</b> = a big and important exhibition<span style="display:block;margin-top:6px"><b>a flourishing culture</b> = a culture that is growing and doing very well, with many artists, writers and thinkers at work</span></div>
 </div></section>
 <hr class="rule">
-<section class="band" id="plan"><div class="wrap room">
-  <span class="tag">Lesson plan · 90 minutes</span>
-  <h2>Aims and stages</h2>
-  <p><b>Main aim.</b> By the end of the lesson, students can describe an artwork for one minute, using one passive sentence and two verbs from the exhibition labels.</p>
-  <p><b>Other aims.</b> Read two short texts for gist and detail. Learn words for media, nature and feelings. Say the target verbs with the right stress.</p>
-  <table class="plan"><tr><th>Stage</th><th>What students do</th><th>Time</th><th>Interaction</th></tr>
-  <tr><td>1 Lead-in</td><td>Answer the Sphinx's riddle, look at <i>Caresses</i>, talk about the riddle and the painting</td><td>8</td><td>pairs, whole class</td></tr>
-  <tr><td>2 Reading 1</td><td>Read the story of <i>Caresses</i>: gist, then true or false</td><td>12</td><td>individual, pairs</td></tr>
-  <tr><td>3 Reading 2</td><td>Read the winter jester's label: gist and detail, then discuss</td><td>10</td><td>individual, pairs</td></tr>
-  <tr><td>4 Language focus</td><td>Ten verbs and five media words: meaning, form and pronunciation</td><td>15</td><td>teacher with class, pairs</td></tr>
-  <tr><td>5 Language focus</td><td>The passive in wall labels</td><td>10</td><td>teacher with class</td></tr>
-  <tr><td>6 Controlled practice</td><td>Gap-fill with the verbs</td><td>8</td><td>individual, pairs check</td></tr>
-  <tr><td>7 Freer practice</td><td>Describe an artwork, discuss two questions</td><td>20</td><td>pairs, groups</td></tr>
-  <tr><td>8 Feedback</td><td>Content and language feedback, self-check</td><td>5</td><td>teacher with class</td></tr></table>
-</div></section>
-<hr class="rule">
-<section class="band" style="padding-bottom:0"><div class="wrap room"><figure style="margin:0;max-width:900px"><img src="../images/br-exhibition-painting.jpg" alt="Symbolist painting: women in white dresses dance around a slim tree in a deep blue garden with golden leaves" style="display:block;width:100%;height:auto"><figcaption style="font-size:19px;color:var(--soft);margin-top:8px">Constant Montald, <i>Dancing Nymphs</i> (detail), c. 1898. Royal Museums of Fine Arts of Belgium, Brussels</figcaption></figure>
-</div></section>
 <section class="band" id="warmup"><div class="wrap room">
-  <span class="tag">Stage 1 · Lead-in · 8 min · pairs</span>
-  <h2>Lead-in: the jester's riddle</h2>
-  <p>Some labels in the exhibition are written for children, next to a little jester figure. They use simple, friendly English, which makes them a perfect place to start. Look at the painting above.</p>
+  <span class="tag">Stage 1 · Lead-in · 6 min · pairs</span>
+  <h2>Lead-in: the jester’s riddle</h2>
+  <p>Some labels in the exhibition are written for children, next to a little jester. They use simple, friendly English, which makes them a perfect place to start.</p>
   <h3>Answer the Sphinx</h3>
-  <p>The jester asks the riddle from the label of the painting below. Read it aloud, then answer in a full sentence.</p>
+  <p>Read the jester’s riddle aloud, then answer in a full sentence.</p>
   <figure class="jester"><img src="../images/br-jester-cutout.webp" alt="A jester from a medieval manuscript: hooded cap with a donkey ear and bells, red and grey hose, curled shoes, a staff with a little head, pointing upward"><div class="bubble"><small>Riddle time!</small>"What walks on four legs in the morning, two at noon, and three in the evening?"</div><figcaption>Jester from a medieval manuscript illumination. The riddle is the one on the exhibition label.</figcaption></figure>
+  <div><button class="reveal" data-t="sphinx">Show the answer</button><div class="answer" id="sphinx">A human being: a baby crawls, an adult walks, and an old person walks with a stick. The parts of the day are the parts of a life.</div></div>
+  <h3>Now look at the painting</h3>
+  <p>The riddle is on the label of this painting. Guess: how are the riddle and the painting connected? You will find the answer in the story below.</p>
   <figure style="margin:28px 0 0;max-width:900px"><img src="../images/br-khnopff-caresses.jpg" alt="Fernand Khnopff, Caresses, 1896" style="display:block;width:100%;height:auto"><figcaption style="font-size:19px;color:var(--soft);margin-top:8px">Fernand Khnopff, <i>Caresses</i>, 1896</figcaption></figure>
   <figure class="quote" style="margin-top:22px"><p>"A leopard-woman and a young man are seen embracing in a surreal landscape. It looks like a dream."</p><p class="tag">Label for Fernand Khnopff, <i>Caresses</i></p></figure>
   <div class="wordbox"><span class="wtag">Word in focus</span><b>embrace</b> <i>(verb)</i> = hold someone close in your arms. A more informal word is <i>hug</i>.<span class="wex">A leopard-woman and a young man are seen <em>embracing</em> in a surreal landscape.</span></div>
-  <h3>Warm-up question</h3>
-  <p>How are the riddle and the painting related?</p>
-  <div><button class="reveal" data-t="rel">Show a possible answer</button><p class="answer" id="rel">The creature in the painting is a sphinx. In the Greek myth, the Sphinx stopped travellers and asked them this riddle. Oedipus gave the right answer, and the Sphinx lost. So the young man in the painting may be Oedipus, close to the sphinx he has beaten.</p></div>
-  <div><button class="reveal" data-t="sphinx">Show the answer</button><p class="answer" id="sphinx">A human being: a baby crawls, an adult walks, and an old person walks with a stick.</p></div>
 </div></section>
 <hr class="rule">
 <section class="band" id="story"><div class="wrap room">
-  <span class="tag">Stage 2 · Reading 1: gist and detail · 12 min · individual, then pairs</span>
+  <span class="tag">Stage 2 · Reading 1: gist and detail · 14 min · individual, then pairs</span>
   <h2>The story behind the painting</h2>
-  <p><i>Caresses</i> was painted in 1896 by the Belgian Symbolist Fernand Khnopff (1858–1921). For a long time its title was simply <i>Art</i>. Today it hangs in the Royal Museums of Fine Arts of Belgium, in Brussels.</p>
-  <p><b>Gist task.</b> Before you read the story below, look at the painting. Read the text for one minute. In one sentence: what is the painting about?</p>
-  <p><b>The old story.</b> In Greek myth, the Sphinx stopped travellers and asked them a riddle. People who gave the wrong answer were killed. Oedipus gave the right answer, and he won. Khnopff paints the same meeting in a strange new way: the two are cheek to cheek, and the mood is a caress, not a fight. His painting is a version of Gustave Moreau's <i>Oedipus and the Sphinx</i> (1864).</p>
-  <h3>Three clues in the picture</h3>
-  <div class="talk">
-    <div class="t"><h4>1. The young man</h4><p>Many writers read him as Oedipus: the man who answered the riddle.</p></div>
-    <div class="t"><h4>2. The sphinx's face</h4><p>It looks like Marguerite, Khnopff's sister. She was his favourite model, and he used her again and again for his ideal woman.</p></div>
-    <div class="t"><h4>3. The setting</h4><p>The place is imaginary: blue columns and mysterious writing on the wall. Look for the small pansy near the young man's ear. In French <i>pensée</i> means both "pansy" and "thought", and Khnopff sometimes used the flower as his signature.</p></div>
+  <h3 style="margin-top:0">First reading</h3>
+  <p>Read the whole text in two minutes. Don’t stop at new words. Then choose the best title for it.</p>
+  <div class="quote" style="max-width:none;padding:24px 28px">
+    <p><i>Caresses</i> was painted in 1896 by the Belgian Symbolist Fernand Khnopff (1858–1921). For a long time its title was simply <i>Art</i>. It belongs to the Royal Museums of Fine Arts of Belgium, in Brussels.</p>
+    <p>In Greek myth, the Sphinx stopped travellers and asked them a riddle. People who gave the wrong answer were killed. Oedipus gave the right answer, and he won. Khnopff shows the same meeting in a strange new way: the two are cheek to cheek, and the mood is a caress, not a fight.</p>
+    <p style="margin-bottom:0">There are three clues in the picture. First, many writers see the young man as Oedipus. Second, the sphinx’s face looks like Marguerite, Khnopff’s sister. She was his favourite model, and he used her again and again for his ideal woman. Third, the place is imaginary: there are blue columns and mysterious writing on the wall. Look for the small pansy near the young man’s ear. In French, <i>pensée</i> means both “pansy” and “thought”, and Khnopff sometimes used the flower as his signature.</p>
   </div>
-  <h3>Detail check</h3>
+  <div class="quiz" data-quiz="gist"></div>
+  <h3>Second reading</h3>
   <p>True or false? Correct the false sentences.</p>
   <ol>
-    <li>The painting was first called <i>Caresses</i>.</li>
-    <li>In the myth, people who gave the right answer were killed.</li>
-    <li>The sphinx's face looks like Khnopff's sister.</li>
-    <li>The setting of the painting is a real place.</li>
+    <li>The painting has always had the same title.</li>
+    <li>In the myth, travellers had to answer correctly to stay alive.</li>
+    <li>Khnopff shows a violent moment.</li>
+    <li>His sister was the model for many of his works.</li>
+    <li>You can visit the place in the painting today.</li>
   </ol>
-  <div><button class="reveal" data-t="det">Show the answers</button><div class="answer" id="det"><ol><li>False. For a long time its title was simply <i>Art</i>.</li><li>False. People who gave the wrong answer were killed.</li><li>True. It looks like Marguerite.</li><li>False. The place is imaginary.</li></ol></div></div>
+  <div><button class="reveal" data-t="det">Show the answers</button><div class="answer" id="det"><ol><li>False. “For a long time its title was simply <i>Art</i>.”</li><li>True. “People who gave the wrong answer were killed.”</li><li>False. “The mood is a caress, not a fight.”</li><li>True. “He used her again and again.”</li><li>False. “The place is imaginary.”</li></ol></div></div>
   <h3>What does it mean?</h3>
   <p>The museum does not give one answer. It asks four questions about the painting:</p>
   <ul>
@@ -277,94 +271,114 @@ footer{font-size:19px;color:var(--soft)}
     <li>Is it his sister Marguerite, the muse he could never reach?</li>
     <li>Or is it the eternal meeting of Oedipus and the Sphinx?</li>
   </ul>
-  <p><b>Your turn:</b> which reading do you like best? Why? Use a verb from the lesson, for example <i>depict</i>, <i>conceal</i> or <i>evoke</i>.</p>
+  <p><b>Your turn:</b> which idea do you like best? What in the picture makes you think so?</p>
   <p class="tag" style="max-width:none">Sources: <a href="https://artsandculture.google.com/asset/caresses-fernand-khnopff/_AGlYSd0kETwGw">Google Arts &amp; Culture, <i>Caresses</i> (Royal Museums of Fine Arts of Belgium)</a> · <a href="https://corpora.tika.apache.org/base/docs/govdocs1/407/407175.html">Learning resource on Khnopff's <i>Des Caresses</i> (Les XX)</a> · <a href="https://www.thecollector.com/fernand-khnopff-artworks-belgian-artist/">The Collector, Khnopff in 8 works</a></p>
 </div></section>
 <hr class="rule">
 <section class="band" id="jester2"><div class="wrap room">
-  <span class="tag">Stage 3 · Reading 2: gist and detail · 10 min · individual, then pairs</span>
+  <span class="tag">Stage 3 · Reading 2: look and read · 10 min · pairs</span>
   <h2>The winter jester</h2>
-  <p>The second jester is on a label for children, next to a silk embroidery by Hélène De Rudder-Du Méry (1869–1962): <i>The Four Seasons: Winter</i> (1900–1903). It is a winter scene. Read the question aloud, then answer.</p>
+  <p>The second jester is next to a silk embroidery by Hélène De Rudder-Du Ménil (1869–1962): <i>The Four Seasons: Winter</i> (1900–1903).</p>
+  <h3>Look first</h3>
+  <p>Look at the embroidery for one minute. Then cover it and tell your partner everything you remember. Who is in the room? What are they doing? What can you see in the border?</p>
+  <figure style="margin:0;max-width:900px"><img src="../images/br-winter.jpg" alt="Silk embroidery: an old woman in a hood and an old man in an orange coat sit by a window and a fire; a little girl leans towards the woman, holding a branch of mistletoe; a cat sleeps on the floor; the border has ivy, birds and bats" style="display:block;width:100%;height:auto"><figcaption style="font-size:19px;color:var(--soft);margin-top:8px">Hélène De Rudder-Du Ménil, <i>The Four Seasons: Winter</i>, 1900–1903. Silk embroidery. Museum of the City of Brussels. Photo: <a href="https://www.flickr.com/photos/dalbera/55676652028/">Jean-Pierre Dalbéra</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped</figcaption></figure>
+  <h3>Now read the label</h3>
   <figure class="jester" style="grid-template-columns:minmax(0,230px) minmax(0,1fr)"><img src="../images/br-jester-label-cutout.webp" alt="The winged jester from the exhibition labels, in a pointed cap, with his hand at his chin"><div class="bubble"><small>Cold outside?</small>"Look at this scene with the little girl and her grandparents. Let's snuggle up with them! The central image conveys a sense of calm and tranquillity, undisturbed by the scene unfolding below. Here, crows are shown fighting with a bird. All around, a variety of plants and animals serve to symbolize winter. Can you see the hibernating bats?"</div><figcaption>From the exhibition label for children.</figcaption></figure>
-  <div class="wordbox"><span class="wtag">Two words in focus</span><b>snuggle up</b> = get close to someone to be warm and comfortable<span style="display:block;margin-top:6px"><b>hibernate</b> = sleep through the whole winter (bats and bears do this)</span></div>
-  <h3>Questions for the jester</h3>
+  <div class="wordbox"><span class="wtag">Three phrases in focus</span><b>snuggle up</b> = get close to someone to be warm and comfortable<span style="display:block;margin-top:6px"><b>hibernate</b> = sleep through the whole winter (bats and bears do this)</span><span style="display:block;margin-top:6px"><b>convey a sense of calm</b> = give you a feeling of calm</span></div>
+  <h3>Questions</h3>
   <ol>
-    <li>Who is in the central image? What mood does it create?</li>
-    <li>What is happening below the central image?</li>
-    <li>Which animals and plants symbolize winter?</li>
-    <li>Think about the season of your life you like best. How is winter, or another season, a good picture of it?</li>
+    <li>Who is in the centre? What mood does this part convey?</li>
+    <li>Look at the border below the centre. What is happening there? How is it different from the centre?</li>
+    <li>Find the bats. Which plants and animals in the picture make you think of winter?</li>
+    <li>In this series, each season is also an age of life. Which age is winter? What about spring, summer and autumn? Guess, then look at <a href="https://collections.heritage.brussels/fr/objects/36751">all four embroideries</a> on the museum’s website.</li>
   </ol>
-  <div><button class="reveal" data-t="js3">Show possible answers</button><div class="answer" id="js3">
-    <ol><li>A little girl and her grandparents. The mood is calm and quiet, like a warm family evening.</li><li>Crows are fighting with a bird.</li><li>Crows, bats and different plants.</li><li>Your own opinion. For example: winter is the evening of the year, quiet and warm indoors, like old age with the family around you.</li></ol>
-  </div></div>
+  <div><button class="reveal" data-t="js3">Show possible answers</button><div class="answer" id="js3"><ol><li>A little girl and her grandparents. It conveys a sense of calm.</li><li>Crows are fighting with a bird. The centre is calm, but below there is a fight.</li><li>The bats are hanging in the two top corners. Bats hibernate in winter. There is also ivy in the border, and the girl is holding mistletoe.</li><li>Winter is old age. Spring is childhood, summer is love, and autumn is motherhood. It is like the Sphinx’s riddle: morning, noon and evening.</li></ol></div></div>
   <p style="margin-top:26px">All the words from the jesters, with a gap-fill: <a href="../#i-vocab-29">Words from the jester</a> (Teaching Materials).</p>
 </div></section>
 <hr class="rule">
 <section class="band" id="verbs"><div class="wrap room">
-  <span class="tag">Stage 4 · Language focus 1: verbs · 10 min · teacher with class, then pairs</span>
+  <span class="tag">Stage 4 · Language focus: verbs · 14 min · whole class, then pairs</span>
   <h2>Verbs curators love</h2>
-  <p>Even in the plain, friendly labels there are words that curators just love. They rarely write that an artist "painted" or "showed" something. Study these ten verbs and you will start to notice them on every wall. The sentences are simplified from the labels.</p>
+  <p>Curators rarely write that an artist “painted” or “showed” something. They have favourite verbs. Here are six of them, with sentences simplified from the labels.</p>
   <div class="groups" id="verbGroups"></div>
+  <p><b>Depict or evoke?</b> You can see what an artwork <i>depicts</i>: it is in the picture. What it <i>evokes</i> is in your mind: a feeling, a memory, another time.</p>
   <h3>Say it</h3>
-  <p>Say each verb aloud. The mark ˈ shows the strong syllable.</p>
-  <div class="phr"><span>depict /dɪˈpɪkt/</span><span>evoke /ɪˈvəʊk/</span><span>undergo /ˌʌndəˈɡəʊ/</span><span>conceal /kənˈsiːl/</span><span>haunt /hɔːnt/</span><span>exhibit /ɪɡˈzɪbɪt/</span><span>commission /kəˈmɪʃn/</span></div>
-</div></section>
-<hr class="rule">
-<section class="band" id="materials"><div class="wrap room">
-  <span class="tag">Stage 4 · Language focus 2: media words · 5 min · teacher with class</span>
-  <h2>Materials and media</h2>
-  <p>The line under a label's title tells you what a work is made of. In this exhibition you will meet five kinds of media.</p>
-  <div class="mats" id="mats"></div>
-  <p>The full word list for each medium: <a href="../#i-vocab-28">Materials and media</a> (Teaching Materials).</p>
-  <p><b>False friend:</b> one label says a design was "created from cartoons (drawings)". In art history a <i>cartoon</i> is a full-size preparatory drawing for embroidery, tapestry or fresco. It has nothing to do with comics.</p>
+  <p>Say each verb aloud. The mark ˈ shows the strong syllable. In five of the six verbs, it is the second one.</p>
+  <div class="phr"><span>depict /dɪˈpɪkt/</span><span>evoke /ɪˈvəʊk/</span><span>conceal /kənˈsiːl/</span><span>draw on /ˈdrɔːr ɒn/</span><span>exhibit /ɪɡˈzɪbɪt/</span><span>commission /kəˈmɪʃn/</span></div>
+  <h3>Which word fits better?</h3>
+  <p>Work in pairs. Choose a verb, then say why the other one is wrong.</p>
+  <div class="quiz" data-quiz="fit"></div>
+  <details class="more4"><summary>Four more verbs, for fast finishers</summary><p><b>take inspiration from</b> = get ideas from: <i>This work takes inspiration from the four seasons.</i></p><p><b>break away from</b> = leave an old style behind: <i>His figures broke away from classical art.</i></p><p><b>undergo</b> = go through a big change: <i>Belgium underwent big changes.</i></p><p><b>haunt</b> = keep coming back in your mind: <i>Her face haunts his work.</i></p></details>
 </div></section>
 <hr class="rule">
 <section class="band" id="grammar"><div class="wrap room">
-  <span class="tag">Stage 5 · Language focus 3: the passive · 10 min · teacher with class</span>
+  <span class="tag">Stage 5 · Language focus: the passive · 12 min · whole class, then pairs</span>
   <h2>Grammar of the wall label: the passive</h2>
-  <div class="gram">
-    <div class="g"><h4>The work comes first</h4><div><p>Labels talk about the work, not about the artist, so the passive is everywhere. Form: <b>am / is / are / was / were + past participle</b>.</p><ul><li>A leopard-woman and a young man <i>are seen</i> embracing in a surreal landscape.</li><li>Crows <i>are shown</i> fighting with a bird.</li><li>A satanic figure <i>is seen</i> dancing gracefully.</li><li>Symbolist art <i>was perceived</i> as a refuge.</li></ul><p style="margin-top:10px"><b>Tip:</b> <i>is seen / is shown + -ing</i> tells you what is happening in the picture.</p></div></div>
+  <h3 style="margin-top:0">Compare</h3>
+  <div class="talk">
+    <div class="t"><h4>A</h4><p>Fernand Khnopff painted <i>Caresses</i> in 1896.</p></div>
+    <div class="t"><h4>B</h4><p><i>Caresses</i> was painted in 1896.</p></div>
   </div>
+  <p>What comes first in each sentence? Which one would you put on a wall label next to the painting, and why?</p>
+  <div><button class="reveal" data-t="cmp">Show the answer</button><div class="answer" id="cmp">In A, the artist comes first. In B, the painting comes first. Labels usually prefer B, because visitors are looking at the painting. If the artist is important too, we add <i>by</i>: <i>Caresses was painted by Fernand Khnopff.</i></div></div>
+  <h3>Two patterns to use on any label</h3>
+  <div class="gram">
+    <div class="g"><h4>The story of the work</h4><div><p><b>was / were + past participle</b></p><ul><li>The painting <i>was painted</i> in 1896.</li><li>The lectern <i>was commissioned</i> by Béthune.</li></ul></div></div>
+    <div class="g"><h4>What you see in it</h4><div><p><b>is / are + shown or seen + -ing</b></p><ul><li>Crows <i>are shown</i> fighting with a bird.</li><li>A satanic figure <i>is seen</i> dancing gracefully.</li></ul></div></div>
+  </div>
+  <h3>Try it</h3>
+  <p>Complete the sentences in the passive. For sentences 1 and 2, look at the painting.</p>
+  <figure style="margin:0;max-width:900px"><img src="../images/br-exhibition-painting.jpg" alt="Symbolist painting: women in white dresses dance around a slim tree in a deep blue garden with golden leaves" style="display:block;width:100%;height:auto"><figcaption style="font-size:19px;color:var(--soft);margin-top:8px">Constant Montald, <i>Dancing Nymphs</i> (detail), c. 1898. Royal Museums of Fine Arts of Belgium, Brussels</figcaption></figure>
+  <ol class="ex-list" id="gapsA"></ol>
+  <div class="row"><button class="solid" data-check="gapsA">Check answers</button><button class="reveal" data-show="gapsA">Show answers</button><span class="score" id="gapsA-s" aria-live="polite"></span></div>
 </div></section>
 <hr class="rule">
 <section class="band" id="practice"><div class="wrap room">
   <span class="tag">Stage 6 · Controlled practice · 8 min · individual, then pairs check</span>
-  <h2>Practice: use the verbs</h2>
-  <p>Fill each gap with the correct form of a verb from the bank. The tense is in brackets. These sentences are taken from the exhibition labels.</p>
-  <div class="bank" id="bank"></div>
-  <ol class="ex-list" id="gaps"></ol>
-  <div class="row"><button class="solid" id="check">Check answers</button><button class="reveal" id="show">Show answers</button><span id="score" aria-live="polite"></span></div>
+  <h2>Practice: finish the label</h2>
+  <p>This label is for a painting we invented. Fill each gap with a verb from the box in the correct form. <b>Two gaps need the passive.</b> Use the present for what you see in the painting, and the past for its history.</p>
+  <div class="bank"><span>commission</span><span>conceal</span><span>depict</span><span>draw on</span><span>evoke</span><span>exhibit</span></div>
+  <div class="label invented"><p class="lt"><b>The Lighthouse Keeper’s Daughter</b><br>Oil on canvas, 1899</p><p id="gapsB"></p></div>
+  <div class="row"><button class="solid" data-check="gapsB">Check answers</button><button class="reveal" data-show="gapsB">Show answers</button><span class="score" id="gapsB-s" aria-live="polite"></span></div>
 </div></section>
 <hr class="rule">
 <section class="band" id="talk"><div class="wrap room">
-  <span class="tag">Stage 7 · Freer practice · 20 min · pairs and groups</span>
-  <h2>Let's talk</h2>
+  <span class="tag">Stage 7 · Freer practice · 18 min · pairs and groups</span>
+  <h2>Let’s talk</h2>
+  <h3 style="margin-top:0">1. Describe an artwork</h3>
+  <p>Choose one of the photos. Look at it for one minute, then describe it to your partner for one minute. Use <b>two verbs</b> and <b>one passive sentence</b>. Your partner listens and counts them. Then change roles.</p>
   <div class="talk">
-    <div class="t"><h4>1. Describe a work</h4><p>Choose a painting or an object from this lesson. Describe it for one minute. Use two verbs from the list below and one passive sentence (for example <i>A man is seen…</i>).</p></div>
-    <div class="t"><h4>2. A refuge from the world</h4><p>The Symbolists saw art as "a refuge from the ugliness of the modern world". (A <i>refuge</i> is a safe place.) Where do you go when you want to escape? Is art a refuge for you? Try to use a verb from the list.</p></div>
+    <div class="t"><h4>What it is</h4><p>This is a painting / sculpture / drawing by… It was made in…</p></div>
+    <div class="t"><h4>What you see</h4><p>It depicts… In the foreground, … is shown …ing.</p></div>
+    <div class="t"><h4>What you feel</h4><p>It evokes… It conveys a sense of… It reminds me of…</p></div>
   </div>
-  <h3>Describe an artwork</h3>
-  <p>One work for each medium from the Materials section. Look at the photo for one minute, then describe it. Say what it is, what it is made of, what you see, and what it makes you feel.</p>
+  <div><button class="reveal" data-t="model">Show a model answer</button><div class="answer" id="model">This is a painting by Constant Montald. It was painted around 1898. It depicts women in white dresses in a dark blue garden. Some of them are shown dancing around a slim tree, and another woman is seen standing on the right. Her hands conceal part of her face. The blue and the gold evoke an old fairy tale for me. I like it because it is quiet, but it is not sad.</div></div>
   <div class="gal">
     <figure><img src="../images/br-exhibition-painting.jpg" alt="Constant Montald, Dancing Nymphs (detail), c. 1898"><figcaption><b>Painting</b><span>What do you see in the foreground and in the background? Which colours are used? What mood does it create?</span></figcaption></figure>
     <figure><img src="../images/br-minne-sculpture.jpg" alt="A white plaster sculpture of five kneeling figures around a round basin, George Minne"><figcaption><b>Sculpture</b> <i>George Minne (1866–1941)</i><span>How many figures are there? What position are they in? What is the sculpture made of? What do the figures seem to feel?</span></figcaption></figure>
     <figure><img src="../images/br-interior-room.jpg" alt="A room set with Art Nouveau furniture: a wooden cabinet with vases, a table, two chairs and a poster on a yellow wall"><figcaption><b>Interior design</b><span>What furniture can you see? What is it made of? How is the room arranged? What would it be like to live here?</span></figcaption></figure>
     <figure><img src="../images/br-textile-room.jpg" alt="A dark green room with a colourful hanging in the centre, a desk and chair, a sofa, a small bronze sculpture and a landscape painting"><figcaption><b>Textiles</b><span>Look at the colourful hanging in the middle of the wall. What colours and shapes can you see? What is happening in the scene? How does it go with the furniture around it?</span></figcaption></figure>
-    <figure><img src="../images/br-works-on-paper.jpg" alt="A framed watercolour design for a door in Art Nouveau style, with the words Exposition du Congo, projet de porte pour la section ethnographique"><figcaption><b>Graphic media</b> <i>Design for a door, Congo exhibition</i><span>What is it a drawing of? Which materials can you see (paper, pencil, watercolour)? Which shapes and colours are used? Why do you think an artist made a drawing before the real object?</span></figcaption></figure>
+    <figure><img src="../images/br-works-on-paper.jpg" alt="A framed watercolour design for a door in Art Nouveau style, with the words Exposition du Congo, projet de porte pour la section ethnographique"><figcaption><b>Graphic media</b> <i>Design for a door, for a colonial exhibition about the Congo</i><span>What is it a drawing of? Which materials can you see (paper, pencil, watercolour)? Which shapes and colours are used? Why do you think an artist made a drawing before the real object?</span></figcaption></figure>
   </div>
-  <h3>Verbs from today</h3>
-  <div class="phr"><span>depict</span><span>evoke</span><span>draw on</span><span>take inspiration from</span><span>undergo</span><span>break away from</span><span>conceal</span><span>haunt</span><span>exhibit</span><span>commission</span></div>
-  <h3>Useful phrases at an exhibition</h3>
-  <div class="phr"><span>What I notice is…</span><span>It reminds me of…</span><span>I really like…</span><span>Maybe it shows…</span><span>The label says that…</span><span>I don't agree, because…</span></div>
+  <div class="wordbox"><span class="wtag">What is it made of?</span>The line under a label’s title tells you. The full word list for each photo: <a href="../#i-vocab-28">Materials and media</a>.<span style="display:block;margin-top:8px"><b>False friend:</b> in art history a <i>cartoon</i> is a full-size drawing for an embroidery, a tapestry or a fresco. It has nothing to do with comics.</span></div>
+  <h3>2. A refuge from the world</h3>
+  <p>The Symbolists saw art as “a refuge from the ugliness of the modern world”. (A <i>refuge</i> is a safe place.) Talk in groups:</p>
+  <ul>
+    <li>Where do you go when you want to escape?</li>
+    <li>Is art a refuge for you? Which artwork, film or song?</li>
+    <li>Should art help us to escape from problems, or show them?</li>
+  </ul>
+  <h3>Useful phrases</h3>
+  <div class="phr"><span>What I notice is…</span><span>It reminds me of…</span><span>I really like…</span><span>Maybe it shows…</span><span>The label says that…</span><span>I don’t agree, because…</span></div>
 </div></section>
 <hr class="rule">
 <section class="band" id="feedback"><div class="wrap room">
-  <span class="tag">Stage 8 · Feedback · 5 min · teacher with class</span>
+  <span class="tag">Stage 8 · Feedback · 6 min · teacher with class</span>
   <h2>Feedback</h2>
   <ol>
     <li><b>Content.</b> Tell the class one interesting thing your partner said about their artwork.</li>
     <li><b>Language.</b> Your teacher writes three sentences from the speaking on the board. Which ones are correct? Fix the others, in pairs.</li>
-    <li><b>Check yourself.</b> I can describe a work for one minute. I can use one passive sentence. I can use two verbs from the lesson.</li>
+    <li><b>Check yourself.</b> I can describe an artwork for one minute. I can use two of the curators’ verbs. I can use one passive sentence.</li>
   </ol>
 </div></section>
 
@@ -373,7 +387,15 @@ footer{font-size:19px;color:var(--soft)}
   <span class="tag">B1 · homework</span>
   <h2>Homework: read the opening text</h2>
   <p>This is the text at the entrance of the exhibition. Read it at home, then answer the three questions. Use a dictionary only for words that stop you from understanding the main idea.</p>
-  <figure style="margin:0;max-width:560px"><img src="../images/br-opening-text.jpg" alt="The opening wall text of the exhibition, titled Brussels and the Arts" style="display:block;width:100%;height:auto"><figcaption style="font-size:19px;color:var(--soft);margin-top:8px">The opening wall text of the exhibition: <i>Brussels and the Arts</i></figcaption></figure>
+  <div class="quote walltext" style="max-width:none;padding:26px 30px">
+    <h3 style="margin:0 0 14px">Brussels and the Arts</h3>
+    <p>Circa 1900, Brussels hosted a large number of exhibitions, offering artists both a platform and visibility. In addition to the official salon—held every three years—independent art associations supporting the new forms of uninhibited artistic expression proliferated from the 1890s onwards. These included La Libre Esthétique, Pour l’Art, and Le Sillon.</p>
+    <p>While official salons displayed almost a thousand works in a dense layout, these new artistic circles privileged shows limited to around one hundred pieces, all of which were displayed in a linear fashion. This novel approach to scenography marked a veritable revolution in the aesthetic experience.</p>
+    <p>Characterized by their openness to international trends and diverse movements—ranging from Neo-Impressionism to Symbolism—these salons also highlighted works on paper and promoted the rise of the applied arts. With the support of well-known figures on the artistic landscape, like Octave Maus and Edmond Picard, they also fostered a dialogue between the different art forms, giving a special place to music through the organization of concerts.</p>
+    <p>In this way, Brussels became an important crossroads and a showcase for modern artistic creation.</p>
+    <p class="tag" style="margin:14px 0 0">The opening wall text of the exhibition <i>Brussels 1900</i>, Petit Palais, Paris</p>
+  </div>
+  <div class="wordbox" style="max-width:none"><span class="wtag">Words that may stop you</span><b>circa</b> = about &nbsp;·&nbsp; <b>proliferate</b> = quickly grow in number &nbsp;·&nbsp; <b>privilege</b> (verb) = prefer &nbsp;·&nbsp; <b>novel</b> (adjective) = new &nbsp;·&nbsp; <b>foster</b> = help something to grow</div>
   <ol>
     <li>Which three art associations does the text name?</li>
     <li>How many works did the official salons show, and how many did the new associations show?</li>
@@ -386,40 +408,41 @@ footer{font-size:19px;color:var(--soft)}
 
 <script>
 {
-const esc=s=>s;
+const $=i=>document.getElementById(i);
 const verbs=[
- ["Showing",[["depict","show something in a picture","Ensor <em>depicts himself</em> painting in his studio."],["evoke","make you think of something","Each painting <em>evokes</em> old Flemish art."]]],
- ["Where ideas come from",[["draw on","use something as a source","The artist <em>draws on</em> old magazines."],["take inspiration from","get ideas from","This work <em>takes inspiration from</em> the four seasons."]]],
- ["Change",[["undergo","go through a big change","Belgium <em>underwent</em> big changes."],["break away from","leave an old style behind","His figures <em>broke away from</em> classical art."]]],
- ["Mood and effect",[["conceal","hide","Soft caresses <em>conceal</em> sharp claws."],["haunt","keep coming back in your mind","Her face <em>haunts</em> his work."]]],
- ["The art world",[["exhibit","show in a gallery","Khnopff <em>exhibited</em> this bust in 1898."],["commission","ask an artist to make something","Béthune <em>commissioned</em> Wolfers to make a lectern."]]]
+ ["In the picture",[["depict","show something in a picture","Ensor <em>depicts himself</em> painting in his studio."],["conceal","hide","Soft caresses <em>conceal</em> sharp claws."]]],
+ ["Behind the picture",[["evoke","make you think of or feel something","Each painting <em>evokes</em> old Flemish art."],["draw on","use something as a source","The artist <em>draws on</em> old magazines."]]],
+ ["The art world",[["exhibit","show in a museum or gallery","Khnopff <em>exhibited</em> this bust in 1898."],["commission","pay an artist to make something for you","Béthune <em>commissioned</em> Wolfers to make a lectern."]]]
 ];
-const mats=[
- ["Painting","oil on canvas<span class='fr'>*</span>, canvas, panel, polyptych, frieze, colour palette"],
- ["Sculpture","bronze, marble, plaster, wood, ivory, bust, base, polychromy, editions and versions"],
- ["Graphic media","charcoal, pastel, coloured chalk, pencil, ink, watercolour, wash<span class='fr'>*</span>, gouache<span class='fr'>*</span>, cartoon, poster, colour lithograph<span class='fr'>*</span>, illustration, frontispiece, binding, engraver, printmaker"],
- ["Precious objects","silver, silversmith, precious stones, onyx, enamel<span class='fr'>*</span>, baroque pearls<span class='fr'>*</span>, rubies<span class='fr'>*</span>"],
- ["Textiles and interiors","embroidery on silk<span class='fr'>*</span>, textile art, oak lectern, woodwork, partitions, openwork motif, sgraffito"]
-];
-const gaps=[
- ["In this work, Ensor"," himself painting in his studio.","depicts","present"],
- ["Khnopff"," this bust in 1898.","exhibited","past"],
- ["Belgium"," profound transformations.","underwent","past"],
- ["Béthune"," Wolfers to create a majestic oak lectern.","commissioned","past"]
-];
-const bankWords=["commission","depict","exhibit","undergo"];
-const box=(d)=>d.map(([h,items])=>`<div class="grp"><h4>${h}</h4><ul>${items.map(([w,g,e])=>`<li><span class="w">${w}</span> <span class="gl">= ${g}</span><span class="ex">${e}</span></li>`).join('')}</ul></div>`).join('');
-document.getElementById('verbGroups').innerHTML=box(verbs);
-document.getElementById('mats').innerHTML=mats.map(([h])=>`<div class="mat"><h4>${h}</h4></div>`).join('');
-document.getElementById('bank').innerHTML=bankWords.map(w=>`<span>${w}</span>`).join('');
-document.getElementById('gaps').innerHTML=gaps.map(([a,b],i)=>`<li>${a} <input id="g${i}" aria-label="Gap ${i+1}" autocomplete="off" spellcheck="false">${b} <span class="tag">(${gaps[i][3]})</span></li>`).join('');
-const inputs=gaps.map((g,i)=>document.getElementById('g'+i));
-document.getElementById('check').addEventListener('click',()=>{
-  let n=0;inputs.forEach((el,i)=>{const ok=el.value.trim().toLowerCase()===gaps[i][2];el.classList.toggle('ok',ok);el.classList.toggle('no',!ok&&el.value.trim()!=='');if(ok)n++;});
-  document.getElementById('score').textContent=`${n} of ${gaps.length} correct`;
-});
-document.getElementById('show').addEventListener('click',()=>{inputs.forEach((el,i)=>{el.value=gaps[i][2];el.classList.add('ok');el.classList.remove('no');});document.getElementById('score').textContent='';});
-document.querySelectorAll('.reveal[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById(b.dataset.t);const on=a.classList.toggle('on');b.textContent=on?'Hide':({sphinx:'Show the answer',rel:'Show a possible answer',hw:'Show the answers',js2:'Show possible answers',js3:'Show possible answers',det:'Show the answers'}[b.dataset.t]||'Fix it');}));
+$('verbGroups').innerHTML=verbs.map(([h,it])=>`<div class="grp"><h4>${h}</h4><ul>${it.map(([w,g,e])=>`<li><span class="w">${w}</span> <span class="gl">= ${g}</span><span class="ex">${e}</span></li>`).join('')}</ul></div>`).join('');
+const quiz={
+ gist:[["",["A fight with a monster","An old story told in a new way","A portrait of the artist’s sister"],1,"The text tells the myth first, then shows how Khnopff changes it. The monster and the sister are in the text, but each is only one part."]],
+ fit:[
+  ["This poster ___ a woman in a yellow dress.",["depicts","evokes"],0,"You can see the woman in the picture."],
+  ["The empty grey streets ___ a feeling of loneliness.",["conceal","evoke"],1,"The feeling is in your mind. <i>Conceal</i> means hide."],
+  ["Her long hair ___ half of her face.",["conceals","depicts"],0,"We can’t see half of her face: the hair hides it."],
+  ["For this costume, the designer ___ old family photos.",["commissioned","drew on"],1,"The photos were a source of ideas. You <i>commission</i> new work."],
+  ["A rich family ___ the artist to paint their children.",["commissioned","exhibited"],0,"The family paid for a new work: <i>commission someone to do something</i>."],
+  ["The gallery ___ her early drawings for the first time in 2019.",["commissioned","exhibited"],1,"The drawings already existed. The gallery showed them."]]
+};
+const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+document.querySelectorAll('[data-quiz]').forEach(el=>{quiz[el.dataset.quiz].forEach(([t,o,k,why],n)=>{
+ const d=document.createElement('div');d.className='qi';const many=quiz[el.dataset.quiz].length>1;
+ d.innerHTML=(t?`<p>${many?'<b>'+(n+1)+'.</b> ':''}${t}</p>`:'')+'<div class="opts"></div><p class="why" aria-live="polite">'+why+'</p>';
+ mix(o.map((x,i)=>i)).forEach(i=>{const b=document.createElement('button');b.type='button';b.textContent=o[i];b.onclick=()=>{if(i===k){b.classList.add('ok');d.querySelector('.why').classList.add('on')}else b.classList.add('no')};d.querySelector('.opts').append(b)});
+ el.append(d)})});
+const gaps={
+ gapsA:[["Women in white ___ dancing around a tree.","show",["are shown"]],["Another woman ___ standing on the right.","see",["is seen"]],["The painting ___ by Constant Montald.","paint",["was painted"]],["Khnopff’s bust ___ in 1898.","exhibit",["was exhibited"]],["The four silk embroideries ___ between 1900 and 1903.","make",["were made"]]],
+ gapsB:[["was commissioned"],["depicts"],["conceals"],["drew on"],["evoke"],["was exhibited"]]
+};
+const inp=(k,i)=>`<input id="${k}${i}" aria-label="Gap ${i+1}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
+$('gapsA').innerHTML=gaps.gapsA.map(([t,v],i)=>`<li>${t.replace('___',inp('gapsA',i))} <span class="tag">(${v})</span></li>`).join('');
+const label="This large painting (1) ___ by a rich family from Antwerp. It (2) ___ a girl on a beach at night. A big hat (3) ___ her eyes, so we cannot read her face. For this work, the artist (4) ___ the stories of old sailors. The cold blues and greys (5) ___ silence and waiting. The painting (6) ___ in Brussels in 1901, and the public loved it.";
+let q=0;$('gapsB').innerHTML=label.replace(/___/g,()=>inp('gapsB',q++));
+const ans=(k,i)=>k==='gapsA'?gaps.gapsA[i][2]:gaps.gapsB[i],clean=v=>v.trim().toLowerCase().replace(/\s+/g,' ');
+document.querySelectorAll('[data-check]').forEach(b=>b.onclick=()=>{const k=b.dataset.check;let n=0;gaps[k].forEach((_,i)=>{const e=$(k+i),ok=ans(k,i).includes(clean(e.value));e.classList.toggle('ok',ok);e.classList.toggle('no',!ok&&e.value.trim()!=='');if(ok)n++});$(k+'-s').textContent=`${n} of ${gaps[k].length} correct`});
+document.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{const k=b.dataset.show;gaps[k].forEach((_,i)=>{const e=$(k+i);e.value=ans(k,i)[0];e.classList.add('ok');e.classList.remove('no')});$(k+'-s').textContent=''});
+document.querySelectorAll('.reveal[data-t]').forEach(b=>{const l=b.textContent;b.onclick=()=>{b.textContent=$(b.dataset.t).classList.toggle('on')?'Hide':l}});
 }
 </script>
 </body>
