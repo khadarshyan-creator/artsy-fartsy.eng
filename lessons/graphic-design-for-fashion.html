@@ -902,5 +902,6 @@ const fit=()=>{b.style.removeProperty('--tf');if(!matchMedia('(min-width:700px)'
 const z=b.currentCSSZoom||1,top=()=>b.getBoundingClientRect().bottom-sec.getBoundingClientRect().top;
 for(let f=23;f>=14;f-=.25){b.style.setProperty('--tf',(f/z)+'px');if(top()<=innerHeight-14)break}};
 fit();addEventListener('load',fit);addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit)})()</script>
+<script src="sticky-notes.js" defer></script>
 </body>
 </html>

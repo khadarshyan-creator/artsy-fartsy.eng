@@ -365,5 +365,6 @@ document.getElementById('gapCheck').addEventListener('click',function(){var ok=0
 var hw=document.getElementById('hw');hw.addEventListener('input',function(){var w=hw.value.trim().split(/\s+/).filter(function(x){return x}).length;var e=document.getElementById('wc');e.textContent=w+' words · target 150–180';e.classList.toggle('ok',w>=150&&w<=180)});
 })();
 </script>
+<script src="sticky-notes.js" defer></script>
 </body>
 </html>
