@@ -215,7 +215,7 @@ footer{font-size:19px;color:var(--soft)}
 .qi button:hover{background:#d3cbee}.qi button.ok{background:var(--ink);color:#fff}.qi button.no{border-color:#b3261e;color:#b3261e;text-decoration:line-through}
 .qi .why{display:none;margin:10px 0 0;font-weight:500}.qi .why.on{display:block}
 .more4{background:var(--card);border:1px solid var(--line);padding:14px 20px;margin-top:10px}.more4 summary{cursor:pointer;font-weight:600}.more4 p{margin:10px 0 0;max-width:none}
-.score{font-weight:600}.walltext p{max-width:none;margin:0 0 12px}
+.score{font-weight:600}.walltext p{max-width:none;margin:0 0 12px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:24px 32px;align-items:start}.walltext .n{display:inline-block;min-width:1.45em;height:1.45em;line-height:1.45em;border-radius:50%;background:#51477a;color:#fff;text-align:center;font-size:.78em;margin-right:.4em;font-weight:600}#gapsC{list-style:none;margin:10px 0 18px;padding:0}#gapsC li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;margin:0;padding:12px 0;border-top:1px solid var(--line)}#gapsC input{width:2.4em;min-width:0;height:2em;box-sizing:border-box;padding:0;text-align:center;margin:0;font-size:1em;font-weight:600}
 .invented{box-shadow:none;max-width:none;padding:24px 28px}.invented p{max-width:none;margin:0;line-height:2.3}.invented .lt{line-height:1.5;margin-bottom:12px}
 .invented input{font:inherit;font-size:19px;width:10.5em;max-width:100%;border:0;border-bottom:2px solid var(--ink);background:transparent;color:var(--ink);padding:2px 4px;margin:0 4px}
 .invented input.ok,.ex-list input.ok{border-color:var(--ok);color:var(--ok)}.invented input.no{border-color:#b3261e;color:#b3261e}
@@ -339,9 +339,10 @@ footer{font-size:19px;color:var(--soft)}
 <section class="band" id="practice"><div class="wrap room">
   <span class="tag">Stage 6 · Controlled practice · 8 min · individual, then pairs check</span>
   <h2>Practice: finish the label</h2>
-  <p>This label is for a painting we invented. Fill each gap with a verb from the box in the correct form. <b>Two gaps need the passive.</b> Use the present for what you see in the painting, and the past for its history.</p>
-  <div class="bank"><span>commission</span><span>conceal</span><span>depict</span><span>draw on</span><span>evoke</span><span>exhibit</span></div>
-  <div class="label invented"><p class="lt"><b>The Lighthouse Keeper’s Daughter</b><br>Oil on canvas, 1899</p><p id="gapsB"></p></div>
+  <p>Here is a label for Montald’s painting. Look at this detail, then fill each gap with a verb from the box in the correct form. <b>Two gaps need the passive.</b> Use the present for what you see in the painting, and the past for its history.</p>
+  <div class="bank"><span>conceal</span><span>depict</span><span>draw on</span><span>evoke</span><span>exhibit</span><span>see</span></div>
+  <figure style="margin:0;max-width:640px"><img src="../images/br-montald-detail.jpg" alt="Detail of a Symbolist painting: on the left, three women in white dance around a slim flowering tree; on the right, another woman in white stands with her hands near her face" style="display:block;width:100%;height:auto"></figure>
+  <div class="label invented"><p class="lt"><b>Constant Montald, <i>Dancing Nymphs</i></b><br>Oil and tempera on canvas, c. 1898</p><p id="gapsB"></p></div>
   <div class="row"><button class="solid" data-check="gapsB">Check answers</button><button class="reveal" data-show="gapsB">Show answers</button><span class="score" id="gapsB-s" aria-live="polite"></span></div>
 </div></section>
 <hr class="rule">
@@ -355,7 +356,7 @@ footer{font-size:19px;color:var(--soft)}
     <div class="t"><h4>What you see</h4><p>It depicts… In the foreground, … is shown …ing.</p></div>
     <div class="t"><h4>What you feel</h4><p>It evokes… It conveys a sense of… It reminds me of…</p></div>
   </div>
-  <div><button class="reveal" data-t="model">Show a model answer: Montald’s painting from Stage 5</button><div class="answer" id="model">This is a painting by Constant Montald. It was painted around 1898. It depicts women in white dresses in a dreamlike garden. On the left, some of them are shown dancing around a slim tree. In the middle, another woman is seen picking flowers. A big golden tree almost conceals a woman on the right. The blue and the gold evoke an old fairy tale for me. I like it because it is quiet, but it is not sad.</div></div>
+  <div><button class="reveal" data-t="model">Show a model answer: Khnopff’s <i>Caresses</i> from Stage 1</button><div class="answer" id="model">This is a painting by Fernand Khnopff. It was painted in 1896. It depicts a young man and a creature with a woman’s head and a leopard’s body. They are shown cheek to cheek in a dry, empty landscape. Her eyes are closed, and her soft paws conceal sharp claws. In the background, I can see two blue columns. It evokes a strange dream. I like it because I can’t decide if it is a love story or a trap.</div></div>
   <div class="gal">
     <figure><img src="../images/br-combaz-poster.jpg" alt="Art Nouveau poster in red, green and cream: a woman in a long dress picks fruit from a tree and holds a basket; below, red lettering in French"><figcaption><b>Poster</b> Gisbert Combaz, <i>La Libre Esthétique</i>, 1895. Colour lithograph on paper<span>What is the woman doing? Which colours are used? Would this poster make you visit the show?</span></figcaption></figure>
     <figure><img src="../images/br-spilliaert-bird.jpg" alt="Dark drawing: a black figure leans over a curved railing by the sea, hair blown sideways by the wind"><figcaption><b>Drawing</b> Léon Spilliaert, <i>Bird of Prey</i>, 1902. Pencil, ink, watercolour and charcoal on paper<span>Where is the figure? What is the weather like? Why do you think it is called <i>Bird of Prey</i>?</span></figcaption></figure>
@@ -390,23 +391,34 @@ footer{font-size:19px;color:var(--soft)}
 <hr class="rule">
 <section class="band" id="homework"><div class="wrap room">
   <span class="tag">B1 · homework</span>
-  <h2>Homework: read the opening text</h2>
-  <p>This is the text at the entrance of the exhibition. Read it at home, then answer the three questions. Use a dictionary only for words that stop you from understanding the main idea.</p>
-  <div class="quote walltext" style="max-width:none;padding:26px 30px">
+  <h2>Homework: write the label</h2>
+  <p>Choose one of the <a href="#talk">six works from Stage 7</a> and write its label in 50–60 words. Use <b>two of the curators’ verbs</b> and <b>one passive sentence</b>. The label in <a href="#practice">Stage 6</a> can be your model.</p>
+  <ul>
+    <li>Start with the title, the artist, the date and the material.</li>
+    <li>Say what we can see, and what it evokes.</li>
+    <li>Write in plain English, so that every visitor can understand it.</li>
+  </ul>
+  <h3>Extra, B2+: museum English, plain English</h3>
+  <p>Here is the text from the entrance of the exhibition. It is hard, even for native speakers. Next to it, the same ideas are in plain English, but in the wrong order.</p>
+  <p><b>1. Match.</b> Seven sentences in the museum’s text have a number. Write the right number next to each plain sentence.</p>
+  <div class="two">
+  <div class="quote walltext" style="max-width:none;padding:26px 30px"><span class="tag">Museum English</span>
     <h3 style="margin:0 0 14px">Brussels and the Arts</h3>
-    <p>Circa 1900, Brussels hosted a large number of exhibitions, offering artists both a platform and visibility. In addition to the official salon—held every three years—independent art associations supporting the new forms of uninhibited artistic expression proliferated from the 1890s onwards. These included La Libre Esthétique, Pour l’Art, and Le Sillon.</p>
-    <p>While official salons displayed almost a thousand works in a dense layout, these new artistic circles privileged shows limited to around one hundred pieces, all of which were displayed in a linear fashion. This novel approach to scenography marked a veritable revolution in the aesthetic experience.</p>
-    <p>Characterized by their openness to international trends and diverse movements—ranging from Neo-Impressionism to Symbolism—these salons also highlighted works on paper and promoted the rise of the applied arts. With the support of well-known figures on the artistic landscape, like Octave Maus and Edmond Picard, they also fostered a dialogue between the different art forms, giving a special place to music through the organization of concerts.</p>
-    <p>In this way, Brussels became an important crossroads and a showcase for modern artistic creation.</p>
+    <p><b class="n">1</b>Circa 1900, Brussels hosted a large number of exhibitions, offering artists both a platform and visibility. <b class="n">2</b>In addition to the official salon—held every three years—independent art associations supporting the new forms of uninhibited artistic expression proliferated from the 1890s onwards. These included La Libre Esthétique, Pour l’Art, and Le Sillon.</p>
+    <p><b class="n">3</b>While official salons displayed almost a thousand works in a dense layout, these new artistic circles privileged shows limited to around one hundred pieces, all of which were displayed in a linear fashion. <b class="n">4</b>This novel approach to scenography marked a veritable revolution in the aesthetic experience.</p>
+    <p><b class="n">5</b>Characterized by their openness to international trends and diverse movements—ranging from Neo-Impressionism to Symbolism—these salons also highlighted works on paper and promoted the rise of the applied arts. <b class="n">6</b>With the support of well-known figures on the artistic landscape, like Octave Maus and Edmond Picard, they also fostered a dialogue between the different art forms, giving a special place to music through the organization of concerts.</p>
+    <p><b class="n">7</b>In this way, Brussels became an important crossroads and a showcase for modern artistic creation.</p>
     <p class="tag" style="margin:14px 0 0">The opening wall text of the exhibition <i>Brussels 1900</i>, Petit Palais, Paris</p>
   </div>
-  <div class="wordbox" style="max-width:none"><span class="wtag">Words that may stop you</span><b>circa</b> = about &nbsp;·&nbsp; <b>proliferate</b> = quickly grow in number &nbsp;·&nbsp; <b>privilege</b> (verb) = prefer &nbsp;·&nbsp; <b>novel</b> (adjective) = new &nbsp;·&nbsp; <b>foster</b> = help something to grow</div>
-  <ol>
-    <li>Which three art associations does the text name?</li>
-    <li>How many works did the official salons show, and how many did the new associations show?</li>
-    <li>Which two people supported the associations, and what special place did they give to music?</li>
-  </ol>
-  <div><button class="reveal" data-t="hw">Show the answers</button><div class="answer" id="hw"><ol><li>La Libre Esthétique, Pour l'Art and Le Sillon.</li><li>The official salons showed almost a thousand works. The new associations showed around one hundred.</li><li>Octave Maus and Edmond Picard. They gave music a special place by organizing concerts.</li></ol></div></div>
+  <div class="plain"><span class="tag">Plain English</span>
+    <ul id="gapsC"></ul>
+    <div class="row"><button class="solid" data-check="gapsC">Check answers</button><button class="reveal" data-show="gapsC">Show answers</button><span class="score" id="gapsC-s" aria-live="polite"></span></div>
+  </div>
+  </div>
+  <p><b>2. Find the museum’s word.</b> Which words in the museum’s text mean…?</p>
+  <div class="phr"><span>about (a date)</span><span>new</span><span>preferred</span><span>quickly grew in number</span><span>helped something to grow</span></div>
+  <div><button class="reveal" data-t="hw">Show the words</button><div class="answer" id="hw">about = circa · new = novel · preferred = privileged · quickly grew in number = proliferated · helped something to grow = fostered</div></div>
+  <p><b>3. Decide.</b> Which version would you put on the museum wall, and why?</p>
 </div></section>
 <hr class="rule">
 <footer class="band"><div class="wrap">Lesson by Daria Khadyshyan · English for the artsy-fartsy · Quotations from the exhibition's English wall labels, used for teaching.</div></footer>
@@ -438,16 +450,18 @@ document.querySelectorAll('[data-quiz]').forEach(el=>{quiz[el.dataset.quiz].forE
  el.append(d)})});
 const gaps={
  gapsA:[["Women in white ___ dancing around a tree.","show",["are shown"]],["Another woman ___ picking flowers on the grass.","see",["is seen"]],["The painting ___ by Constant Montald.","paint",["was painted"]],["Khnopff’s bust ___ in 1898.","exhibit",["was exhibited"]],["The four silk embroideries ___ between 1900 and 1903.","make",["were made"]]],
- gapsB:[["was commissioned"],["depicts"],["conceals"],["drew on"],["evoke"],["was exhibited"]]
+ gapsC:[["4"],["1"],["6"],["3"],["7"],["2"],["5"]],
+ gapsB:[["depicts"],["is seen"],["conceal"],["drew on"],["evoke"],["was exhibited"]]
 };
 const inp=(k,i)=>`<input id="${k}${i}" aria-label="Gap ${i+1}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
 $('gapsA').innerHTML=gaps.gapsA.map(([t,v],i)=>`<li>${t.replace('___',inp('gapsA',i))} <span class="tag">(${v})</span></li>`).join('');
-const label="This large painting (1) ___ by a rich family from Antwerp. It (2) ___ a girl on a beach at night. A big hat (3) ___ her eyes, so we cannot read her face. For this work, the artist (4) ___ the stories of old sailors. The cold blues and greys (5) ___ silence and waiting. The painting (6) ___ in Brussels in 1901, and the public loved it.";
+const label="This painting (1) ___ women in long white dresses in a dreamlike garden. On the left, three of them are dancing around a tree. Another woman (2) ___ standing on the right. Her hands (3) ___ part of her face, so we do not know what she feels. For the soft, matt surface, the artist (4) ___ the frescoes of the Italian Renaissance. The deep blue and the gold (5) ___ an old fairy tale. In 2026, the painting (6) ___ at the Petit Palais in Paris.";
 let q=0;$('gapsB').innerHTML=label.replace(/___/g,()=>inp('gapsB',q++));
-const ans=(k,i)=>k==='gapsA'?gaps.gapsA[i][2]:gaps.gapsB[i],clean=v=>v.trim().toLowerCase().replace(/\s+/g,' ');
+$('gapsC').innerHTML=["This new way of showing art completely changed how people looked at it.","Around 1900, there were many exhibitions in Brussels. Artists could show their work there and become known.","Octave Maus, Edmond Picard and other well-known people helped these shows. Different arts met there, and there were concerts too.","The official shows had almost 1,000 works, all close together. The new groups preferred small shows, with about 100 works in a line.","So Brussels became an important place for modern art.","There was a big official show every three years. But from the 1890s, more and more independent art groups appeared. They supported artists who wanted to work freely.","The new shows were open to different styles and to ideas from other countries. They also showed works on paper, and they helped design and crafts to become more important."].map((t,i)=>`<li>${inp('gapsC',i).replace('Gap '+(i+1),'Number for plain sentence '+(i+1)).replace('<input','<input inputmode="numeric" maxlength="1"')}<span>${t}</span></li>`).join('');
+const ans=(k,i)=>k==='gapsA'?gaps.gapsA[i][2]:gaps[k][i],clean=v=>v.trim().toLowerCase().replace(/\s+/g,' ');
 document.querySelectorAll('[data-check]').forEach(b=>b.onclick=()=>{const k=b.dataset.check;let n=0;gaps[k].forEach((_,i)=>{const e=$(k+i),ok=ans(k,i).includes(clean(e.value));e.classList.toggle('ok',ok);e.classList.toggle('no',!ok&&e.value.trim()!=='');if(ok)n++});$(k+'-s').textContent=`${n} of ${gaps[k].length} correct`});
 document.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{const k=b.dataset.show;gaps[k].forEach((_,i)=>{const e=$(k+i);e.value=ans(k,i)[0];e.classList.add('ok');e.classList.remove('no')});$(k+'-s').textContent=''});
-document.querySelectorAll('.reveal[data-t]').forEach(b=>{const l=b.textContent;b.onclick=()=>{b.textContent=$(b.dataset.t).classList.toggle('on')?'Hide':l}});
+document.querySelectorAll('.reveal[data-t]').forEach(b=>{const l=b.innerHTML;b.onclick=()=>{b.innerHTML=$(b.dataset.t).classList.toggle('on')?'Hide':l}});
 }
 </script>
 <script src="sticky-notes.js" defer></script>
