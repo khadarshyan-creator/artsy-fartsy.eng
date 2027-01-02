@@ -34,6 +34,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin-top:22px}
 .axes div{border-top:1px solid var(--ink);padding-top:8px}
 .axes h5{margin:0 0 4px;font:600 18px Outfit}.axes p{font-size:18px;color:var(--soft)}
+.objs{margin-top:22px;border-top:1px solid var(--ink);padding-top:8px;max-width:70ch}.objs h5{margin:0 0 4px;font:600 18px Outfit}.objs ul{margin:0;padding-left:20px;font-size:18px;color:var(--soft)}.objs li{margin:2px 0}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .chip{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:18px}
 .chip.a{background:var(--ink);color:var(--bg)}
@@ -125,84 +126,66 @@ td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
 td.k{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}
 @media(max-width:700px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--ink);padding:10px 0}td{border:0;padding:3px 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
-.qcard{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.qnum{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}.qtext{font-weight:500;font-size:21px}
-.reveal{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;min-height:44px}.reveal:hover{background:var(--ink);color:var(--bg)}
-.phrase{display:none;font-style:italic}.phrase.open{display:block}
-.closing{font-size:22px;font-weight:500}
-.fru{font-weight:500}
-.matchwrap{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}@media(max-width:560px){.matchwrap{grid-template-columns:1fr}}
-.tile.done{background:#e3f1e8;color:var(--ok);border-color:transparent;cursor:default}
-.tile.shake{border-color:var(--wrong)}
-.matchfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px}
-.readwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}@media(max-width:820px){.readwrap{grid-template-columns:1fr}}
-.read-body{display:grid;gap:14px;font-size:21px;line-height:1.7}.read-body p{max-width:none}
-.gl{border:0;border-bottom:2px solid var(--acc);background:rgba(139,135,83,.18);padding:0 2px;font:inherit;color:inherit;cursor:pointer}.gl.seen{background:transparent;border-bottom-color:var(--ok)}
-.glpanel{background:var(--card);border:1px solid var(--line);padding:18px 20px;position:sticky;top:16px;display:grid;gap:8px}
-.glpanel h3{color:var(--acc)}.glhint,.def{color:var(--soft);font-size:19px}.def{color:var(--ink);font-weight:500}.glmeta{font-size:18px;color:var(--soft)}
-.srcline{font-size:18px;color:var(--soft)}
-.quizwrap{display:grid;gap:22px}
-.stem{font-weight:600;font-size:21px;margin-bottom:10px}
-.opts{display:grid;gap:8px}
-.opt{display:flex;gap:12px;text-align:left;background:var(--card);border:1px solid var(--ink);border-radius:12px;padding:11px 14px;min-height:44px}
-.opt .k{font-family:"Bebas Neue";font-size:24px;color:var(--acc);line-height:1.2}
-.opt:hover{background:var(--ink);color:var(--bg)}.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}.opt.no{background:var(--wrong);border-color:var(--wrong);color:#fff}.opt.ok .k,.opt.no .k{color:#fff}
-.fb{display:none;margin-top:10px;font-size:19px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.fb.show{display:block}
-#tfWrap{border-top:1px solid var(--ink)}
-.tfrow{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
-.tfrow>div:first-child{flex:1 1 360px}.stmt{font-weight:500;font-size:21px}
-.ev{display:none;margin-top:8px;font-size:19px;color:var(--soft);border-left:3px solid var(--acc);padding-left:10px}.ev.show{display:block}
-.tfbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
-.tf,.evbtn{border:1px solid var(--ink);background:var(--card);border-radius:12px;padding:9px 14px;min-height:44px}.evbtn{border-style:dashed;background:transparent}
-.tf:hover{background:var(--ink);color:var(--bg)}.tf.ok{background:var(--ok);border-color:var(--ok);color:#fff}.tf.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
-.bank{display:flex;flex-wrap:wrap;gap:8px}
-.word{border:1px solid var(--ink);background:var(--card);border-radius:999px;padding:8px 16px;min-height:44px}.word.sel{background:var(--acc);border-color:var(--acc);color:#fff}.word[data-used="1"]{opacity:.35;text-decoration:line-through}
-.gaps{display:grid;gap:4px;border-top:1px solid var(--ink)}
-.gitem{max-width:none;display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:21px;line-height:2.1}
-.gitem .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);width:32px}
-.gap{border:0;border-bottom:2px solid var(--ink);background:transparent;min-width:110px;padding:2px 8px;font:inherit}
-.gap.filled{background:rgba(139,135,83,.18)}.gap.ok{background:#e3f1e8;border-color:var(--ok);color:var(--ok)}.gap.bad{background:#f8e4e2;border-color:var(--wrong);color:var(--wrong)}.gap .fix{display:block;font-size:18px;color:var(--ok)}
-.wf{border-top:1px solid var(--ink)}
-.wfrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}
-.src{font-weight:600;width:130px}.arw{color:var(--acc)}
-.wfrow input{border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px;width:220px;max-width:100%}
-.wfrow input.ok{border-color:var(--ok);background:#e3f1e8}.wfrow input.bad{border-color:var(--wrong);background:#f8e4e2}
-.corr{display:none;color:var(--ok);font-weight:600}.corr.show{display:inline}
-.pcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin-top:8px}
-.pcols>div{background:var(--card);border:1px solid var(--line);padding:12px 14px}.pcols .p{font-family:"Bebas Neue";font-size:24px;color:var(--acc)}.pcols p{font-size:19px}
-.stance{background:var(--card);border:1px solid var(--line);padding:20px 22px;display:grid;gap:12px}
-.st{font-size:clamp(20px,2.6vw,26px);font-weight:500}
-.seg{display:flex;gap:8px}.seg button{width:48px;height:48px;border:1px solid var(--ink);background:transparent;border-radius:50%;font-weight:600}.seg button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:14px}
+.grid2.stack{grid-template-columns:1fr}
+.gcell{background:var(--card);border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.gs{font-weight:500;font-size:21px;max-width:none}
+.gcell .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.gcell .chips button{border:1px solid var(--ink);background:var(--bg);border-radius:12px;padding:9px 14px;min-height:44px;text-align:left;max-width:100%}
+.gcell .chips button:hover:not(:disabled){background:var(--ink);color:var(--bg)}
+.gcell .chips button.ok{background:var(--ok);border-color:var(--ok);color:#fff}.gcell .chips button.no{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.gcell .chips button:disabled{cursor:default}
+.read-pull{font-family:"Bebas Neue";font-size:clamp(28px,4vw,40px);line-height:1.05;color:var(--acc);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0;max-width:none}
+.read-note{background:var(--card);border-left:3px solid var(--acc);padding:14px 18px;font-size:20px;max-width:none}
+.read-loose{gap:16px}
+.speak{border-left:3px solid var(--acc);padding-left:16px}.speak .b{font-size:21px}
+.prompt b{display:block;color:var(--acc);font-weight:600}
+.phrase.show{display:block}
+.k{}
+.ev{display:none;margin-top:6px}.ev.show{display:block}
+.tfrow{padding:18px 0;border-bottom:1px solid var(--line)}.tfrow .rw{margin-top:12px}.tfrow:last-child{border-bottom:0;padding-bottom:0}
+.iggal{padding-top:34px;padding-bottom:34px}.iggal figure{margin:0;display:grid;gap:10px}.igrow{display:flex;gap:10px}.igrow img{display:block;min-width:0;width:0;height:auto}
+.iggal figcaption{font-size:18px;color:var(--soft)}
+@media(max-width:1130px){.iggal{padding-left:5vw;padding-right:5vw}}
+/* reading + glossary */
+.readwrap{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:36px;align-items:start}
+.read-body{display:flex;flex-direction:column;gap:18px}
+.gl{display:inline;font:inherit;font-weight:500;color:var(--acc);background:none;border:0;border-bottom:2px dotted var(--acc);border-radius:0;padding:0;margin:0;line-height:inherit}
+.gl:hover{background:var(--acc);color:var(--bg)}
+.gl.seen{border-bottom-style:solid}
+.glpanel{position:sticky;top:64px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);padding:18px 20px}
+.glpanel h3{font-size:30px;margin:4px 0 8px}
+.glpanel .def{font-size:20px;line-height:1.5}
+.glhint{color:var(--soft);font-size:18px;line-height:1.5}
+.glmeta{color:var(--soft);font-size:18px;margin-top:12px}
+@media(max-width:820px){.readwrap{grid-template-columns:minmax(0,1fr);gap:20px}.glpanel{top:auto;bottom:0;padding:12px 16px;box-shadow:0 -10px 24px -16px rgba(50,75,62,.5)}.glpanel .eyebrow{display:none}.glpanel h3{font-size:26px;margin:0 0 4px}.glmeta{margin-top:6px}}
+.gl.key{border-bottom-style:solid;font-weight:600}.gl.seen{border-bottom-style:dotted}.gl.key.seen{border-bottom-style:solid}
+.lede{font-size:20px}.sub{font-size:30px;margin:18px 0 0}.srcline{font-size:18px;color:var(--soft)}
+.ipa{color:var(--soft);font-family:"Noto Sans","Segoe UI",Arial,sans-serif;font-size:18px}
+.say8{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px}
+.say8>div{background:var(--card);border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.w8{font-size:24px}.w8 b,.k2 b{font-weight:700;color:var(--acc)}
+.fb{margin:0;padding-left:24px;display:grid;gap:10px;max-width:70ch}
+.sayall summary{cursor:pointer;display:inline-block;border:1px solid var(--ink);border-radius:999px;padding:10px 20px;list-style:none}.sayall summary::-webkit-details-marker{display:none}.sayall summary:hover,.sayall[open] summary{background:var(--ink);color:var(--bg)}.sayall .lede{margin:16px 0}
+.rec td{vertical-align:top}.k2{font-size:22px;white-space:nowrap}
+.prompts{margin-top:4px}
+/* discussion */
+.stance{background:var(--card);border:1px solid var(--line);padding:22px 24px;margin-bottom:12px}
+.stance .st{font-size:24px;font-weight:500;line-height:1.4;max-width:none}
+.seg{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 10px}
+.seg button{width:52px;height:52px;border:1px solid var(--ink);border-radius:50%;background:transparent;color:var(--ink);font-size:20px}
+.seg button:hover,.seg button.on{background:var(--ink);color:var(--bg)}
 .slabel{color:var(--soft)}
-.prompts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
-.prompt{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);padding:14px 16px}.pn{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
-.speaktask{border-left:3px solid var(--acc);padding-left:16px}.speaktask .body{font-size:21px}
-.chiprow{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chiprow span{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:18px}
-.chips:has(.chiprow){display:block}
-.langbank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
-.langbank>div{background:var(--card);border:1px solid var(--line);padding:14px 16px}.langbank h4{font-size:24px;color:var(--acc);margin-bottom:6px}.langbank p{font-style:italic;color:var(--soft);font-size:19px}
-.prodwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}@media(max-width:820px){.prodwrap{grid-template-columns:1fr}}
-.brief{margin-bottom:12px}
-.lines{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--ink)}.lines li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.lines .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);width:30px}.lines small{display:block;color:var(--soft)}
-.checklist{display:flex;flex-direction:column;gap:8px}.checklist h4{font-size:26px}
-.writebox textarea{width:100%;min-height:240px;border:1px solid var(--ink);background:var(--card);padding:14px;font:inherit;border-radius:10px;resize:vertical}
-.recap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px}@media(max-width:820px){.recap{grid-template-columns:1fr}}
-.takes{list-style:none;margin:0 0 20px;padding:0;border-top:1px solid var(--ink)}.takes li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}.takes .n{font-family:"Bebas Neue";font-size:26px;color:var(--acc);line-height:1}
-.lexis .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:2px 16px;margin-top:6px}.lexis .item{display:block;padding:4px 0;border-bottom:1px solid var(--line);font-size:19px;border-top:0}
-.recapfoot{font-size:18px;color:var(--soft);margin-top:14px}
-.scorebox,.homework{background:var(--card);border:1px solid var(--line);padding:18px 20px;margin-bottom:14px;display:grid;gap:6px}
-.scorebox .big{font-family:"Bebas Neue";font-size:64px;line-height:1;color:var(--acc)}.of{color:var(--soft);font-size:18px}
-
-.tbtn{display:flex;gap:8px;flex-wrap:wrap}.sel2{border:1px solid var(--ink);background:var(--card);padding:9px 12px;border-radius:10px;font:inherit;min-height:44px}
-.mrow{display:flex;gap:14px;flex-wrap:wrap;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.mrow p{flex:1 1 320px}
-.gi{display:inline-block;width:auto;min-width:120px;max-width:100%;border:0;border-bottom:2px solid var(--ink);background:transparent;padding:2px 6px;font:inherit}
-.gi.ok{background:#e3f1e8;border-color:var(--ok)}.gi.bad{background:#f8e4e2;border-color:var(--wrong)}
-.gline{max-width:none;line-height:2.1;padding:10px 0;border-bottom:1px solid var(--line);font-size:21px}
-.gline .n{font-family:"Bebas Neue";font-size:24px;color:var(--acc);margin-right:10px}
-.answer{display:none;font-size:18px;color:var(--ok)}.answer.show{display:inline}
-.pn{font-size:18px;color:var(--soft);margin-right:8px}
-.text{background:var(--card);border:1px solid var(--line);padding:clamp(20px,4vw,40px);display:grid;gap:14px}.text p{max-width:none;font-size:21px;line-height:1.75}
+.prompts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:0 36px;margin-bottom:20px}
+.prompt{display:flex;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.prompt .pn{flex:0 0 34px;font-family:"Bebas Neue";font-size:28px;line-height:1.1;color:var(--soft)}
+.prompt b{font-size:21px;margin-bottom:4px}
+.langbank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px;margin-top:20px}
+.langbank>div{background:var(--card);border:1px solid var(--line);padding:18px 20px}
+.langbank h4{font-size:26px;margin:0 0 8px}
+.reveal{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:8px 16px;min-height:44px;margin-top:6px}.reveal:hover{background:var(--ink);color:var(--bg)}
+.phrase{display:none;font-style:italic;margin-top:6px}
+.fru{font-weight:500;font-size:20px;line-height:1.4}
 
 </style>
 <style>/* Line spacing, 28 Dec 2026 */
@@ -219,12 +202,18 @@ p,li{line-height:1.7}.bubble,.bubble small{line-height:1.6!important}
 .herotext .chips{margin-top:24px}
 @media(max-width:900px){.herotext .openq{padding:20px 20px 22px}.herotext .openq .q{font-size:28px}.herotext .chips{margin-top:20px}}
 </style>
-<style id="wrapfig">/* portrait inside the reading text, the text flows round it */
-.readwrap{grid-template-columns:minmax(0,2.3fr) minmax(0,1fr)}
-#text .text{display:block}#text .text>p{margin:0 0 14px}#text .text>p:last-child{margin-bottom:0}
-.text .wrapfig{float:right;width:42%;margin:8px 0 18px 28px}.wrapfig img{display:block;width:100%;height:auto;box-sizing:border-box;border:4px solid #fff;box-shadow:0 8px 22px rgba(30,18,26,.2)}.wrapfig figcaption{font-size:16px;line-height:1.35;color:var(--soft,#6e6068);margin-top:10px}.text:after{content:"";display:block;clear:both}
-@media(max-width:820px){.readwrap{grid-template-columns:1fr}}@media(max-width:560px){.text .wrapfig{float:none;width:auto;margin:6px 0 22px}}</style>
-</head>
+<style id="sidepics">/* photos beside the tasks */.side{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3.4vw,44px);align-items:start}.side.rev>div{display:grid;gap:18px;align-content:start}.side.rev>div>*{margin:0!important}.side.rev{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start}.sidepic{margin:0}.sidepic img{display:block;width:100%;height:auto;box-sizing:border-box;border:4px solid #fff;box-shadow:0 8px 22px rgba(30,18,26,.2)}.sidepic figcaption{font-size:18px;color:var(--soft,#6e6068);margin-top:10px}@media(max-width:800px){.side,.side.rev{grid-template-columns:minmax(0,1fr)}}</style><style id="onescreen">/* The whole text on one screen: two columns, glossary strip above */
+#text .gl{border:0;text-decoration:underline dotted 2px;text-underline-offset:4px;border-radius:0}#text .gl.key,#text .gl.key.seen{text-decoration-style:solid}
+@media(min-width:700px){
+#text{padding-top:18px!important;padding-bottom:28px!important}
+#text .room{gap:8px}#text .lede{max-width:none;font-size:17px;line-height:1.45}
+#text .readwrap{grid-template-columns:minmax(0,1fr);gap:12px}
+#text .glpanel{order:-1;position:static;display:flex;align-items:baseline;gap:16px;padding:9px 16px;min-height:50px;box-shadow:none}
+#text .glpanel .eyebrow{display:block;font-size:16px;flex:none}#text .glpanel h3{margin:0;font-size:24px;flex:none}#text .glpanel .def,#text .glpanel .glhint{font-size:17px;line-height:1.4;margin:0;max-width:none}
+#text .read-body{display:block;columns:2;column-gap:clamp(26px,4vw,48px);font-size:var(--tf,18px)}
+#text .read-body p{max-width:none;line-height:1.5;margin:0 0 .6em;orphans:2;widows:2}#text .read-body p:last-child{margin:0}
+}</style><style id="rooney">#text .wrapfig{float:right;width:40%;margin:4px 0 12px 20px}.wrapfig img{display:block;width:100%;height:auto;box-sizing:border-box;border:4px solid #fff;box-shadow:0 8px 22px rgba(30,18,26,.2)}.wrapfig figcaption{font-size:14px;line-height:1.3;color:var(--soft);margin-top:6px}@media(max-width:699px){#text .wrapfig{float:none;width:auto;margin:6px 0 20px}}
+.solo{max-width:none;margin-top:14px;padding:12px 18px;background:#d3cbee;font-size:19px}.side .drill{min-width:0}@media(max-width:699px){#text .glpanel{bottom:72px}}@media(min-width:801px){.sidepic.stick{position:sticky;top:20px}}</style></head>
 <body><style>.homebtn{position:fixed;top:10px;right:10px;z-index:60;font:500 18px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;color:#324b3e;background:rgba(255,255,255,.92);border:1px solid #324b3e;border-radius:999px;padding:8px 14px;text-decoration:none;box-shadow:0 1px 6px rgba(0,0,0,.08)}.homebtn:hover,.homebtn:active{background:#324b3e;color:#fff}@media print{.homebtn{display:none}}@media (max-width:700px){body{padding-top:40px}}</style><a class="homebtn" href="../">Home</a>
 
 <style id="frame">/* Opening card, the same in every lesson (29 Dec 2026) */
@@ -290,8 +279,8 @@ body{zoom:var(--k,.95)}
 </style>
 <script id="lesson-scale">(()=>{const S=[.25,.33,.5,.67,.75,.8,.9,1,1.1,1.25,1.5,1.75,2,2.5,3],get=()=>{try{return +localStorage.getItem("zb2")||0}catch(e){return 0}},put=v=>{try{localStorage.setItem("zb2",v)}catch(e){}};let b=get();const f=()=>{const W=innerWidth,Q=innerHeight;let z=outerWidth?outerWidth/W:1;if(z>1.05)z=Math.max(1,Math.min(z,(outerHeight-120)/Q));z=S.reduce((a,c)=>Math.abs(c-z)<Math.abs(a-z)?c:a);if(!b||z===1){b=z<.95?z:1;put(b)}const h=Math.min(W*z/1440,Q*z/800,1.65),kh=Math.min(.9*Math.max(.66,h)/b,W*.95/1210),k=.9*Math.min(1.12,Math.max(.76,.95*h))/b,s=document.documentElement.style;s.setProperty("--kh",kh.toFixed(4));s.setProperty("--k",k.toFixed(4));s.setProperty("--r",(kh/k).toFixed(4));s.setProperty("--H",(Q*Math.min(z/b,1)/kh).toFixed(1)+"px");s.setProperty("--W",(W*.94/kh).toFixed(1)+"px")};f();addEventListener("resize",f)})()</script>
 <header class="band hero"><div class="wrap">
- <p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="mailto:khadarshyan@gmail.com?subject=Teacher%E2%80%99s%20notes%3A%20The%20book%20and%20its%20author">Are you a teacher? Write to me for the notes</a> &nbsp;·&nbsp; <a href="https://claude.ai/artifact/XRu6EAkkXAZ1Wu5FTRPGQc" target="_blank" rel="noopener">Teacher’s plan &#8599;</a></p>
- <div class="label onecard">
+<p class="back"><a href="../#english">&larr; All things English</a> &nbsp;·&nbsp; <a href="mailto:khadarshyan@gmail.com?subject=Teacher%E2%80%99s%20notes%3A%20The%20book%20and%20its%20author">Are you a teacher? Write to me for the notes</a></p>
+<div class="label onecard">
   <div class="herorow">
   <div class="herotext">
     <div class="who">The book and its <span>author</span></div>
@@ -303,73 +292,771 @@ body{zoom:var(--k,.95)}
   <figure class="heropic"><img src="../images/rooney-normal-people.jpg" alt="Normal People by Sally Rooney, Faber"><figcaption><i>Normal People</i> by Sally Rooney, Faber</figcaption></figure>
   </div>
   </div>
-  <nav class="toc"><a href="#before">Before you read</a><a href="#text">The text</a><a href="#t1">Gist</a><a href="#t2">Detail</a><a href="#t3">Words</a><a href="#t4">Practice</a><a href="#t5">Discussion</a><a href="#t6">Homework</a></nav>
+  <nav class="toc" aria-label="Lesson parts"><a href="#warmup">Warm-up</a><a href="#gist">Article</a><a href="#text">Text</a><a href="#close">Detail</a><a href="#headline">Grammar</a><a href="#meaning">Words</a><a href="#sound">Pronunciation</a><a href="#discussion">Discussion</a><a href="#feedback">Feedback</a><a href="#precision">Homework</a><a href="#recap">Recap</a></nav>
+<p class="solo"><b>Prefer one-to-one?</b> This lesson also comes in a version for one student. Text me if you want it: <a href="https://t.me/donnnakebab" target="_blank" rel="noopener">Telegram</a> or <a href="mailto:khadarshyan@gmail.com?subject=One-to-one%20version%3A%20The%20book%20and%20its%20author">khadarshyan@gmail.com</a></p>
 </div></header>
-<hr class="rule">
-<section class="band" id="before"><div class="wrap room"><p class="tag">Warm-up · in pairs</p><h2>Before you read</h2><p>The politics stay in the background. The lesson is about what happens to a book, a publisher and a reader, and every discussion question can be answered from the art world.</p>
- <ol class="task"><li>Do you know Sally Rooney, her novels, or the series <i>Normal People</i>?</li><li>Where do you usually buy books: a big chain, an independent shop, online?</li><li>Can a book ever disappear from the shops? Why might that happen?</li></ol></div></section>
-<hr class="rule">
-<section class="band" id="text"><div class="wrap room readwrap"><div class="room"><p class="tag">Reading · click the underlined phrases</p><h2>Rooney novels to disappear from UK shelves</h2>
- <div class="text"><p><span class="pn">1</span>The Irish novelist Sally Rooney, author of <i>Normal People</i> and <i>Intermezzo</i>, has said that her books will no longer be supplied to shops in the UK. Her British publisher, Faber, announced on 14 October 2026 that it would stop supplying her work “in any format”, a decision taken with the author’s full agreement. Faber will continue to sell her books in other countries.</p><figure class="wrapfig"><img src="../images/rooney-portrait.jpg" alt="Sally Rooney standing in a wood, in a grey jumper and a long red skirt"><figcaption>Sally Rooney. Photo: British Vogue</figcaption></figure><p><span class="pn">2</span>The reason is legal rather than literary. In July 2025 the UK government banned the protest group Palestine Action under terrorism law, which made supporting it a criminal offence. Rooney, who has long been <button class="gl" data-term="outspoken">outspoken</button> about her political views, publicly <button class="gl" data-term="pledged">pledged</button> to give the money she earns from her books and their television adaptations to the group. Faber says that, under current UK law, it can no longer pay her <button class="gl" data-term="royalties">royalties</button> from British sales. Rooney said that fulfilling her UK contracts “could now constitute a serious criminal offence”.</p><p><span class="pn">3</span>The books have not vanished overnight. They have been <button class="gl" data-term="withdrawn from sale">withdrawn from sale</button> by the publisher, but the <button class="gl" data-term="existing stock">existing stock</button> already in shops can still be sold. What bookshops cannot do is order new copies. Some booksellers rushed to buy as many as they could before supplies ran out, and sales reportedly rose sharply in the week after the announcement. Soon, many shops will simply have nothing left to <button class="gl" data-term="stock">stock</button>.</p><p><span class="pn">4</span>Reactions have been divided. Dozens of writers, actors and artists signed an open letter defending Rooney and calling the decision an attack on <button class="gl" data-term="freedom of expression">freedom of expression</button>; one London bookseller called it the <button class="gl" data-term="censorship">censorship</button> of a major writer. Others see it differently. Jonathan Hall, the government’s independent reviewer of terrorism legislation, argued that nobody is objecting to the content of her novels, and that Rooney had made “a very clear choice to censor herself”.</p><p><span class="pn">5</span>Rooney says she has always been honest about her beliefs and is ready to <button class="gl" data-term="accept the consequences">accept the consequences</button>. Her supporters call that a <button class="gl" data-term="principled">principled</button> position; her critics call it a choice. For readers, the story raises an old question in a new form: can we <button class="gl" data-term="separate the art from the artist">separate the art from the artist</button>, and what happens to a book when its author decides to <button class="gl" data-term="take a stand">take a stand</button>?</p><p class="srcline">Adapted for the classroom from news reports, October–November 2026.</p></div></div>
- <aside class="glpanel"><p class="eyebrow">Glossary</p><h3 id="glTerm">Click a phrase</h3><p class="glhint def" id="glDef">Open each underlined phrase and say it in your own words.</p><p class="glmeta" id="glCount">0 / 12 checked</p></aside></div></section>
-<hr class="rule">
-
-<section class="band" id="t1"><div class="wrap room"><p class="tag">Task 1 · gist · three minutes</p><h2>Match a heading to each paragraph</h2><p>There is one heading you do not need.</p>
- <ol class="task" type="A"><li>A legal problem, not a literary one</li><li>An announcement from the publisher</li><li>What happens to the books already in shops</li><li>Two sides of the argument</li><li>An old question for readers</li><li>A new novel on the way</li></ol>
- <div id="gist"></div>
- <div class="dfoot"><p class="status" id="gistStatus">0 / 5</p><button class="btn solid" id="gistCheck">Check</button></div></div></section>
-<hr class="rule">
-<section class="band" id="t2"><div class="wrap room"><p class="tag">Task 2 · detail</p><h2>True, false or not given?</h2><p>Does the text say yes, no, or nothing? Choose, then show the line.</p>
- <div id="tfWrap"></div><div class="dfoot"><p class="status" id="tfStatus">0 / 8</p></div></div></section>
-<hr class="rule">
-<section class="band" id="t3"><div class="wrap room"><p class="tag">Task 3 · words in the text</p><h2>Phrase and meaning</h2><p>Click a phrase, then its meaning.</p>
- <div class="matchwrap"><div class="mcol" id="leftCol"><p class="eyebrow">Phrase</p></div><div class="mcol" id="rightCol"><p class="eyebrow">Meaning</p></div></div>
- <div class="matchfoot"><p class="status" id="matchStatus">0 / 11 matched</p><p class="status">Say each phrase aloud</p></div></div></section>
-<hr class="rule">
-<section class="band" id="t4"><div class="wrap room"><p class="tag">Task 4 · practice</p><h2>Complete the sentences</h2><p>Use phrases from Task 3. Change the form if you need to.</p>
- <div id="gaps"></div><div class="dfoot"><p class="status" id="gapStatus">0 / 12</p><button class="btn solid" id="gapCheck">Check</button></div></div></section>
-<hr class="rule">
-<section class="band" id="t5"><div class="wrap room"><p class="tag">Task 5 · in groups</p><h2>Art and the artist</h2><p>Choose three questions. Try to use at least four phrases from Task 3.</p>
- <div class="prompts"><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">01</span><span>Have you ever stopped reading, watching or listening to something because of what you learned about the person who made it?</span></div><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">02</span><span>Can you separate the art from the artist? Does it depend on the artist, or on what they did?</span></div><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">03</span><span>Should artists use their fame to take a stand on public issues, or keep their art and their opinions apart?</span></div><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">04</span><span>You run an independent bookshop and have your last 20 copies of a book that can no longer be ordered. Do you put them in the window, sell them quietly, or keep one for yourself? Agree as a group.</span></div><div class="prompt"><span class="pn" style="font-family:Bebas Neue;font-size:26px;color:var(--acc)">05</span><span>Is self-censorship ever a good thing for an artist or designer?</span></div></div></div></section>
-<hr class="rule">
-<section class="band" id="t6"><div class="wrap room"><p class="tag">Task 6 · homework · 150–180 words</p><h2>Should we care what authors believe?</h2>
- <p>A book blog asks its readers this question. Write a comment: give your opinion, one example from literature, film or art, and use at least five phrases from this lesson.</p>
- <div class="writebox"><textarea id="hw" aria-label="Your comment" placeholder="Write your comment here."></textarea><p class="wc" id="wc">0 words · target 150–180</p></div></div></section>
-
+<hr class="rule"><section class="band" id="warmup"><div class="wrap room">
+<p class="tag">Stage 1 · Warm-up · 5 min · pairs</p>
+<h2 class="ftitle">Before you read</h2>
+<div class="side"><div class="drill"><div class="item"><span class="n">01</span><div class="body"><p class="sent">Where do you usually buy books: in a big chain, in an independent shop or online? Why there?</p><button class="reveal" data-target="p1">Useful phrase</button><p class="note" id="p1">“I like to open a book before I buy it, so…”</p></div></div><div class="item"><span class="n">02</span><div class="body"><p class="sent">Can a book disappear from the shops? Why might that happen?</p><button class="reveal" data-target="p2">Useful phrase</button><p class="note" id="p2">“It might be because of…, or because the author…”</p></div></div></div><figure class="sidepic stick"><img src="../images/rooney-gente-normal.jpg" alt="Sally Rooney in a grey polo-neck jumper by a bookcase, holding a green Spanish copy of Normal People with a tin on the cover"><figcaption>Sally Rooney with <i>Gente normal</i>, the Spanish edition of <i>Normal People</i></figcaption></figure></div>
+</div></section>
+<hr class="rule"><section class="band" id="words"><div class="wrap room">
+<p class="tag">Stage 2 · Before you read · 3 min · pairs</p>
+<h2 class="ftitle">Three expressions you need first</h2>
+<p class="lede">Read each sentence. What do the words in bold mean?</p><div class="grid2 stack" id="d5"></div><div class="dfoot"><p class="status" id="s5">0 / 3</p></div>
+</div></section>
+<hr class="rule"><section class="band" id="gist"><div class="wrap room">
+<p class="tag">Stage 3 · First reading: the original article · 9 min · individual, then pairs</p>
+<h2 class="ftitle">Who took the books off the UK market?</h2>
+<p class="lede">Read a real news article from RTÉ, the Irish national broadcaster. Start at the top and <b>stop at the paragraph where Rooney says she will “accept the consequences”</b>. Take about three minutes, and don’t stop for every new word.</p><p><a class="btn solid" style="display:inline-block;text-decoration:none" href="https://www.rte.ie/entertainment/2026/1014/1595383-sally-rooneys-books-to-be-withdrawn-from-sale-in-the-uk/" target="_blank" rel="noopener">Open the article on RTÉ ↗</a></p><div class="prompts"><div class="prompt"><span class="pn">1</span><div><b>The government</b>What did it do?</div></div><div class="prompt"><span class="pn">2</span><div><b>Faber</b>What did it decide, and why?</div></div><div class="prompt"><span class="pn">3</span><div><b>Sally Rooney</b>What did she do, and what did she agree to?</div></div></div><p class="lede">Find <b>one line in the article</b> for each. Then agree with your partner: who is the most responsible? There is no single correct answer, but you need a line to support yours.</p><details class="sayall"><summary>Check your ideas</summary><div class="reg" style="margin-top:16px"><div><h3>The government</h3><p>It banned the group in July 2025. It never banned the books.</p></div><div><h3>Faber</h3><p>It stopped supplying the books, because it didn’t want to sell them without paying her.</p></div><div><h3>Sally Rooney</h3><p>She said publicly that she would go on supporting the group, and she agreed to Faber’s decision.</p></div></div></details>
+</div></section>
+<hr class="rule"><section class="band" id="text"><div class="wrap room">
+<p class="tag">Stage 4 · Second reading: what happened next · 9 min · individual, then pairs</p>
+<h2 class="ftitle">Rooney novels to disappear from UK shelves</h2>
+<p class="lede">This text was written a few weeks later. <b>Find two things that the RTÉ article didn’t tell you.</b> Click an underlined word if you need it. The eight with a solid line are the ones to learn.</p><div class="readwrap"><div class="read-body">
+<p>The Irish novelist Sally Rooney, author of <i>Normal People</i> and <i>Intermezzo</i>, has said that her books will no longer be <button class="gl" data-term="supplied">supplied</button> to shops in the UK. Her British publisher, Faber, announced on 14 October 2026 that it would stop supplying her work “in any format”, a decision taken with the author’s full agreement. Faber will continue to sell her books in other countries.</p>
+<figure class="wrapfig"><img src="../images/rooney-portrait.jpg" alt="Sally Rooney standing in a wood, in a grey jumper and a long red skirt"><figcaption>Photo: British Vogue</figcaption></figure>
+<p>The reason is legal rather than <button class="gl" data-term="literary">literary</button>. In July 2025 the UK government banned the protest group Palestine Action under terrorism law, which made supporting it a criminal offence. The ban is now being challenged in the Supreme Court. Rooney, who has long been <button class="gl key" data-term="outspoken">outspoken</button> about her political views, publicly <button class="gl key" data-term="pledged">pledged</button> to give the money she earns from her books and their television adaptations to the group. Faber says that, under current UK law, it can no longer pay her <button class="gl key" data-term="royalties">royalties</button> from British sales. Rooney said that fulfilling her UK contracts “could now constitute a serious criminal offence”.</p>
+<p>The books have not vanished overnight. They have been <button class="gl key" data-term="withdrawn from sale">withdrawn from sale</button> by the publisher, but the <button class="gl" data-term="existing stock">existing stock</button> already in shops can still be sold. What bookshops cannot do is order new copies. Some booksellers rushed to buy as many as they could before supplies ran out, and sales <button class="gl" data-term="reportedly">reportedly</button> rose sharply in the week after the announcement. Soon, many shops will simply have nothing left to sell.</p>
+<p>Reactions have been divided. Dozens of writers, actors and artists signed an open letter defending Rooney and calling the decision an attack on <button class="gl" data-term="freedom of expression">freedom of expression</button>; one London bookseller called it the <button class="gl key" data-term="censorship">censorship</button> of a major writer. Others see it differently. Jonathan Hall, then the government’s independent reviewer of terrorism legislation, argued that nobody is objecting to the content of her novels, and that Rooney had made “a very clear choice to censor herself”.</p>
+<p>Rooney says she has always been honest about her beliefs and is ready to <button class="gl" data-term="accept the consequences">accept the consequences</button>. Her supporters call that a <button class="gl key" data-term="principled">principled</button> position; her critics call it a choice. For readers, the story raises an old question in a new form: can we <button class="gl key" data-term="separate">separate</button> the art from the artist, and what happens to a book when its author decides to <button class="gl key" data-term="take a stand">take a stand</button>?</p>
+</div><aside class="glpanel"><p class="eyebrow">Glossary</p><h3 id="glT1">Click a word</h3><p class="glhint" id="glD1">Its meaning appears here.</p></aside></div>
+<p class="srcline">Adapted for the classroom from news reports. Written in November 2026: the story may have changed since then.</p>
+</div></section>
+<hr class="rule"><section class="band" id="close"><div class="wrap room">
+<p class="tag">Stage 5 · Checking detail · 8 min · individual, then pairs</p>
+<h2 class="ftitle">True or false, and where is the line?</h2>
+<p class="lede">Use the second text. The statements use different words from the text. Decide, then find the line that proves it. Compare with a partner before you click.</p><div id="tfWrap"><div class="tfrow" data-ans="T"><div><p class="stmt">1. Actors were among the people who defended Rooney.</p><p class="ev"><b>“Dozens of writers, actors and artists signed an open letter defending Rooney…”</b></p></div><div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div></div><div class="tfrow" data-ans="F"><div><p class="stmt">2. Fewer people bought her novels once shops couldn’t order new copies.</p><p class="ev"><b>“…sales reportedly rose sharply in the week after the announcement.”</b></p></div><div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div></div><div class="tfrow" data-ans="F"><div><p class="stmt">3. Jonathan Hall thinks there is a problem with what Rooney writes in her novels.</p><p class="ev"><b>“…nobody is objecting to the content of her novels…”</b></p></div><div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div></div><div class="tfrow" data-ans="T"><div><p class="stmt">4. Money from the television versions of her books was part of Rooney’s promise.</p><p class="ev"><b>“…the money she earns from her books and their television adaptations…”</b></p></div><div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div></div><div class="tfrow" data-ans="F"><div><p class="stmt">5. The London bookseller and Jonathan Hall see the situation in the same way.</p><p class="ev"><b>“…one London bookseller called it the censorship of a major writer. Others see it differently. Jonathan Hall… argued that… Rooney had made “a very clear choice to censor herself”.”</b></p></div><div class="rw"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="evbtn">Show the line</button></div></div></div><div class="dfoot"><p class="status" id="s7">0 / 5</p></div><h3 class="sub">How is the story told?</h3><div class="grid2 stack" id="d8"></div><div class="dfoot"><p class="status" id="s8">0 / 2</p></div>
+</div></section>
+<hr class="rule"><section class="band" id="headline"><div class="wrap room">
+<p class="tag">Stage 6 · Grammar: be to + infinitive · 4 min · pairs</p>
+<h2 class="ftitle">What is “to” doing in this headline?</h2>
+<div class="reg"><div><p class="eyebrow">The headline</p><p class="sent">Rooney novels <b>to disappear</b> from UK shelves</p></div><div><p class="eyebrow">The full sentence</p><p class="sent">Rooney’s novels <b>are to disappear</b> from UK shelves.</p></div></div>
+<ul class="task" style="margin:0;padding-left:24px;display:grid;gap:8px;max-width:70ch"><li><b>Meaning:</b> it’s about the future. Something has been officially decided or arranged, or is expected to happen.</li><li><b>Form:</b> am / is / are + <b>to</b> + verb. In the passive: <i>The prints <b>are to be sold</b> in May.</i></li><li><b>Headlines</b> save space, so they leave out <i>am / is / are</i> and often <i>a</i> and <i>the</i>.</li><li><b>Style:</b> formal. You’ll meet it in the news and in official announcements. For your own plans, say <i>I’m meeting…</i> or <i>I’m going to…</i></li></ul>
+<h3 class="sub">Your turn</h3><div class="grid2" id="d6"></div><div class="dfoot"><p class="status" id="s6">0 / 4</p></div>
+</div></section>
+<hr class="rule"><section class="band" id="meaning"><div class="wrap room">
+<p class="tag">Stage 7 · Language: meaning and use · 8 min · pairs</p>
+<h2 class="ftitle">Eight expressions worth keeping</h2>
+<p class="lede">All eight come from the text. Use the context to choose the meaning.</p><div class="grid2" id="d9"></div><div class="dfoot"><p class="status" id="s9">0 / 8</p></div><div class="speak"><p class="eyebrow">Now make them yours · 2 minutes</p><p class="b">Choose two expressions that you could use about your own work or a book, film or song you know. Write one sentence with each and read them to your partner. You’ll need them in the discussion.</p></div>
+</div></section>
+<hr class="rule"><section class="band" id="sound"><div class="wrap room">
+<p class="tag">Stage 8 · Pronunciation break · 5 min · whole class</p>
+<h2 class="ftitle">Say it before you use it</h2>
+<p class="lede">Say <i>outspoken</i> and <i>literary</i> to your partner. Then answer.</p><div class="grid2" id="d10"></div><div class="dfoot"><p class="status" id="s10">0 / 2</p></div><h3 class="sub">One spelling, two sounds: separate</h3><div class="reg"><div><p class="eyebrow">Adjective: different, not together</p><p class="sent"><b>sep</b>arate <span class="ipa">/ˈseprət/</span></p><p>Two syllables: <b>SEP</b>-rət. The ending is short and weak.</p><p><i>They have <b>separate</b> studios.</i></p></div><div><p class="eyebrow">Verb: to divide, to treat as different</p><p class="sent">to <b>sep</b>arate <span class="ipa">/ˈsepəreɪt/</span></p><p>Three syllables: <b>SEP</b>-ə-rate. The ending sounds like <i>rate</i>.</p><p><i>Can we <b>separate</b> the art from the artist?</i></p></div></div><p>The stress doesn’t move. Only the ending changes. <i>Graduate</i> and <i>estimate</i> work in the same way: <i>a graduate</i> /ˈɡrædʒuət/, but <i>to graduate</i> /ˈɡrædʒueɪt/.</p><p class="lede">Which <i>separate</i> do you need? Choose, then read the sentence aloud.</p><div class="grid2" id="d12"></div><div class="dfoot"><p class="status" id="s12">0 / 4</p></div><details class="sayall"><summary>Show all eight</summary><p class="lede">Your teacher says each one twice. Repeat it, then say it in a short sentence. The strong syllable is in bold.</p><div class="say8"><div><span class="w8"><b>roy</b>alties</span><span class="ipa">/ˈrɔɪəltiz/</span></div><div><span class="w8">with<b>draw</b> from sale</span><span class="ipa">/wɪðˈdrɔː/</span></div><div><span class="w8">out<b>spo</b>ken</span><span class="ipa">/aʊtˈspəʊkən/</span></div><div><span class="w8"><b>pledge</b></span><span class="ipa">/pledʒ/</span></div><div><span class="w8">take a <b>stand</b></span><span class="ipa">/ˌteɪk ə ˈstænd/</span></div><div><span class="w8"><b>cen</b>sorship</span><span class="ipa">/ˈsensəʃɪp/</span></div><div><span class="w8"><b>prin</b>cipled</span><span class="ipa">/ˈprɪnsəpld/</span></div><div><span class="w8"><b>sep</b>arate</span><span class="ipa">/ˈsepəreɪt/ (verb)</span></div></div></details>
+</div></section>
+<hr class="rule"><section class="band" id="discussion"><div class="wrap room">
+<p class="tag">Stage 9 · Discussion · 28 min · pairs, then groups</p>
+<h2 class="ftitle">Art and the artist</h2>
+<p class="lede">Read the statement. Where are you on the scale, and why? Compare with your partner.</p><div class="stance"><p class="st">“If I don’t respect the artist, I can’t enjoy the art.”</p><div class="seg" id="seg"><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="5">5</button></div><p class="slabel" id="slabel">Where are you, honestly?</p></div>
+<div class="side"><div class="room"><h3 class="sub">You run this bookshop</h3><p>Look at the table: piles of one book, bookmarks, pencils, tote bags. Now imagine these are your <b>last 20 copies</b>, and you can’t order any more.</p><p>Do you put them in the window, sell them quietly, raise the price, or keep one for yourself? <b>Agree as a group.</b> Then write your decision as a headline, like <i>Bookshop to hide last 20 copies</i>, and explain it to the class.</p><h3 class="sub">Then talk about the artist</h3><p>Then choose two of the four questions below. You don’t have to share your own political views: you can answer with examples from books, film, music and art.</p></div>
+<figure class="sidepic"><img src="../images/rooney-intermezzo-display.jpg" alt="A bookshop table with yellow copies of Intermezzo by Sally Rooney, tote bags, pencils, bookmarks and folded yellow-and-white scarves"><figcaption><i>Intermezzo</i> at Joseph-Beth Booksellers, USA</figcaption></figure></div>
+<div class="prompts"><div class="prompt"><span class="pn">1</span><div><b>Experience</b>Have you ever stopped reading, watching or listening to something because of what you learned about the person who made it?</div></div><div class="prompt"><span class="pn">2</span><div><b>Limits</b>Does it depend on the artist, or on what they did? Is it easier if the artist died long ago?</div></div><div class="prompt"><span class="pn">3</span><div><b>Fame</b>Should artists use their fame to take a stand, or keep their art and their opinions apart?</div></div><div class="prompt"><span class="pn">4</span><div><b>Silence</b>Is it ever a good idea for an artist to stay silent in order to protect their work?</div></div></div><h3 class="sub">Useful language</h3><div class="langbank"><div><h4>Conceding</h4><p>“I see why people say that, but…”<br>“That’s true up to a point.”</p></div><div><h4>Making a difference</h4><p>“It’s one thing to…, but it’s another to…”<br>“It depends on whether…”</p></div><div><h4>Concluding</h4><p>“On balance, I’d say…”<br>“So for me, the line is…”</p></div></div>
+<div class="speak"><p class="eyebrow">One-minute answer</p><p class="b">Choose one question. Speak for a minute: your position, one example, one point against you, and a conclusion. Try to use two of the eight expressions. Your group listens for them and asks one question.</p></div>
+</div></section>
+<hr class="rule"><section class="band" id="feedback"><div class="wrap room">
+<p class="tag">Stage 10 · Feedback · 6 min · whole class</p>
+<h2 class="ftitle">Feedback</h2>
+<ol class="fb"><li><b>Content.</b> Which group had the best plan for the last 20 copies? Why?</li><li><b>Language.</b> Your teacher writes four or five sentences from the discussion on the board. Some are good, some need work. Decide which, and fix them in pairs.</li><li><b>Check yourself.</b> Click what you can do now.</li></ol><div class="checks"><button class="check"><span class="box"></span><span class="t">I can explain why the books are leaving UK shops, and how people reacted.</span></button><button class="check"><span class="box"></span><span class="t">I can use at least four of the eight expressions without looking.</span></button><button class="check"><span class="box"></span><span class="t">I can talk about art and artists for a minute, with a reason and an example.</span></button></div>
+</div></section>
+<hr class="rule"><section class="band" id="precision"><div class="wrap room">
+<p class="tag">Homework 1 · Vocabulary · about 5 minutes</p>
+<h2 class="ftitle">Which word fits better?</h2>
+<p class="lede">Only one word fits the meaning. Before you click, think why the other one is wrong. Write down any you got wrong and bring them to the next lesson.</p><div class="grid2" id="d11"></div><div class="dfoot"><p class="status" id="s11">0 / 8</p></div>
+</div></section>
+<hr class="rule"><section class="band" id="collocation"><div class="wrap room">
+<p class="tag">Homework 2 · Vocabulary · about 5 minutes</p>
+<h2 class="ftitle">Build the sentence</h2>
+<p class="lede">Click a beginning, then its ending. Notice the words that go together.</p><div class="match"><div class="mcol" id="leftCol"><p class="eyebrow">Beginning</p></div><div class="mcol" id="rightCol"><p class="eyebrow">Ending</p></div></div><div class="dfoot"><p class="status" id="matchStatus">0 / 8 matched</p></div>
+</div></section>
+<hr class="rule"><section class="band" id="writing"><div class="wrap room">
+<p class="tag">Homework 3 · Writing · 140–180 words · 5 min to set up all three in class</p>
+<h2 class="ftitle">Should we care what authors believe?</h2>
+<div class="prod"><div class="prodleft"><p class="task">A book blog asks its readers this question. Write a comment of <b>140–180 words</b>: your opinion and one example from literature, film or art. Use <b>three or four</b> of the eight expressions, only where they fit.</p><div class="writebox"><textarea id="prodBox" placeholder="Write your comment here." aria-label="Your comment for the book blog"></textarea><p class="wc" id="wc">0 words · target 140–180</p></div><p class="task"><b>What happened next?</b> This text was written in November 2026. Find a recent news report about the same story and tell the class in two sentences what has changed.</p></div><div class="checks"><h4>Before you hand it in</h4><button class="check"><span class="box"></span><span class="t">I said clearly what I think</span></button><button class="check"><span class="box"></span><span class="t">I gave one real example</span></button><button class="check"><span class="box"></span><span class="t">I included one point against my opinion</span></button><button class="check"><span class="box"></span><span class="t">I used three or four expressions from the lesson</span></button><button class="check"><span class="box"></span><span class="t">I read it aloud and fixed the hard sentence</span></button><div class="model"><button class="btn" id="modelBtn">Model answer</button><p id="modelText">I used to think that a book was just a book. If I loved the story, I did not care who wrote it. Then I learned that a children’s writer I adored had been cruel to his own family. I still own his novels, but I read them differently now, and I have never given one to my niece. So can we <b>separate</b> the art from the artist? I think we can, but it takes some effort, and nobody should be forced to do it. At the same time, I do not want anyone to decide for me. Choosing not to buy a novel is my decision; stopping everybody from reading it is <b>censorship</b>. I also respect writers who are <b>outspoken</b>, even when I disagree with them, because at least I know what I am buying. On balance, I think we should know what authors believe, and then open the book anyway. We might learn more from a writer we argue with than from one who always agrees with us.</p></div></div></div>
+</div></section>
+<hr class="rule"><section class="band" id="recap"><div class="wrap room">
+<p class="tag">Recap · one page to keep</p>
+<h2 class="ftitle">Your eight expressions</h2>
+<table class="rec"><thead><tr><th>Expression</th><th>Sound</th><th>Meaning</th><th>Goes with</th></tr></thead><tbody><tr><td class="k2"><b>roy</b>alties</td><td class="ipa">/ˈrɔɪəltiz/</td><td>money an author gets for each copy sold</td><td>earn royalties; royalties <b>from</b> a book</td></tr><tr><td class="k2">with<b>draw</b> from sale</td><td class="ipa">/wɪðˈdrɔː/</td><td>stop offering a product for people to buy</td><td>withdraw a book, a product <b>from sale</b></td></tr><tr><td class="k2">out<b>spo</b>ken</td><td class="ipa">/aʊtˈspəʊkən/</td><td>saying openly what you think, even if people disagree</td><td>outspoken <b>about</b> politics; an outspoken critic</td></tr><tr><td class="k2"><b>pledge</b></td><td class="ipa">/pledʒ/</td><td>promise something publicly and seriously</td><td>pledge <b>to give</b>; pledge money <b>to</b> a charity</td></tr><tr><td class="k2">take a <b>stand</b></td><td class="ipa">/ˌteɪk ə ˈstænd/</td><td>say publicly what you believe and act on it</td><td>take a stand <b>on</b> an issue, <b>against</b> something</td></tr><tr><td class="k2"><b>cen</b>sorship</td><td class="ipa">/ˈsensəʃɪp/</td><td>stopping people from publishing or saying something</td><td>government censorship; the censorship <b>of</b> a writer</td></tr><tr><td class="k2"><b>prin</b>cipled</td><td class="ipa">/ˈprɪnsəpld/</td><td>based on strong beliefs about what is right</td><td>a principled decision, position</td></tr><tr><td class="k2"><b>sep</b>arate</td><td class="ipa">/ˈsepəreɪt/ (verb)</td><td>treat two things as different and unconnected</td><td>separate the art <b>from</b> the artist</td></tr></tbody></table>
+</div></section>
 <script>
 
 (function(){
-var gloss=[["royalties", "Money an author gets each time a copy of their book is sold."], ["withdrawn from sale", "Stopped offering a product for people to buy."], ["existing stock", "The goods a shop already has. As a verb, <i>stock</i> means to keep a product for sale."], ["stock", "To keep a product for sale. As a noun: the goods a shop already has."], ["outspoken", "Saying openly what you think, even when people disagree."], ["pledged", "Promised publicly."], ["take a stand", "Say publicly what you believe and act on it."], ["censorship", "Stopping people from publishing or saying something."], ["freedom of expression", "The right to say, write and make art about what you think."], ["principled", "Acting on firm moral beliefs."], ["accept the consequences", "Agree to deal with the results of your actions, usually bad ones."], ["separate the art from the artist", "Judge a work on its own, not by the life or views of the person who made it."]],paras=["The Irish novelist Sally Rooney, author of <i>Normal People</i> and <i>Intermezzo</i>, has said that her books will no longer be supplied to shops in the UK. Her British publisher, Faber, announced on 14 October 2026 that it would stop supplying her work “in any format”, a decision taken with the author’s full agreement. Faber will continue to sell her books in other countries.", "The reason is legal rather than literary. In July 2025 the UK government banned the protest group Palestine Action under terrorism law, which made supporting it a criminal offence. Rooney, who has long been <button class=\"gl\" data-term=\"outspoken\">outspoken</button> about her political views, publicly <button class=\"gl\" data-term=\"pledged\">pledged</button> to give the money she earns from her books and their television adaptations to the group. Faber says that, under current UK law, it can no longer pay her <button class=\"gl\" data-term=\"royalties\">royalties</button> from British sales. Rooney said that fulfilling her UK contracts “could now constitute a serious criminal offence”.", "The books have not vanished overnight. They have been <button class=\"gl\" data-term=\"withdrawn from sale\">withdrawn from sale</button> by the publisher, but the <button class=\"gl\" data-term=\"existing stock\">existing stock</button> already in shops can still be sold. What bookshops cannot do is order new copies. Some booksellers rushed to buy as many as they could before supplies ran out, and sales reportedly rose sharply in the week after the announcement. Soon, many shops will simply have nothing left to <button class=\"gl\" data-term=\"stock\">stock</button>.", "Reactions have been divided. Dozens of writers, actors and artists signed an open letter defending Rooney and calling the decision an attack on <button class=\"gl\" data-term=\"freedom of expression\">freedom of expression</button>; one London bookseller called it the <button class=\"gl\" data-term=\"censorship\">censorship</button> of a major writer. Others see it differently. Jonathan Hall, the government’s independent reviewer of terrorism legislation, argued that nobody is objecting to the content of her novels, and that Rooney had made “a very clear choice to censor herself”.", "Rooney says she has always been honest about her beliefs and is ready to <button class=\"gl\" data-term=\"accept the consequences\">accept the consequences</button>. Her supporters call that a <button class=\"gl\" data-term=\"principled\">principled</button> position; her critics call it a choice. For readers, the story raises an old question in a new form: can we <button class=\"gl\" data-term=\"separate the art from the artist\">separate the art from the artist</button>, and what happens to a book when its author decides to <button class=\"gl\" data-term=\"take a stand\">take a stand</button>?"],gistKey=["B", "A", "C", "D", "E"],tf=[["Faber made the decision without asking Rooney.", "F", "“a decision taken with the author’s full agreement” (¶1)"], ["Faber will stop selling her books everywhere.", "F", "“Faber will continue to sell her books in other countries.” (¶1)"], ["The problem is the content of Rooney’s novels.", "F", "“The reason is legal rather than literary.” (¶2)"], ["Rooney promised to give her earnings to the banned group.", "T", "she “publicly pledged to give the money she earns” (¶2)"], ["Bookshops must take all her books off their shelves.", "F", "“the existing stock already in shops can still be sold” (¶3)"], ["Some shops tried to buy extra copies before supplies ended.", "T", "“Some booksellers rushed to buy as many as they could” (¶3)"], ["The open letter was published in a newspaper.", "NG", "The text does not say where the letter was published."], ["Jonathan Hall thinks Rooney’s novels are being censored.", "F", "He says nobody objects to the content, and that she chose to censor herself. (¶4)"]],match=[["royalties", "money an author gets each time a copy of their book is sold"], ["withdrawn from sale", "stopped offering a product for people to buy"], ["stock", "the goods a shop already has; (as a verb) to keep a product for sale"], ["outspoken", "saying openly what you think, even when people disagree"], ["pledged", "promised publicly"], ["take a stand", "say publicly what you believe and act on it"], ["censorship", "stopping people from publishing or saying something"], ["freedom of expression", "the right to say, write and make art about what you think"], ["principled", "acting on firm moral beliefs"], ["accept the consequences", "agree to deal with the results of your actions, usually bad ones"], ["separate the art from the artist", "judge a work on its own, not by the life or views of the person who made it"]],gaps=[["The auction house decided to {0} the print {1} after doubts about who made it.", [["withdraw"], ["from sale"]]], ["Every time the film is shown on television, the screenwriter receives {0}.", [["royalties"]]], ["Our little bookshop doesn’t {0} poetry any more. Nobody buys it.", [["stock"]]], ["Once the {0} is gone, the gallery won’t reprint the catalogue.", [["existing stock", "stock"]]], ["She has always been {0} about the lack of women in art history textbooks.", [["outspoken"]]], ["The festival director {0} to give ten per cent of ticket sales to local art schools.", [["pledged"]]], ["The design studio decided to {0} against unpaid internships.", [["take a stand"]]], ["Many writers say {0} is the hardest kind to notice: you simply stop writing about certain things.", [["self-censorship", "self censorship"]]], ["Art schools should protect students’ {0}, even when their work makes people uncomfortable.", [["freedom of expression"]]], ["The photographer turned down the prize money. It was a {0} decision, even though it cost her.", [["principled"]]], ["The band knew the song would upset their sponsors, and they were ready to {0}.", [["accept the consequences"]]], ["Some people find it easy to {0} the art {1} the artist. Others can’t.", [["separate"], ["from"]]]];
-function norm(s){return s.toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/[.,!?;:]/g,'').replace(/\s+/g,' ').trim()}
-/* glossary */
-var gm={};gloss.forEach(function(g){gm[g[0]]=g[1]});var seen=0,btns=document.querySelectorAll('.gl');
-btns.forEach(function(b){b.addEventListener('click',function(){document.getElementById('glTerm').textContent=b.textContent;var d=document.getElementById('glDef');d.innerHTML=gm[b.dataset.term]||'';if(!b.classList.contains('seen')){b.classList.add('seen');seen++;document.getElementById('glCount').textContent=seen+' / '+btns.length+' checked'}})});
-document.getElementById('glCount').textContent='0 / '+btns.length+' checked';
-/* gist */
-var heads=["A legal problem, not a literary one", "An announcement from the publisher", "What happens to the books already in shops", "Two sides of the argument", "An old question for readers", "A new novel on the way"],gh=document.getElementById('gist');
-gistKey.forEach(function(k,i){var d=document.createElement('div');d.className='mrow';var o='<option value="">Choose</option>';'ABCDEF'.split('').forEach(function(l,j){o+='<option value="'+l+'">'+l+'. '+heads[j]+'</option>'});d.innerHTML='<p><b>Paragraph '+(i+1)+'</b></p><select class="sel2" data-k="'+k+'">'+o+'</select>';gh.appendChild(d)});
-document.getElementById('gistCheck').addEventListener('click',function(){var ok=0;gh.querySelectorAll('select').forEach(function(s){var g=s.value===s.dataset.k;s.style.borderColor=g?'var(--ok)':'var(--wrong)';s.style.background=g?'#e3f1e8':'#f8e4e2';if(g)ok++});document.getElementById('gistStatus').textContent=ok+' / 5'});
-/* T/F/NG */
-var tw=document.getElementById('tfWrap'),tok=0,tdone=0;
-tf.forEach(function(t,i){var r=document.createElement('div');r.className='tfrow';r.dataset.ans=t[1];r.innerHTML='<div><p class="stmt">'+(i+1)+'. '+t[0]+'</p><p class="ev">'+t[2]+'</p></div><div class="tfbtns"><button class="tf" data-v="T">True</button><button class="tf" data-v="F">False</button><button class="tf" data-v="NG">Not given</button></div>';tw.appendChild(r);
-r.querySelectorAll('.tf').forEach(function(b){b.addEventListener('click',function(){if(r.dataset.done)return;r.dataset.done='1';var ok=b.dataset.v===t[1];b.classList.add(ok?'ok':'no');if(!ok)r.querySelectorAll('.tf').forEach(function(x){if(x.dataset.v===t[1])x.classList.add('ok')});r.querySelector('.ev').classList.add('show');tdone++;if(ok)tok++;document.getElementById('tfStatus').textContent=tok+' / 8'})})});
-/* matcher */
-var L=document.getElementById('leftCol'),R=document.getElementById('rightCol');
-match.forEach(function(p,i){var b=document.createElement('button');b.className='tile';b.type='button';b.textContent=p[0];b.dataset.pair=i;L.appendChild(b)});
-[3,7,0,9,5,2,10,1,6,4,8].forEach(function(i){var b=document.createElement('button');b.className='tile';b.type='button';b.textContent=match[i][1];b.dataset.pair=i;R.appendChild(b)});
-var sel=null,mm=0;document.querySelectorAll('#leftCol .tile,#rightCol .tile').forEach(function(t){t.addEventListener('click',function(){if(t.classList.contains('done'))return;
-if(!sel){sel=t;t.classList.add('sel');return}if(sel===t){t.classList.remove('sel');sel=null;return}
-if(sel.parentNode===t.parentNode){sel.classList.remove('sel');sel=t;t.classList.add('sel');return}
-if(sel.dataset.pair===t.dataset.pair){[sel,t].forEach(function(x){x.classList.remove('sel');x.classList.add('done')});mm++;sel=null;document.getElementById('matchStatus').textContent=mm+' / 11 matched'}
-else{var a=sel;[a,t].forEach(function(x){x.classList.add('bad')});setTimeout(function(){[a,t].forEach(function(x){x.classList.remove('bad','sel')})},320);sel=null}})});
-/* gaps */
-var gw=document.getElementById('gaps');
-gaps.forEach(function(g,i){var p=document.createElement('p');p.className='gline';var h='<span class="n">'+(i<9?'0':'')+(i+1)+'</span>'+g[0].replace(/\{(\d)\}/g,function(m,k){return '<input class="gi" data-i="'+i+'" data-k="'+k+'" aria-label="gap">'});p.innerHTML=h;gw.appendChild(p)});
-document.getElementById('gapCheck').addEventListener('click',function(){var ok=0;gaps.forEach(function(g,i){var allok=true;g[1].forEach(function(ans,k){var inp=gw.querySelector('input[data-i="'+i+'"][data-k="'+k+'"]');var v=norm(inp.value);var hit=ans.some(function(a){return norm(a)===v});inp.classList.remove('ok','bad');inp.classList.add(hit?'ok':'bad');if(!hit)allok=false});if(allok)ok++});document.getElementById('gapStatus').textContent=ok+' / '+gaps.length});
-/* homework */
-var hw=document.getElementById('hw');hw.addEventListener('input',function(){var w=hw.value.trim().split(/\s+/).filter(function(x){return x}).length;var e=document.getElementById('wc');e.textContent=w+' words · target 150–180';e.classList.toggle('ok',w>=150&&w<=180)});
+  var stats = {ok:0, done:0};
+  function paint(){
+    var el = document.getElementById('recapScore');
+    if (el) el.textContent = 'Running score ' + stats.ok + ' / ' + stats.done;
+  }
+  function shuffle(a){
+    for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function setStatus(id, ok, total){
+    var el = document.getElementById('s' + id);
+    if (el) el.textContent = ok + ' / ' + total;
+  }
+
+  /* ---------- single-row choice drill ---------- */
+  function choice(id, items){
+    var host = document.getElementById('d' + id);
+    if (!host) return;
+    items.forEach(function(it, idx){
+      var d = document.createElement('div');
+      d.className = 'item';
+      var html = '<span class="n">' + (idx+1 < 10 ? '0' : '') + (idx+1) + '</span><div class="body">';
+      html += '<p class="sent">' + it.s + '</p><p class="note">' + (it.note || '') + '</p></div>';
+      d.innerHTML = html;
+      var slot = document.createElement('span');
+      slot.className = 'slot';
+      it.o.forEach(function(o){
+        var b = document.createElement('button');
+        b.type = 'button'; b.innerHTML = o.t; b.dataset.ok = o.ok ? '1' : '0';
+        slot.appendChild(b);
+      });
+      d.appendChild(slot);
+      host.appendChild(d);
+    });
+
+    var correct = 0;
+    host.addEventListener('click', function(e){
+      var b = e.target.closest('.slot button');
+      if (!b || b.disabled) return;
+      var slot = b.parentNode;
+      if (slot.dataset.done) return;
+      slot.dataset.done = '1';
+      var ok = b.dataset.ok === '1';
+      b.classList.add(ok ? 'ok' : 'no');
+      if (!ok){
+        Array.prototype.forEach.call(slot.querySelectorAll('button'), function(x){
+          if (x.dataset.ok === '1') x.classList.add('ok');
+        });
+      }
+      Array.prototype.forEach.call(slot.querySelectorAll('button'), function(x){ x.disabled = true; });
+      var body = slot.closest('.item');
+      if (body) body.querySelector('.note').classList.add('show');
+      if (ok) correct++;
+      stats.done++; if (ok) stats.ok++; paint();
+      setStatus(id, correct, items.length);
+    });
+  }
+
+  /* ---------- two-column grid choice ---------- */
+  function gridChoice(id, items){
+    var host = document.getElementById('d' + id);
+    if (!host) return;
+    items.forEach(function(it, idx){
+      var d = document.createElement('div');
+      d.className = 'gcell';
+      var html = '';
+      if (it.lead) html += '<p class="lead">' + it.lead + '</p>';
+      html += (it.s ? '<p class="gs">' + it.s + '</p>' : '') + '<div class="chips"></div><p class="note">' + (it.note || '') + '</p>';
+      d.innerHTML = html;
+      if (!it.note) d.querySelector('.note').remove();
+      var chips = d.querySelector('.chips');
+      shuffle(it.o.slice()).forEach(function(o){
+        var b = document.createElement('button');
+        b.type = 'button'; b.innerHTML = o.t; b.dataset.ok = o.ok ? '1' : '0';
+        chips.appendChild(b);
+      });
+      host.appendChild(d);
+    });
+
+    var correct = 0;
+    host.addEventListener('click', function(e){
+      var b = e.target.closest('.chips button');
+      if (!b || b.disabled) return;
+      var box = b.parentNode;
+      if (box.dataset.done) return;
+      box.dataset.done = '1';
+      var ok = b.dataset.ok === '1';
+      b.classList.add(ok ? 'ok' : 'no');
+      if (!ok){
+        Array.prototype.forEach.call(box.querySelectorAll('button'), function(x){
+          if (x.dataset.ok === '1') x.classList.add('ok');
+        });
+      }
+      Array.prototype.forEach.call(box.querySelectorAll('button'), function(x){ x.disabled = true; });
+      var cell = box.closest('.gcell');
+      var nt = cell && cell.querySelector('.note'); if (nt) nt.classList.add('show');
+      if (ok) correct++;
+      stats.done++; if (ok) stats.ok++; paint();
+      setStatus(id, correct, items.length);
+    });
+  }
+
+  /* ================= WARM-UP ================= */
+  Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function(b){
+    b.addEventListener('click', function(){
+      var p = document.getElementById(b.dataset.target);
+      p.classList.toggle('show');
+      b.textContent = p.classList.contains('show') ? 'Hide' : 'Useful phrase';
+    });
+  });
+
+  /* ================= GLOSSARY ================= */
+  var gloss = {"supplied": "Supply (verb): send goods to a shop or business. “Supplies” (noun) are the goods themselves.", "literary": "Connected with literature: novels, poems, plays. “Legal rather than literary”: the problem is the law, not the books.", "outspoken": "Saying openly what you think, even when people disagree.", "pledged": "Promised publicly and seriously.", "royalties": "Money an author gets each time a copy of their book is sold.", "withdrawn from sale": "No longer offered for people to buy.", "censorship": "Stopping people from publishing or saying something.", "principled": "Based on strong beliefs about what is right.", "separate": "Treat two things as different and unconnected.", "take a stand": "Say publicly what you believe and act on it.", "existing stock": "The copies that shops already have.", "reportedly": "According to what people say; not confirmed by the writer.", "freedom of expression": "The right to say, write and make art about what you think.", "accept the consequences": "Agree to live with the results of your actions, usually bad ones."};
+
+  function wireGlossary(termId, defId, countId){
+    var panel = document.getElementById(termId).parentElement;
+    var scope = panel.parentElement;
+    var btns = Array.prototype.slice.call(scope.querySelectorAll('.gl'));
+    var seen = 0;
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){
+        document.getElementById(termId).textContent = b.textContent;
+        var d = document.getElementById(defId);
+        d.className = 'def';
+        d.textContent = gloss[b.dataset.term] || '';
+        if (!b.classList.contains('seen')){
+          b.classList.add('seen'); seen++;
+        }
+      });
+    });
+  }
+  wireGlossary('glT1', 'glD1', 'glC1');
+
+  gridChoice(5, [
+ {
+  "s": "The group was <b>proscribed</b>, so it can’t hold meetings any more.",
+  "o": [
+   {
+    "t": "officially banned",
+    "ok": 1
+   },
+   {
+    "t": "made famous"
+   },
+   {
+    "t": "given money"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "Paying people nothing for a month’s work is <b>unconscionable</b>.",
+  "o": [
+   {
+    "t": "morally unacceptable",
+    "ok": 1
+   },
+   {
+    "t": "hard to understand"
+   },
+   {
+    "t": "unusual but fair"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "The gallery sells the prints and <b>passes on</b> half of the money to the artist.",
+  "o": [
+   {
+    "t": "gives to someone else",
+    "ok": 1
+   },
+   {
+    "t": "keeps"
+   },
+   {
+    "t": "asks for"
+   }
+  ],
+  "note": ""
+ }
+]);
+  gridChoice(6, [
+ {
+  "s": "<b>Museum to close for two years</b>",
+  "o": [
+   {
+    "t": "The museum is to close for two years.",
+    "ok": 1
+   },
+   {
+    "t": "The museum has been closed for two years."
+   },
+   {
+    "t": "The museum closes every two years."
+   }
+  ],
+  "note": "The decision is made, but the museum is still open."
+ },
+ {
+  "s": "<b>Stolen paintings to be returned to family</b>",
+  "o": [
+   {
+    "t": "The stolen paintings are to be returned to the family.",
+    "ok": 1
+   },
+   {
+    "t": "The stolen paintings were returned to the family."
+   },
+   {
+    "t": "The stolen paintings are to return the family."
+   }
+  ],
+  "note": "Passive: are to be + returned. Somebody will return them."
+ },
+ {
+  "s": "<b>Director to leave festival</b>",
+  "o": [
+   {
+    "t": "The director is to leave the festival.",
+    "ok": 1
+   },
+   {
+    "t": "The director wants to leave the festival."
+   },
+   {
+    "t": "The director left the festival."
+   }
+  ],
+  "note": "The headline gives an official decision. It doesn’t say what the director wants."
+ },
+ {
+  "s": "You’re texting a friend about tonight. What do you write?",
+  "o": [
+   {
+    "t": "I’m meeting Anna at six.",
+    "ok": 1
+   },
+   {
+    "t": "I am to meet Anna at six."
+   }
+  ],
+  "note": "“I am to meet Anna” is too formal here. It sounds as if somebody gave you an order."
+ }
+]);
+  gridChoice(8, [
+ {
+  "s": "Does the writer of this text take sides?",
+  "o": [
+   {
+    "t": "No. Both views are reported, and the text ends with a question.",
+    "ok": 1
+   },
+   {
+    "t": "Yes. The writer supports Rooney."
+   },
+   {
+    "t": "Yes. The writer agrees with Jonathan Hall."
+   }
+  ],
+  "note": "Look at the pairs: “Her supporters call that… ; her critics call it…”"
+ },
+ {
+  "s": "“Sales <b>reportedly</b> rose sharply.” Why does the writer use <b>reportedly</b>?",
+  "o": [
+   {
+    "t": "The writer is repeating what others said, not giving a checked fact.",
+    "ok": 1
+   },
+   {
+    "t": "The writer was in the shops and saw it."
+   },
+   {
+    "t": "The writer wants to say that it is false."
+   }
+  ],
+  "note": "News writers use <i>reportedly</i>, <i>according to</i> and <i>is said to</i> to show where information comes from."
+ }
+]);
+  /* ================= T / F ================= */
+  (function(){
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.tfrow'));
+    var ok = 0, answered = 0;
+    rows.forEach(function(row){
+      var done = false;
+      Array.prototype.forEach.call(row.querySelectorAll('.tf'), function(b){
+        b.addEventListener('click', function(){
+          if (done) return;
+          done = true;
+          var hit = b.dataset.v === row.dataset.ans;
+          b.classList.add(hit ? 'ok' : 'no');
+          if (!hit){
+            Array.prototype.forEach.call(row.querySelectorAll('.tf'), function(x){
+              if (x.dataset.v === row.dataset.ans) x.classList.add('ok');
+            });
+          }
+          if (hit) ok++;
+          stats.done++; if (hit) stats.ok++; paint();
+          document.getElementById('s7').textContent = ok + ' / 5';
+        });
+      });
+      row.querySelector('.evbtn').addEventListener('click', function(){
+        var ev = row.querySelector('.ev');
+        ev.classList.toggle('show');
+        this.textContent = ev.classList.contains('show') ? 'Hide' : 'Show the line';
+      });
+    });
+  })();
+
+  gridChoice(9, [
+ {
+  "s": "…it can no longer pay her <b>royalties</b> from British sales.",
+  "o": [
+   {
+    "t": "money an author gets for each copy sold",
+    "ok": 1
+   },
+   {
+    "t": "a prize for a famous writer"
+   },
+   {
+    "t": "a monthly salary"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "They have been <b>withdrawn from sale</b> by the publisher.",
+  "o": [
+   {
+    "t": "stopped being offered to buyers",
+    "ok": 1
+   },
+   {
+    "t": "sold at a lower price"
+   },
+   {
+    "t": "printed again"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "Rooney, who has long been <b>outspoken</b> about her political views…",
+  "o": [
+   {
+    "t": "open and direct, even if people disagree",
+    "ok": 1
+   },
+   {
+    "t": "unsure and careful"
+   },
+   {
+    "t": "quiet and private"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "…publicly <b>pledged</b> to give the money she earns…",
+  "o": [
+   {
+    "t": "made a serious promise",
+    "ok": 1
+   },
+   {
+    "t": "changed her mind"
+   },
+   {
+    "t": "asked for permission"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "…its author decides to <b>take a stand</b>?",
+  "o": [
+   {
+    "t": "show publicly what she believes",
+    "ok": 1
+   },
+   {
+    "t": "leave her job"
+   },
+   {
+    "t": "wait for a better moment"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "…the <b>censorship</b> of a major writer.",
+  "o": [
+   {
+    "t": "stopping someone’s work from reaching people",
+    "ok": 1
+   },
+   {
+    "t": "a very bad review"
+   },
+   {
+    "t": "a long interview"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "Her supporters call that a <b>principled</b> position.",
+  "o": [
+   {
+    "t": "based on beliefs about right and wrong",
+    "ok": 1
+   },
+   {
+    "t": "based on money"
+   },
+   {
+    "t": "easy to change"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "Can we <b>separate</b> the art from the artist?",
+  "o": [
+   {
+    "t": "treat as two different things",
+    "ok": 1
+   },
+   {
+    "t": "compare"
+   },
+   {
+    "t": "put in order of importance"
+   }
+  ],
+  "note": ""
+ }
+]);
+  gridChoice(10, [
+ {
+  "s": "Where is the stress in <b>outspoken</b>?",
+  "o": [
+   {
+    "t": "out-SPO-ken",
+    "ok": 1
+   },
+   {
+    "t": "OUT-spo-ken"
+   },
+   {
+    "t": "out-spo-KEN"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "s": "Where is the stress in <b>literary</b>?",
+  "o": [
+   {
+    "t": "LIT-er-ary",
+    "ok": 1
+   },
+   {
+    "t": "lit-ER-ary"
+   },
+   {
+    "t": "lit-er-ARY"
+   }
+  ],
+  "note": "/ˈlɪtərəri/. In fast speech it often has only three syllables: /ˈlɪtrəri/."
+ }
+]);
+  /* ================= PARTNERSHIPS ================= */
+  (function(){
+    var pairs = [["The illustrator still <b>earns</b>", "<b>royalties</b> from a cover she drew in 2009."], ["The painting was <b>withdrawn</b>", "<b>from sale</b> an hour before the auction."], ["She has always been <b>outspoken</b>", "<b>about</b> the lack of women in art history books."], ["The two founders <b>pledged</b>", "<b>to give</b> half of their profits to art schools."], ["Hundreds of actors <b>took a stand</b>", "<b>against</b> the closing of the theatre."], ["The film was shown in secret because of <b>government</b>", "<b>censorship</b>."], ["Refusing the sponsor was a <b>principled</b>", "<b>decision</b>, but it cost the museum a lot."], ["It’s hard to <b>separate</b> the songs", "<b>from</b> the singer when they are all about his life."]];
+    var left = document.getElementById('leftCol');
+    var right = document.getElementById('rightCol');
+    pairs.forEach(function(p){
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.innerHTML = '<span>' + p[0] + '</span>'; b.dataset.pair = p[0];
+      left.appendChild(b);
+    });
+    var order = shuffle([0,1,2,3,4,5,6,7]);
+    order.forEach(function(i){
+      var p = pairs[i];
+      var b = document.createElement('button');
+      b.className = 'tile'; b.type = 'button'; b.innerHTML = '<span>' + p[1] + '</span>'; b.dataset.pair = p[0];
+      right.appendChild(b);
+    });
+
+    var sel = null, matched = 0;
+    Array.prototype.forEach.call(document.querySelectorAll('#leftCol .tile, #rightCol .tile'), function(t){
+      t.addEventListener('click', function(){
+        if (t.classList.contains('done')) return;
+        if (!sel){ sel = t; t.classList.add('sel'); return; }
+        if (sel === t){ t.classList.remove('sel'); sel = null; return; }
+        if (sel.parentNode === t.parentNode){
+          sel.classList.remove('sel'); sel = t; t.classList.add('sel');
+          return;
+        }
+        if (sel.dataset.pair === t.dataset.pair){
+          [sel, t].forEach(function(x){
+            x.classList.add('done'); x.classList.remove('sel');
+            x.querySelector('span').append(' ✓');
+          });
+          matched++;
+          document.getElementById('matchStatus').textContent = matched + ' / 8 matched';
+          if (matched === 8){
+            document.getElementById('matchStatus').textContent = '8 / 8 matched';
+            stats.done += 8; stats.ok += 8; paint();
+          }
+          sel = null;
+        } else {
+          var a = sel;
+          [a, t].forEach(function(x){ x.classList.add('bad'); });
+          setTimeout(function(){
+            [a, t].forEach(function(x){ x.classList.remove('bad','sel'); });
+          }, 320);
+          sel = null;
+        }
+      });
+    });
+  })();
+
+  /* ================= WHICH WORD ================= */
+  gridChoice(11, [
+ {
+  "s": "The songwriter still gets <b>( royalties / a salary )</b> each time her song is played in a film.",
+  "o": [
+   {
+    "t": "royalties",
+    "ok": 1
+   },
+   {
+    "t": "a salary"
+   }
+  ],
+  "note": "A salary is the same every month. Royalties depend on how often the work is sold or used."
+ },
+ {
+  "s": "The gallery <b>( withdrew / reserved )</b> the print from sale because nobody was sure who had made it.",
+  "o": [
+   {
+    "t": "withdrew",
+    "ok": 1
+   },
+   {
+    "t": "reserved"
+   }
+  ],
+  "note": "Reserved means kept for one buyer. Here nobody can buy it."
+ },
+ {
+  "s": "He is very <b>( outspoken / talkative )</b>: he told the director, in front of everyone, that the show was sexist.",
+  "o": [
+   {
+    "t": "outspoken",
+    "ok": 1
+   },
+   {
+    "t": "talkative"
+   }
+  ],
+  "note": "A talkative person talks a lot. An outspoken person says what others are afraid to say."
+ },
+ {
+  "s": "The festival has <b>( pledged / hesitated )</b> to give ten per cent of ticket sales to art schools, and it has signed an agreement.",
+  "o": [
+   {
+    "t": "pledged",
+    "ok": 1
+   },
+   {
+    "t": "hesitated"
+   }
+  ],
+  "note": "They signed an agreement, so they are sure."
+ },
+ {
+  "s": "The design studio <b>( took a stand / took a chance )</b>: it publicly refused to work with unpaid interns.",
+  "o": [
+   {
+    "t": "took a stand",
+    "ok": 1
+   },
+   {
+    "t": "took a chance"
+   }
+  ],
+  "note": "Taking a chance is about risk. This is about belief."
+ },
+ {
+  "s": "A bad review isn’t <b>( censorship / criticism )</b>. Nobody is stopping you from publishing.",
+  "o": [
+   {
+    "t": "censorship",
+    "ok": 1
+   },
+   {
+    "t": "criticism"
+   }
+  ],
+  "note": "A bad review <i>is</i> criticism. Censorship stops the work from reaching people."
+ },
+ {
+  "s": "She needed the prize money, but she turned it down because of the sponsor. It was a <b>( principled / practical )</b> decision.",
+  "o": [
+   {
+    "t": "principled",
+    "ok": 1
+   },
+   {
+    "t": "practical"
+   }
+  ],
+  "note": "The practical decision would be to take the money."
+ },
+ {
+  "s": "I can’t <b>( separate / protect )</b> his songs from his life: when I hear one, I think about the other.",
+  "o": [
+   {
+    "t": "separate",
+    "ok": 1
+   },
+   {
+    "t": "protect"
+   }
+  ],
+  "note": "The two things stay together in the speaker’s mind."
+ }
+]);
+
+  gridChoice(12, [{"s": "I keep my work and my private life <b>separate</b>.", "o": [{"t": "/ˈseprət/, adjective", "ok": 1}, {"t": "/ˈsepəreɪt/, verb"}], "note": "Keep something + adjective: keep it clean, keep them separate."}, {"s": "It’s hard to <b>separate</b> the singer from his songs.", "o": [{"t": "/ˈsepəreɪt/, verb", "ok": 1}, {"t": "/ˈseprət/, adjective"}], "note": ""}, {"s": "The gallery and the café have <b>separate</b> entrances.", "o": [{"t": "/ˈseprət/, adjective", "ok": 1}, {"t": "/ˈsepəreɪt/, verb"}], "note": ""}, {"s": "The curator <b>separated</b> the drawings into two rooms.", "o": [{"t": "/ˈsepəreɪt/, verb", "ok": 1}, {"t": "/ˈseprət/, adjective"}], "note": "The past form keeps the verb sound: /ˈsepəreɪtɪd/."}]);
+  /* ================= STANCE + PRODUCTION ================= */
+  var labels = ['','1 · Not true for me at all','2 · Mostly not true','3 · It depends','4 · Mostly true','5 · Completely true for me'];
+  Array.prototype.forEach.call(document.querySelectorAll('#seg button'), function(b){
+    b.addEventListener('click', function(){
+      Array.prototype.forEach.call(document.querySelectorAll('#seg button'), function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      document.getElementById('slabel').textContent = labels[b.dataset.v];
+    });
+  });
+
+  var pb = document.getElementById('prodBox');
+  if (pb){
+    var wcEl = document.getElementById('wc');
+    pb.addEventListener('input', function(){
+      var w = pb.value.trim().split(/\s+/).filter(function(x){ return x.length; }).length;
+      wcEl.textContent = w + ' words · target 140–180';
+      wcEl.classList.toggle('ok', w >= 140 && w <= 180);
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.check'), function(c){
+    c.addEventListener('click', function(){ c.classList.toggle('ticked'); });
+  });
+  var mb = document.getElementById('modelBtn');
+  if (mb){
+    mb.addEventListener('click', function(){
+      var p = document.getElementById('modelText');
+      p.classList.toggle('show');
+      mb.textContent = p.classList.contains('show') ? 'Hide model answer' : 'Model answer';
+    });
+  }
+
+    paint();
 })();
 </script>
+<script id="fit-text">/* largest text size that still fits the whole text on one screen */
+(()=>{const sec=document.getElementById('text'),b=sec.querySelector('.read-body');
+const fit=()=>{b.style.removeProperty('--tf');if(!matchMedia('(min-width:700px)').matches)return;
+const z=b.currentCSSZoom||1,top=()=>b.getBoundingClientRect().bottom-sec.getBoundingClientRect().top;
+for(let f=23;f>=14;f-=.25){b.style.setProperty('--tf',(f/z)+'px');if(top()<=innerHeight-14)break}};
+fit();addEventListener('load',fit);addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit)})()</script>
 <script src="sticky-notes.js" defer></script>
 </body>
 </html>
